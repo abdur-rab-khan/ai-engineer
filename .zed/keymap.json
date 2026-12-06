@@ -1,0 +1,54 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "shift shift": "file_finder::Toggle",
+      "ctrl-1": "workspace::ActivatePreviousPane",
+      "ctrl-2": "workspace::ActivateLastPane",
+      "ctrl-alt-left": "workspace::ActivatePreviousPane",
+      "ctrl-alt-right": "workspace::ActivateNextPane",
+      "alt-a": ["task::Spawn", { "task_name": "Run Android" }],
+      "alt-s": ["task::Spawn", { "task_name": "Run Screenshot" }],
+      "alt-d": ["task::Spawn", { "task_name": "Run Scrapper" }],
+      "ctrl-f5": ["task::Spawn", { "task_name": "Run C++ Program" }],
+      "f5": ["debugger::Start", { "label": "C++ Program Debugging" }],
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-shift-enter": "editor::GoToDefinition",
+    },
+  },
+  {
+    "context": "debugger_running",
+    "bindings": {
+      "shift-f11": "debugger::StepInto",
+      "shift-f12": "debugger::StepOut",
+    },
+  },
+  {
+    "context": "Dock",
+    "bindings": {
+      "f": "project_panel::NewFile",
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "NotebookEditor > Editor",
+    "bindings": {
+      "ctrl-enter": "notebook::Run",
+      "b": "notebook::AddCodeBlock",
+      "ctrl-shift-d": "notebook::DeleteCell",
+      "ctrl-shift-c": "notebook::ClearOutputs",
+      "delete": "notebook::DeleteCell",
+      "ctrl-shift-up": "notebook::MoveCellUp",
+      "ctrl-shift-down": "notebook::MoveCellDown",
+    },
+  },
+]

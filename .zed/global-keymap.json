@@ -40,7 +40,7 @@
     "bindings": {
       "ctrl-enter": "notebook::Run",
       "ctrl-m": "notebook::AddCodeBlock",
-      "ctrl-shift-d": "notebook::DeleteCell",
+      "ctrl-d": "notebook::DeleteCell",
       "ctrl-shift-c": "notebook::ClearOutputs",
       "delete": "notebook::DeleteCell",
       "ctrl-shift-up": "notebook::MoveCellUp",

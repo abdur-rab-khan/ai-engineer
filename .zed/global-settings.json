@@ -9,10 +9,10 @@
   // },
   // 🟡 Step 2: Set this in system environment variable "LOCAL_NOTEBOOK_DEV = 1"
   "show_edit_predictions": true,
-  "terminal": {
-    "shell": {
-      "program": "C:\\Users\\Abdur Rab\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
-    },
-  },
+  // "terminal": {
+  //   "shell": {
+  //     "program": "C:\\Users\\Abdur Rab\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
+  //   },
+  // },
   "format_on_save": "on",
 }

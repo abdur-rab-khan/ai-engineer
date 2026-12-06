@@ -1,0 +1,18 @@
+{
+  // 🟡 Step 1: It's use to turn on the "zed" experimental jupyter notebook
+  // "feature_flags": {
+  //   "notebooks": "on",
+  //   "tabular-data-preview": "on",
+  // },
+  // "jupyter": {
+  //   "enabled": true,
+  // },
+  // 🟡 Step 2: Set this in system environment variable "LOCAL_NOTEBOOK_DEV = 1"
+  "show_edit_predictions": true,
+  "terminal": {
+    "shell": {
+      "program": "C:\\Users\\Abdur Rab\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
+    },
+  },
+  "format_on_save": "on",
+}

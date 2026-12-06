@@ -1,4 +1,11 @@
 {
+  "feature_flags": {
+    "notebooks": "on",
+    "tabular-data-preview": "on",
+  },
+  "jupyter": {
+    "enabled": true,
+  },
   "agent_servers": {
     "opencode": {
       "default_config_options": {
@@ -48,6 +55,11 @@
     },
   },
   "agent": {
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6-luna",
+      "enable_thinking": false
+    },
     "threads_sidebar": {
       "position": "right",
     },

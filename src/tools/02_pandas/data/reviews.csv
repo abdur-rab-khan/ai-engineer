@@ -1,0 +1,1501 @@
+review_id,product_id,review_text,stars,label
+1,215,Excellent quality and fast delivery Order #99759,5,positive
+2,205,Worth every rupee :) Order #16315,5,positive
+3,208,"Great product, loved it! Contact: abc@mail.com",5,positive
+4,218,"VERY GOOD, WILL BUY AGAIN ORDER #36598",5,positive
+5,206,WORTH EVERY RUPEE :),5,positive
+6,207,"Bad quality, waste of money!! Order #86943",1,negative
+7,208,Worth every rupee :)   ,5,positive
+8,211,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+9,215,NOT WORKING AFTER 2 DAYS   ,1,negative
+10,204,Amazing! Highly recommended,5,positive
+11,202,Excellent quality and fast delivery,5,positive
+12,215,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+13,218,VERY SLOW DELIVERY... DISAPPOINTED ORDER #96328,1,negative
+14,207,TERRIBLE. DON'T BUY,1,negative
+15,217,"Very good, will buy again http://shop.com/p/12",5,positive
+16,219,Fine for the price Order #42323,3,neutral
+17,203,Worth every rupee :) Contact: abc@mail.com,5,positive
+18,218,Amazing! Highly recommended,5,positive
+19,214,Fine for the price http://shop.com/p/12,3,neutral
+20,202,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+21,204,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+22,206,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+23,212,"GREAT PRODUCT, LOVED IT!",5,positive
+24,205,EXCELLENT QUALITY AND FAST DELIVERY ORDER #46293,5,positive
+25,214,FINE FOR THE PRICE ORDER #74134,3,neutral
+26,217,"Very good, will buy again",5,positive
+27,206,Worth every rupee :) Contact: abc@mail.com,5,positive
+28,211,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+29,214,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+30,213,Amazing! Highly recommended http://shop.com/p/12,5,positive
+31,206,"Great product, loved it! http://shop.com/p/12",5,positive
+32,215,"Great product, loved it! Order #76307",5,positive
+33,204,Not working after 2 days Order #95746,1,negative
+34,208,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+35,203,Worth every rupee :),5,positive
+36,219,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+37,209,Worth every rupee :) Contact: abc@mail.com,5,positive
+38,209,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+39,207,Very slow delivery... disappointed   ,1,negative
+40,219,Not working after 2 days,1,negative
+41,211,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+42,211,NOT WORKING AFTER 2 DAYS ORDER #54446,1,negative
+43,215,"Great product, loved it! Contact: abc@mail.com",5,positive
+44,216,"Very good, will buy again   ",5,positive
+45,205,Very slow delivery... disappointed Order #53038,1,negative
+46,204,Terrible. Don't buy http://shop.com/p/12,1,negative
+47,206,"Very good, will buy again",5,positive
+48,214,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+49,207,Amazing! Highly recommended Order #73007,5,positive
+50,216,"VERY GOOD, WILL BUY AGAIN ORDER #27376",5,positive
+51,201,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+52,217,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+53,215,AVERAGE PRODUCT,3,neutral
+54,201,Amazing! Highly recommended Order #46784,5,positive
+55,204,"Very good, will buy again Contact: abc@mail.com",5,positive
+56,205,Excellent quality and fast delivery   ,5,positive
+57,215,"Very good, will buy again http://shop.com/p/12",5,positive
+58,211,EXCELLENT QUALITY AND FAST DELIVERY ORDER #55358,5,positive
+59,219,"VERY GOOD, WILL BUY AGAIN",5,positive
+60,210,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+61,207,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+62,210,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+63,215,Worth every rupee :) http://shop.com/p/12,5,positive
+64,214,Very slow delivery... disappointed   ,1,negative
+65,216,Worth every rupee :),5,positive
+66,204,Worth every rupee :) http://shop.com/p/12,5,positive
+67,215,Fine for the price   ,3,neutral
+68,210,VERY SLOW DELIVERY... DISAPPOINTED HTTP://SHOP.COM/P/12,1,negative
+69,209,Worth every rupee :)   ,5,positive
+70,217,"VERY GOOD, WILL BUY AGAIN",5,positive
+71,213,"Very good, will buy again http://shop.com/p/12",5,positive
+72,216,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+73,216,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+74,217,Fine for the price   ,3,neutral
+75,210,"Very good, will buy again Contact: abc@mail.com",5,positive
+76,201,"Very good, will buy again",5,positive
+77,219,"Great product, loved it!",5,positive
+78,219,"Great product, loved it!   ",5,positive
+79,201,Worth every rupee :) http://shop.com/p/12,5,positive
+80,211,"Very good, will buy again Order #10681",5,positive
+81,216,"VERY GOOD, WILL BUY AGAIN",5,positive
+82,207,Average product   ,3,neutral
+83,202,Worth every rupee :) Contact: abc@mail.com,5,positive
+84,209,Amazing! Highly recommended http://shop.com/p/12,5,positive
+85,201,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+86,204,Amazing! Highly recommended,5,positive
+87,203,"Great product, loved it! http://shop.com/p/12",5,positive
+88,211,Amazing! Highly recommended Order #55526,5,positive
+89,218,Average product Order #82330,3,neutral
+90,212,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+91,201,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+92,220,Worth every rupee :) Contact: abc@mail.com,5,positive
+93,202,Very slow delivery... disappointed Order #19230,1,negative
+94,213,Not working after 2 days Contact: abc@mail.com,1,negative
+95,211,Terrible. Don't buy   ,1,negative
+96,205,"Great product, loved it! Contact: abc@mail.com",5,positive
+97,204,Excellent quality and fast delivery Order #62266,5,positive
+98,216,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+99,209,,5,positive
+100,206,Not working after 2 days,1,negative
+101,211,"Great product, loved it! Contact: abc@mail.com",5,positive
+102,214,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+103,215,Average product http://shop.com/p/12,3,neutral
+104,204,Not working after 2 days Contact: abc@mail.com,1,negative
+105,207,Fine for the price Contact: abc@mail.com,3,neutral
+106,215,"It is okay, nothing special http://shop.com/p/12",3,neutral
+107,207,Amazing! Highly recommended   ,5,positive
+108,209,Worst product ever <br> Order #78736,1,negative
+109,202,Very slow delivery... disappointed Order #81665,1,negative
+110,217,"Bad quality, waste of money!!",1,negative
+111,206,Amazing! Highly recommended   ,5,positive
+112,219,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+113,217,"It is okay, nothing special   ",3,neutral
+114,217,WORTH EVERY RUPEE :),5,positive
+115,212,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+116,203,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+117,202,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+118,219,"Very good, will buy again",5,positive
+119,215,"It is okay, nothing special Order #66399",3,neutral
+120,203,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+121,211,Worth every rupee :) Order #12455,5,positive
+122,217,Worth every rupee :),5,positive
+123,208,Amazing! Highly recommended,5,positive
+124,212,Fine for the price   ,3,neutral
+125,219,Not working after 2 days Contact: abc@mail.com,1,negative
+126,214,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+127,214,"Great product, loved it! Order #48586",5,positive
+128,218,"Very good, will buy again Order #57962",5,positive
+129,217,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+130,204,"Very good, will buy again   ",5,positive
+131,220,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+132,217,"Great product, loved it! Order #69999",5,positive
+133,210,Worth every rupee :) Contact: abc@mail.com,5,positive
+134,208,"Very good, will buy again Contact: abc@mail.com",5,positive
+135,208,"It is okay, nothing special http://shop.com/p/12",3,neutral
+136,208,TERRIBLE. DON'T BUY   ,1,negative
+137,204,Amazing! Highly recommended   ,5,positive
+138,215,"GREAT PRODUCT, LOVED IT!",5,positive
+139,210,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+140,203,Fine for the price Contact: abc@mail.com,3,neutral
+141,203,Average product   ,3,neutral
+142,204,Worst product ever <br> http://shop.com/p/12,1,negative
+143,204,"Very good, will buy again   ",5,positive
+144,208,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+145,201,Terrible. Don't buy Contact: abc@mail.com,1,negative
+146,217,Excellent quality and fast delivery Order #54205,5,positive
+147,209,"Very good, will buy again Contact: abc@mail.com",5,positive
+148,209,Fine for the price Contact: abc@mail.com,3,neutral
+149,219,Terrible. Don't buy   ,1,negative
+150,218,"VERY GOOD, WILL BUY AGAIN ORDER #81044",5,positive
+151,207,"Very good, will buy again Contact: abc@mail.com",5,positive
+152,214,Worst product ever <br>,1,negative
+153,207,Worth every rupee :) Contact: abc@mail.com,5,positive
+154,203,Fine for the price,3,neutral
+155,220,Amazing! Highly recommended   ,5,positive
+156,209,WORTH EVERY RUPEE :),5,positive
+157,213,"Very good, will buy again Order #44249",5,positive
+158,219,Worth every rupee :)   ,5,positive
+159,212,"Very good, will buy again http://shop.com/p/12",5,positive
+160,205,"Great product, loved it!   ",5,positive
+161,207,Worst product ever <br> http://shop.com/p/12,1,negative
+162,219,FINE FOR THE PRICE   ,3,neutral
+163,216,Amazing! Highly recommended http://shop.com/p/12,5,positive
+164,202,Excellent quality and fast delivery,5,positive
+165,206,"Very good, will buy again",5,positive
+166,214,Excellent quality and fast delivery,5,positive
+167,212,Worst product ever <br> Contact: abc@mail.com,1,negative
+168,213,Worst product ever <br> http://shop.com/p/12,1,negative
+169,217,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+170,217,Amazing! Highly recommended   ,5,positive
+171,215,"VERY GOOD, WILL BUY AGAIN ORDER #61690",5,positive
+172,213,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+173,204,Terrible. Don't buy http://shop.com/p/12,1,negative
+174,201,"Very good, will buy again Contact: abc@mail.com",5,positive
+175,210,Worst product ever <br>   ,1,negative
+176,220,AVERAGE PRODUCT CONTACT: ABC@MAIL.COM,3,neutral
+177,205,NOT WORKING AFTER 2 DAYS ORDER #12054,1,negative
+178,219,"Very good, will buy again Contact: abc@mail.com",5,positive
+179,212,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+180,201,WORTH EVERY RUPEE :)   ,5,positive
+181,202,Average product http://shop.com/p/12,3,neutral
+182,218,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+183,214,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+184,211,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+185,206,VERY SLOW DELIVERY... DISAPPOINTED HTTP://SHOP.COM/P/12,1,negative
+186,214,Worst product ever <br> Contact: abc@mail.com,1,negative
+187,212,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+188,210,"Very good, will buy again Contact: abc@mail.com",5,positive
+189,220,VERY SLOW DELIVERY... DISAPPOINTED,1,negative
+190,204,Terrible. Don't buy   ,1,negative
+191,208,Worst product ever <br> Order #23839,1,negative
+192,211,Worth every rupee :) http://shop.com/p/12,5,positive
+193,212,Worth every rupee :),5,positive
+194,218,Very slow delivery... disappointed,1,negative
+195,218,Very slow delivery... disappointed Order #96496,1,negative
+196,218,Worth every rupee :) Order #34414,5,positive
+197,202,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+198,204,"Very good, will buy again Contact: abc@mail.com",5,positive
+199,218,"Very good, will buy again Contact: abc@mail.com",5,positive
+200,204,Not working after 2 days,1,negative
+201,209,TERRIBLE. DON'T BUY   ,1,negative
+202,201,"IT IS OKAY, NOTHING SPECIAL HTTP://SHOP.COM/P/12",3,neutral
+203,216,"GREAT PRODUCT, LOVED IT!   ",5,positive
+204,211,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+205,219,"Bad quality, waste of money!!",1,negative
+206,217,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+207,207,FINE FOR THE PRICE ORDER #74564,3,neutral
+208,205,"Great product, loved it! http://shop.com/p/12",5,positive
+209,204,"Great product, loved it!   ",5,positive
+210,216,Excellent quality and fast delivery Order #41917,5,positive
+211,212,Amazing! Highly recommended Order #51385,5,positive
+212,211,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+213,208,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+214,207,"BAD QUALITY, WASTE OF MONEY!!",1,negative
+215,203,Terrible. Don't buy http://shop.com/p/12,1,negative
+216,207,"VERY GOOD, WILL BUY AGAIN",5,positive
+217,212,Excellent quality and fast delivery Order #43658,5,positive
+218,215,"IT IS OKAY, NOTHING SPECIAL",3,neutral
+219,214,WORST PRODUCT EVER <BR> ORDER #47687,1,negative
+220,216,Not working after 2 days Contact: abc@mail.com,1,negative
+221,213,"Bad quality, waste of money!!",1,negative
+222,214,Worth every rupee :)   ,5,positive
+223,204,"Very good, will buy again",5,positive
+224,202,Worth every rupee :) Contact: abc@mail.com,5,positive
+225,219,Amazing! Highly recommended   ,5,positive
+226,218,"Very good, will buy again Order #82827",5,positive
+227,207,NOT WORKING AFTER 2 DAYS   ,1,negative
+228,214,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+229,203,"It is okay, nothing special",3,neutral
+230,209,Worth every rupee :) http://shop.com/p/12,5,positive
+231,214,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+232,217,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+233,208,Worth every rupee :) Contact: abc@mail.com,5,positive
+234,217,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+235,215,Excellent quality and fast delivery   ,5,positive
+236,210,Amazing! Highly recommended Order #46536,5,positive
+237,206,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+238,209,"Great product, loved it! Order #49292",5,positive
+239,219,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+240,212,Excellent quality and fast delivery Order #44154,5,positive
+241,201,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+242,218,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+243,201,Worst product ever <br> http://shop.com/p/12,1,negative
+244,215,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+245,203,Worth every rupee :) Contact: abc@mail.com,5,positive
+246,204,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+247,220,"Great product, loved it! Contact: abc@mail.com",5,positive
+248,220,Worth every rupee :) http://shop.com/p/12,5,positive
+249,203,"Great product, loved it!",5,positive
+250,218,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+251,215,"IT IS OKAY, NOTHING SPECIAL ORDER #82753",3,neutral
+252,210,"Very good, will buy again Contact: abc@mail.com",5,positive
+253,216,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+254,207,Worth every rupee :)   ,5,positive
+255,203,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+256,217,Not working after 2 days Order #47943,1,negative
+257,203,EXCELLENT QUALITY AND FAST DELIVERY ORDER #47894,5,positive
+258,215,"Very good, will buy again Contact: abc@mail.com",5,positive
+259,209,Amazing! Highly recommended   ,5,positive
+260,210,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+261,213,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+262,207,Fine for the price   ,3,neutral
+263,205,"Great product, loved it!   ",5,positive
+264,211,,1,negative
+265,217,WORTH EVERY RUPEE :),5,positive
+266,211,"Very good, will buy again",5,positive
+267,211,"Bad quality, waste of money!!   ",1,negative
+268,204,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+269,214,"Very good, will buy again   ",5,positive
+270,207,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+271,205,Very slow delivery... disappointed   ,1,negative
+272,214,AMAZING! HIGHLY RECOMMENDED,5,positive
+273,203,Excellent quality and fast delivery   ,5,positive
+274,218,WORST PRODUCT EVER <BR>,1,negative
+275,206,Terrible. Don't buy Order #78404,1,negative
+276,203,"GREAT PRODUCT, LOVED IT! ORDER #54449",5,positive
+277,203,Not working after 2 days   ,1,negative
+278,217,Average product Order #19779,3,neutral
+279,205,Fine for the price,3,neutral
+280,201,Fine for the price Order #30037,3,neutral
+281,208,Worth every rupee :),5,positive
+282,204,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+283,218,"BAD QUALITY, WASTE OF MONEY!! HTTP://SHOP.COM/P/12",1,negative
+284,208,"VERY GOOD, WILL BUY AGAIN",5,positive
+285,202,"It is okay, nothing special Order #94649",3,neutral
+286,210,VERY SLOW DELIVERY... DISAPPOINTED,1,negative
+287,202,"Very good, will buy again",5,positive
+288,208,"Great product, loved it! Order #71144",5,positive
+289,201,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+290,217,Worst product ever <br> http://shop.com/p/12,1,negative
+291,201,EXCELLENT QUALITY AND FAST DELIVERY ORDER #46116,5,positive
+292,203,AVERAGE PRODUCT ORDER #52819,3,neutral
+293,204,Amazing! Highly recommended Order #80914,5,positive
+294,210,Worst product ever <br>,1,negative
+295,211,Terrible. Don't buy http://shop.com/p/12,1,negative
+296,213,Worth every rupee :),5,positive
+297,208,Excellent quality and fast delivery   ,5,positive
+298,215,Amazing! Highly recommended   ,5,positive
+299,202,Not working after 2 days http://shop.com/p/12,1,negative
+300,213,"Great product, loved it!",5,positive
+301,209,Worth every rupee :) Order #84562,5,positive
+302,212,"VERY GOOD, WILL BUY AGAIN ORDER #65665",5,positive
+303,204,"Very good, will buy again Order #24196",5,positive
+304,208,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+305,219,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+306,201,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+307,214,"It is okay, nothing special",3,neutral
+308,211,"Great product, loved it! Order #76445",5,positive
+309,202,"Very good, will buy again",5,positive
+310,215,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+311,212,"Great product, loved it!",5,positive
+312,211,"VERY GOOD, WILL BUY AGAIN",5,positive
+313,220,Amazing! Highly recommended   ,5,positive
+314,219,Fine for the price,3,neutral
+315,213,Excellent quality and fast delivery,5,positive
+316,203,Average product Order #94074,3,neutral
+317,212,,3,neutral
+318,217,Excellent quality and fast delivery,5,positive
+319,211,Excellent quality and fast delivery   ,5,positive
+320,202,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+321,219,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+322,210,Fine for the price   ,3,neutral
+323,216,Worth every rupee :) http://shop.com/p/12,5,positive
+324,203,Worth every rupee :) http://shop.com/p/12,5,positive
+325,212,"Very good, will buy again http://shop.com/p/12",5,positive
+326,219,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+327,215,,5,positive
+328,207,Terrible. Don't buy   ,1,negative
+329,205,Not working after 2 days Order #81413,1,negative
+330,203,Terrible. Don't buy Order #93970,1,negative
+331,210,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+332,218,Amazing! Highly recommended   ,5,positive
+333,219,Very slow delivery... disappointed Order #74433,1,negative
+334,208,Average product http://shop.com/p/12,3,neutral
+335,215,Worth every rupee :) Order #77020,5,positive
+336,207,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+337,216,Amazing! Highly recommended http://shop.com/p/12,5,positive
+338,207,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+339,214,,5,positive
+340,216,"Great product, loved it!   ",5,positive
+341,212,,5,positive
+342,202,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+343,205,NOT WORKING AFTER 2 DAYS ORDER #83967,1,negative
+344,211,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+345,212,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+346,214,"Great product, loved it! Order #78406",5,positive
+347,204,WORTH EVERY RUPEE :),5,positive
+348,207,"Very good, will buy again http://shop.com/p/12",5,positive
+349,210,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+350,205,Amazing! Highly recommended   ,5,positive
+351,206,"Very good, will buy again",5,positive
+352,215,"BAD QUALITY, WASTE OF MONEY!! HTTP://SHOP.COM/P/12",1,negative
+353,211,"Very good, will buy again   ",5,positive
+354,210,EXCELLENT QUALITY AND FAST DELIVERY ORDER #97671,5,positive
+355,205,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+356,202,Very slow delivery... disappointed,1,negative
+357,208,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+358,203,Fine for the price,3,neutral
+359,214,Worst product ever <br> http://shop.com/p/12,1,negative
+360,217,"Very good, will buy again http://shop.com/p/12",5,positive
+361,211,Amazing! Highly recommended http://shop.com/p/12,5,positive
+362,212,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+363,214,WORTH EVERY RUPEE :) ORDER #15954,5,positive
+364,202,Amazing! Highly recommended   ,5,positive
+365,202,Worth every rupee :) Contact: abc@mail.com,5,positive
+366,210,,1,negative
+367,204,"VERY GOOD, WILL BUY AGAIN ORDER #11924",5,positive
+368,215,Worst product ever <br>,1,negative
+369,210,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+370,201,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+371,217,WORTH EVERY RUPEE :) ORDER #73783,5,positive
+372,216,"Great product, loved it!   ",5,positive
+373,213,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+374,210,"Great product, loved it! Contact: abc@mail.com",5,positive
+375,211,"Very good, will buy again   ",5,positive
+376,220,"Very good, will buy again Order #79660",5,positive
+377,203,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+378,202,Not working after 2 days Contact: abc@mail.com,1,negative
+379,217,Excellent quality and fast delivery Order #34350,5,positive
+380,206,Terrible. Don't buy http://shop.com/p/12,1,negative
+381,203,Worst product ever <br>   ,1,negative
+382,209,Worth every rupee :) Contact: abc@mail.com,5,positive
+383,202,AMAZING! HIGHLY RECOMMENDED ORDER #65106,5,positive
+384,208,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+385,211,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+386,217,"It is okay, nothing special   ",3,neutral
+387,208,Worst product ever <br> http://shop.com/p/12,1,negative
+388,204,,5,positive
+389,201,"Very good, will buy again",5,positive
+390,204,"Great product, loved it!",5,positive
+391,210,"GREAT PRODUCT, LOVED IT! ORDER #30488",5,positive
+392,215,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+393,210,"IT IS OKAY, NOTHING SPECIAL HTTP://SHOP.COM/P/12",3,neutral
+394,214,,5,positive
+395,216,Fine for the price Order #75836,3,neutral
+396,207,WORTH EVERY RUPEE :),5,positive
+397,215,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+398,203,AVERAGE PRODUCT ORDER #11898,3,neutral
+399,211,"Great product, loved it!",5,positive
+400,209,TERRIBLE. DON'T BUY   ,1,negative
+401,210,AMAZING! HIGHLY RECOMMENDED,5,positive
+402,205,"Great product, loved it!   ",5,positive
+403,214,WORTH EVERY RUPEE :)   ,5,positive
+404,216,Worth every rupee :),5,positive
+405,219,"Very good, will buy again Order #83131",5,positive
+406,206,Excellent quality and fast delivery,5,positive
+407,218,"Great product, loved it!   ",5,positive
+408,205,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+409,204,Excellent quality and fast delivery   ,5,positive
+410,215,"Very good, will buy again Contact: abc@mail.com",5,positive
+411,218,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+412,208,AMAZING! HIGHLY RECOMMENDED,5,positive
+413,219,Average product Order #85817,3,neutral
+414,210,Amazing! Highly recommended   ,5,positive
+415,211,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+416,212,Very slow delivery... disappointed,1,negative
+417,214,"GREAT PRODUCT, LOVED IT!",5,positive
+418,208,Amazing! Highly recommended Order #65759,5,positive
+419,206,Amazing! Highly recommended   ,5,positive
+420,206,Worst product ever <br>,1,negative
+421,217,"Great product, loved it! http://shop.com/p/12",5,positive
+422,212,"Bad quality, waste of money!! Order #15225",1,negative
+423,202,Average product Contact: abc@mail.com,3,neutral
+424,212,Fine for the price,3,neutral
+425,206,Fine for the price,3,neutral
+426,215,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+427,219,"Very good, will buy again Order #76201",5,positive
+428,218,WORTH EVERY RUPEE :),5,positive
+429,203,"Great product, loved it! Contact: abc@mail.com",5,positive
+430,201,"Very good, will buy again   ",5,positive
+431,215,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+432,218,WORTH EVERY RUPEE :),5,positive
+433,209,Not working after 2 days   ,1,negative
+434,209,Excellent quality and fast delivery Order #19483,5,positive
+435,208,"BAD QUALITY, WASTE OF MONEY!! CONTACT: ABC@MAIL.COM",1,negative
+436,214,Excellent quality and fast delivery   ,5,positive
+437,201,Excellent quality and fast delivery   ,5,positive
+438,202,AVERAGE PRODUCT   ,3,neutral
+439,204,WORTH EVERY RUPEE :) ORDER #81397,5,positive
+440,206,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+441,215,"Very good, will buy again Contact: abc@mail.com",5,positive
+442,209,"GREAT PRODUCT, LOVED IT!",5,positive
+443,203,WORST PRODUCT EVER <BR> HTTP://SHOP.COM/P/12,1,negative
+444,209,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+445,218,Fine for the price   ,3,neutral
+446,217,Fine for the price Order #30075,3,neutral
+447,207,Very slow delivery... disappointed,1,negative
+448,213,WORTH EVERY RUPEE :) ORDER #44646,5,positive
+449,215,Amazing! Highly recommended http://shop.com/p/12,5,positive
+450,202,Worth every rupee :)   ,5,positive
+451,210,Amazing! Highly recommended Order #21043,5,positive
+452,220,Excellent quality and fast delivery   ,5,positive
+453,204,Worst product ever <br>,1,negative
+454,201,"Very good, will buy again Contact: abc@mail.com",5,positive
+455,207,Excellent quality and fast delivery,5,positive
+456,208,"Great product, loved it! Contact: abc@mail.com",5,positive
+457,218,Not working after 2 days Order #18324,1,negative
+458,220,Excellent quality and fast delivery Order #30043,5,positive
+459,211,Worth every rupee :) Contact: abc@mail.com,5,positive
+460,203,"Bad quality, waste of money!!",1,negative
+461,202,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+462,202,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+463,202,Very slow delivery... disappointed,1,negative
+464,216,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+465,204,EXCELLENT QUALITY AND FAST DELIVERY ORDER #52062,5,positive
+466,202,WORST PRODUCT EVER <BR>   ,1,negative
+467,206,TERRIBLE. DON'T BUY   ,1,negative
+468,215,Amazing! Highly recommended,5,positive
+469,207,,5,positive
+470,205,Worth every rupee :)   ,5,positive
+471,209,"GREAT PRODUCT, LOVED IT!   ",5,positive
+472,210,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+473,208,Amazing! Highly recommended,5,positive
+474,202,Worth every rupee :) Order #43732,5,positive
+475,214,Amazing! Highly recommended,5,positive
+476,204,"Very good, will buy again http://shop.com/p/12",5,positive
+477,212,Fine for the price   ,3,neutral
+478,220,EXCELLENT QUALITY AND FAST DELIVERY ORDER #79986,5,positive
+479,202,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+480,208,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+481,213,Worth every rupee :) Order #45793,5,positive
+482,214,Excellent quality and fast delivery,5,positive
+483,218,Excellent quality and fast delivery Order #12994,5,positive
+484,201,Worth every rupee :) Order #76691,5,positive
+485,202,Average product Order #12075,3,neutral
+486,210,"BAD QUALITY, WASTE OF MONEY!! CONTACT: ABC@MAIL.COM",1,negative
+487,202,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+488,214,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+489,212,"Very good, will buy again http://shop.com/p/12",5,positive
+490,209,Amazing! Highly recommended,5,positive
+491,202,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+492,215,"Great product, loved it! Order #64274",5,positive
+493,214,Worth every rupee :)   ,5,positive
+494,219,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+495,207,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+496,220,Amazing! Highly recommended   ,5,positive
+497,210,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+498,209,WORTH EVERY RUPEE :)   ,5,positive
+499,220,Excellent quality and fast delivery Order #84620,5,positive
+500,209,Worth every rupee :) http://shop.com/p/12,5,positive
+501,212,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+502,218,Average product Order #75544,3,neutral
+503,202,"Very good, will buy again http://shop.com/p/12",5,positive
+504,205,Worth every rupee :) Order #71648,5,positive
+505,213,Worth every rupee :) Order #60426,5,positive
+506,207,Worth every rupee :),5,positive
+507,219,"Very good, will buy again http://shop.com/p/12",5,positive
+508,213,"Very good, will buy again   ",5,positive
+509,216,Not working after 2 days   ,1,negative
+510,212,"BAD QUALITY, WASTE OF MONEY!! ORDER #41156",1,negative
+511,218,EXCELLENT QUALITY AND FAST DELIVERY ORDER #30778,5,positive
+512,201,WORTH EVERY RUPEE :),5,positive
+513,210,Amazing! Highly recommended Order #21957,5,positive
+514,213,NOT WORKING AFTER 2 DAYS CONTACT: ABC@MAIL.COM,1,negative
+515,209,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+516,210,Not working after 2 days Order #59116,1,negative
+517,212,WORST PRODUCT EVER <BR>,1,negative
+518,209,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+519,216,Amazing! Highly recommended   ,5,positive
+520,211,Amazing! Highly recommended   ,5,positive
+521,218,"Very good, will buy again Order #28463",5,positive
+522,218,"Very good, will buy again",5,positive
+523,211,Very slow delivery... disappointed   ,1,negative
+524,211,"Very good, will buy again",5,positive
+525,214,"Great product, loved it! http://shop.com/p/12",5,positive
+526,212,Worth every rupee :) http://shop.com/p/12,5,positive
+527,206,"Very good, will buy again",5,positive
+528,217,Terrible. Don't buy Order #27603,1,negative
+529,214,Worth every rupee :) Order #84182,5,positive
+530,216,"Great product, loved it!",5,positive
+531,213,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+532,215,Excellent quality and fast delivery   ,5,positive
+533,216,TERRIBLE. DON'T BUY   ,1,negative
+534,202,Terrible. Don't buy   ,1,negative
+535,208,EXCELLENT QUALITY AND FAST DELIVERY ORDER #39186,5,positive
+536,212,Very slow delivery... disappointed Order #21464,1,negative
+537,210,Worst product ever <br>   ,1,negative
+538,216,Fine for the price   ,3,neutral
+539,219,NOT WORKING AFTER 2 DAYS CONTACT: ABC@MAIL.COM,1,negative
+540,204,"Great product, loved it! Order #99633",5,positive
+541,217,,5,positive
+542,209,WORST PRODUCT EVER <BR>,1,negative
+543,216,"Great product, loved it! http://shop.com/p/12",5,positive
+544,213,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+545,219,Very slow delivery... disappointed Order #30744,1,negative
+546,204,Not working after 2 days   ,1,negative
+547,216,Worst product ever <br> Contact: abc@mail.com,1,negative
+548,204,Amazing! Highly recommended,5,positive
+549,208,AMAZING! HIGHLY RECOMMENDED ORDER #80059,5,positive
+550,207,Very slow delivery... disappointed,1,negative
+551,203,Worth every rupee :),5,positive
+552,203,"Bad quality, waste of money!!",1,negative
+553,220,Worth every rupee :),5,positive
+554,220,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+555,213,Terrible. Don't buy http://shop.com/p/12,1,negative
+556,213,"Very good, will buy again http://shop.com/p/12",5,positive
+557,212,Worth every rupee :)   ,5,positive
+558,209,Amazing! Highly recommended Order #32700,5,positive
+559,208,EXCELLENT QUALITY AND FAST DELIVERY ORDER #78312,5,positive
+560,212,NOT WORKING AFTER 2 DAYS HTTP://SHOP.COM/P/12,1,negative
+561,211,,3,neutral
+562,207,Amazing! Highly recommended,5,positive
+563,220,Terrible. Don't buy http://shop.com/p/12,1,negative
+564,219,Amazing! Highly recommended   ,5,positive
+565,201,Amazing! Highly recommended Order #14568,5,positive
+566,204,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+567,216,Not working after 2 days Contact: abc@mail.com,1,negative
+568,202,"Great product, loved it!   ",5,positive
+569,213,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+570,215,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+571,218,Worth every rupee :) http://shop.com/p/12,5,positive
+572,214,Average product,3,neutral
+573,209,WORTH EVERY RUPEE :) ORDER #23611,5,positive
+574,219,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+575,216,"VERY GOOD, WILL BUY AGAIN ORDER #62953",5,positive
+576,210,"Very good, will buy again Order #66373",5,positive
+577,213,"Very good, will buy again",5,positive
+578,214,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+579,211,Amazing! Highly recommended   ,5,positive
+580,201,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+581,201,"Very good, will buy again   ",5,positive
+582,202,"Great product, loved it! http://shop.com/p/12",5,positive
+583,202,Average product,3,neutral
+584,204,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+585,205,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+586,219,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+587,210,"Very good, will buy again Order #49649",5,positive
+588,218,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+589,210,Not working after 2 days   ,1,negative
+590,219,Amazing! Highly recommended Order #99995,5,positive
+591,206,Not working after 2 days Order #66722,1,negative
+592,210,"Very good, will buy again http://shop.com/p/12",5,positive
+593,212,"Very good, will buy again http://shop.com/p/12",5,positive
+594,205,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+595,204,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+596,215,Worth every rupee :) Order #31080,5,positive
+597,218,"Very good, will buy again",5,positive
+598,204,Average product,3,neutral
+599,216,Amazing! Highly recommended http://shop.com/p/12,5,positive
+600,217,Excellent quality and fast delivery Order #54307,5,positive
+601,206,Terrible. Don't buy   ,1,negative
+602,218,Fine for the price Order #40749,3,neutral
+603,213,Amazing! Highly recommended Order #17476,5,positive
+604,201,AMAZING! HIGHLY RECOMMENDED ORDER #60608,5,positive
+605,220,Amazing! Highly recommended http://shop.com/p/12,5,positive
+606,220,"Great product, loved it!   ",5,positive
+607,210,"Great product, loved it! http://shop.com/p/12",5,positive
+608,217,WORTH EVERY RUPEE :),5,positive
+609,209,Worth every rupee :) http://shop.com/p/12,5,positive
+610,202,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+611,215,Excellent quality and fast delivery Order #90224,5,positive
+612,204,"Very good, will buy again Order #36641",5,positive
+613,212,Terrible. Don't buy   ,1,negative
+614,208,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+615,201,"Great product, loved it! Contact: abc@mail.com",5,positive
+616,219,Terrible. Don't buy Contact: abc@mail.com,1,negative
+617,205,"VERY GOOD, WILL BUY AGAIN",5,positive
+618,220,Amazing! Highly recommended   ,5,positive
+619,217,EXCELLENT QUALITY AND FAST DELIVERY ORDER #68133,5,positive
+620,204,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+621,208,WORTH EVERY RUPEE :),5,positive
+622,210,Worst product ever <br> Contact: abc@mail.com,1,negative
+623,205,WORTH EVERY RUPEE :),5,positive
+624,213,Amazing! Highly recommended,5,positive
+625,209,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+626,219,Terrible. Don't buy Contact: abc@mail.com,1,negative
+627,212,TERRIBLE. DON'T BUY ORDER #35548,1,negative
+628,211,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+629,213,"It is okay, nothing special http://shop.com/p/12",3,neutral
+630,210,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+631,211,"Very good, will buy again Contact: abc@mail.com",5,positive
+632,219,"Very good, will buy again Contact: abc@mail.com",5,positive
+633,215,"Very good, will buy again   ",5,positive
+634,201,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+635,218,FINE FOR THE PRICE CONTACT: ABC@MAIL.COM,3,neutral
+636,213,Worth every rupee :)   ,5,positive
+637,218,Average product   ,3,neutral
+638,204,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+639,203,WORST PRODUCT EVER <BR>,1,negative
+640,217,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+641,207,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+642,212,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+643,210,Excellent quality and fast delivery Order #71346,5,positive
+644,218,Amazing! Highly recommended http://shop.com/p/12,5,positive
+645,217,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+646,208,Amazing! Highly recommended Order #65694,5,positive
+647,202,Worst product ever <br>,1,negative
+648,210,"Great product, loved it! Order #15421",5,positive
+649,210,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+650,216,Worth every rupee :) Order #23034,5,positive
+651,209,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+652,211,"VERY GOOD, WILL BUY AGAIN",5,positive
+653,208,FINE FOR THE PRICE,3,neutral
+654,220,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+655,220,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+656,204,Amazing! Highly recommended http://shop.com/p/12,5,positive
+657,216,Amazing! Highly recommended http://shop.com/p/12,5,positive
+658,205,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+659,219,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+660,201,VERY SLOW DELIVERY... DISAPPOINTED   ,1,negative
+661,208,"Very good, will buy again http://shop.com/p/12",5,positive
+662,203,"Very good, will buy again Order #24110",5,positive
+663,216,Worth every rupee :),5,positive
+664,208,"Great product, loved it!",5,positive
+665,206,Fine for the price Order #66929,3,neutral
+666,209,"GREAT PRODUCT, LOVED IT!",5,positive
+667,207,Excellent quality and fast delivery Order #57731,5,positive
+668,204,Worst product ever <br>,1,negative
+669,202,Amazing! Highly recommended http://shop.com/p/12,5,positive
+670,217,Fine for the price http://shop.com/p/12,3,neutral
+671,215,Worth every rupee :) http://shop.com/p/12,5,positive
+672,207,Very slow delivery... disappointed,1,negative
+673,206,Worth every rupee :) Contact: abc@mail.com,5,positive
+674,202,"Great product, loved it! Contact: abc@mail.com",5,positive
+675,209,Fine for the price http://shop.com/p/12,3,neutral
+676,206,,3,neutral
+677,206,Worth every rupee :) http://shop.com/p/12,5,positive
+678,219,Amazing! Highly recommended,5,positive
+679,208,"GREAT PRODUCT, LOVED IT!",5,positive
+680,218,EXCELLENT QUALITY AND FAST DELIVERY ORDER #58364,5,positive
+681,208,"BAD QUALITY, WASTE OF MONEY!! HTTP://SHOP.COM/P/12",1,negative
+682,219,Terrible. Don't buy http://shop.com/p/12,1,negative
+683,202,"VERY GOOD, WILL BUY AGAIN ORDER #21974",5,positive
+684,207,"Bad quality, waste of money!!",1,negative
+685,211,Very slow delivery... disappointed,1,negative
+686,205,Worst product ever <br> http://shop.com/p/12,1,negative
+687,213,WORST PRODUCT EVER <BR>,1,negative
+688,208,Excellent quality and fast delivery Order #32972,5,positive
+689,202,"Great product, loved it!",5,positive
+690,204,"Great product, loved it! Contact: abc@mail.com",5,positive
+691,206,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+692,203,Excellent quality and fast delivery Order #57859,5,positive
+693,202,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+694,205,"Great product, loved it!   ",5,positive
+695,204,"VERY GOOD, WILL BUY AGAIN",5,positive
+696,201,Fine for the price http://shop.com/p/12,3,neutral
+697,216,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+698,212,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+699,218,Amazing! Highly recommended   ,5,positive
+700,220,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+701,215,"GREAT PRODUCT, LOVED IT!",5,positive
+702,220,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+703,212,Fine for the price Order #35884,3,neutral
+704,206,WORTH EVERY RUPEE :) ORDER #31309,5,positive
+705,218,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+706,210,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+707,210,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+708,214,Fine for the price   ,3,neutral
+709,206,"Very good, will buy again   ",5,positive
+710,220,Worth every rupee :),5,positive
+711,219,Fine for the price Contact: abc@mail.com,3,neutral
+712,217,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+713,213,"Very good, will buy again   ",5,positive
+714,203,Not working after 2 days Order #43394,1,negative
+715,216,Very slow delivery... disappointed,1,negative
+716,218,Excellent quality and fast delivery Order #32975,5,positive
+717,213,Amazing! Highly recommended,5,positive
+718,216,EXCELLENT QUALITY AND FAST DELIVERY ORDER #29061,5,positive
+719,204,Fine for the price   ,3,neutral
+720,209,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+721,206,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+722,218,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+723,219,Amazing! Highly recommended   ,5,positive
+724,209,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+725,211,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+726,214,AMAZING! HIGHLY RECOMMENDED,5,positive
+727,219,"It is okay, nothing special   ",3,neutral
+728,203,"GREAT PRODUCT, LOVED IT!",5,positive
+729,207,AVERAGE PRODUCT HTTP://SHOP.COM/P/12,3,neutral
+730,220,"Great product, loved it!",5,positive
+731,209,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+732,202,Worth every rupee :)   ,5,positive
+733,204,Worst product ever <br> Order #36788,1,negative
+734,203,Amazing! Highly recommended,5,positive
+735,210,Fine for the price   ,3,neutral
+736,217,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+737,220,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+738,214,"Great product, loved it! Contact: abc@mail.com",5,positive
+739,204,"Great product, loved it!   ",5,positive
+740,219,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+741,208,"Very good, will buy again Contact: abc@mail.com",5,positive
+742,217,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+743,211,"Great product, loved it! Contact: abc@mail.com",5,positive
+744,218,Fine for the price Order #63142,3,neutral
+745,204,Not working after 2 days,1,negative
+746,219,Excellent quality and fast delivery,5,positive
+747,210,Amazing! Highly recommended,5,positive
+748,210,Amazing! Highly recommended   ,5,positive
+749,216,"VERY GOOD, WILL BUY AGAIN",5,positive
+750,203,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+751,213,"Bad quality, waste of money!!",1,negative
+752,216,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+753,218,Not working after 2 days Order #95366,1,negative
+754,213,,5,positive
+755,211,"Very good, will buy again Contact: abc@mail.com",5,positive
+756,207,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+757,213,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+758,216,"Great product, loved it!",5,positive
+759,203,Worth every rupee :) Order #51923,5,positive
+760,205,Worth every rupee :)   ,5,positive
+761,208,"Great product, loved it! Contact: abc@mail.com",5,positive
+762,206,"Very good, will buy again",5,positive
+763,208,Amazing! Highly recommended Order #28888,5,positive
+764,201,Terrible. Don't buy Contact: abc@mail.com,1,negative
+765,215,"Great product, loved it! Order #62954",5,positive
+766,217,"Very good, will buy again http://shop.com/p/12",5,positive
+767,210,Worth every rupee :) http://shop.com/p/12,5,positive
+768,217,Worth every rupee :),5,positive
+769,212,Terrible. Don't buy,1,negative
+770,207,Excellent quality and fast delivery   ,5,positive
+771,215,,5,positive
+772,220,"It is okay, nothing special http://shop.com/p/12",3,neutral
+773,217,"Great product, loved it! Order #70402",5,positive
+774,204,Worth every rupee :) Order #62586,5,positive
+775,220,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+776,207,"Bad quality, waste of money!!   ",1,negative
+777,212,Amazing! Highly recommended http://shop.com/p/12,5,positive
+778,204,Average product http://shop.com/p/12,3,neutral
+779,205,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+780,219,WORTH EVERY RUPEE :),5,positive
+781,202,"Very good, will buy again Contact: abc@mail.com",5,positive
+782,202,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+783,217,"Great product, loved it! http://shop.com/p/12",5,positive
+784,220,Excellent quality and fast delivery   ,5,positive
+785,203,"GREAT PRODUCT, LOVED IT! ORDER #76622",5,positive
+786,214,"Great product, loved it! Order #60179",5,positive
+787,214,Worth every rupee :) Contact: abc@mail.com,5,positive
+788,203,,3,neutral
+789,207,"Very good, will buy again Order #74564",5,positive
+790,208,"Great product, loved it! Contact: abc@mail.com",5,positive
+791,203,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+792,206,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+793,211,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+794,213,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+795,214,"Very good, will buy again Order #91691",5,positive
+796,211,Excellent quality and fast delivery   ,5,positive
+797,209,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+798,209,"GREAT PRODUCT, LOVED IT! ORDER #79997",5,positive
+799,219,"Great product, loved it! http://shop.com/p/12",5,positive
+800,220,"Very good, will buy again Contact: abc@mail.com",5,positive
+801,205,"Great product, loved it! Contact: abc@mail.com",5,positive
+802,212,"Great product, loved it! Order #75065",5,positive
+803,204,WORTH EVERY RUPEE :),5,positive
+804,207,Excellent quality and fast delivery   ,5,positive
+805,209,Not working after 2 days Order #69425,1,negative
+806,208,Amazing! Highly recommended,5,positive
+807,204,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+808,215,"Great product, loved it!",5,positive
+809,213,Not working after 2 days   ,1,negative
+810,217,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+811,211,Amazing! Highly recommended,5,positive
+812,206,"VERY GOOD, WILL BUY AGAIN",5,positive
+813,214,"Very good, will buy again http://shop.com/p/12",5,positive
+814,213,Fine for the price Order #67564,3,neutral
+815,216,"Great product, loved it!   ",5,positive
+816,208,"Very good, will buy again",5,positive
+817,220,WORST PRODUCT EVER <BR> HTTP://SHOP.COM/P/12,1,negative
+818,220,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+819,212,Worth every rupee :) Contact: abc@mail.com,5,positive
+820,217,Worst product ever <br> Contact: abc@mail.com,1,negative
+821,208,Average product Order #26390,3,neutral
+822,216,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+823,201,"It is okay, nothing special http://shop.com/p/12",3,neutral
+824,218,Not working after 2 days   ,1,negative
+825,220,"IT IS OKAY, NOTHING SPECIAL HTTP://SHOP.COM/P/12",3,neutral
+826,209,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+827,209,Amazing! Highly recommended Order #26735,5,positive
+828,202,Very slow delivery... disappointed Order #54492,1,negative
+829,217,"Great product, loved it!   ",5,positive
+830,218,Worth every rupee :) http://shop.com/p/12,5,positive
+831,208,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+832,212,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+833,208,"Bad quality, waste of money!!",1,negative
+834,202,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+835,206,"Very good, will buy again",5,positive
+836,208,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+837,205,Excellent quality and fast delivery,5,positive
+838,209,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+839,218,Amazing! Highly recommended   ,5,positive
+840,218,"Great product, loved it! Contact: abc@mail.com",5,positive
+841,203,Worth every rupee :) http://shop.com/p/12,5,positive
+842,203,"Great product, loved it! Order #46702",5,positive
+843,217,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+844,206,"Very good, will buy again http://shop.com/p/12",5,positive
+845,206,"BAD QUALITY, WASTE OF MONEY!! ORDER #54030",1,negative
+846,220,"Great product, loved it! http://shop.com/p/12",5,positive
+847,208,"BAD QUALITY, WASTE OF MONEY!!",1,negative
+848,204,"BAD QUALITY, WASTE OF MONEY!! HTTP://SHOP.COM/P/12",1,negative
+849,212,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+850,204,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+851,207,FINE FOR THE PRICE,3,neutral
+852,218,,5,positive
+853,211,Worth every rupee :),5,positive
+854,218,"IT IS OKAY, NOTHING SPECIAL",3,neutral
+855,203,Excellent quality and fast delivery Order #21609,5,positive
+856,202,Not working after 2 days,1,negative
+857,210,Worth every rupee :),5,positive
+858,216,"GREAT PRODUCT, LOVED IT! ORDER #48748",5,positive
+859,208,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+860,212,TERRIBLE. DON'T BUY ORDER #10399,1,negative
+861,212,Amazing! Highly recommended Order #89236,5,positive
+862,209,"Bad quality, waste of money!! Order #79466",1,negative
+863,209,Amazing! Highly recommended http://shop.com/p/12,5,positive
+864,216,Worth every rupee :) http://shop.com/p/12,5,positive
+865,218,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+866,213,Worth every rupee :) Order #46878,5,positive
+867,217,"It is okay, nothing special",3,neutral
+868,220,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+869,214,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+870,202,WORTH EVERY RUPEE :) ORDER #29350,5,positive
+871,203,WORST PRODUCT EVER <BR>   ,1,negative
+872,214,Amazing! Highly recommended,5,positive
+873,218,"Great product, loved it! Contact: abc@mail.com",5,positive
+874,212,Amazing! Highly recommended http://shop.com/p/12,5,positive
+875,202,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+876,211,"Very good, will buy again http://shop.com/p/12",5,positive
+877,211,Terrible. Don't buy,1,negative
+878,206,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+879,203,Amazing! Highly recommended   ,5,positive
+880,215,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+881,219,"Very good, will buy again   ",5,positive
+882,220,WORTH EVERY RUPEE :) ORDER #47202,5,positive
+883,204,AVERAGE PRODUCT HTTP://SHOP.COM/P/12,3,neutral
+884,217,"Great product, loved it! Contact: abc@mail.com",5,positive
+885,216,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+886,205,"Great product, loved it! Contact: abc@mail.com",5,positive
+887,216,"Great product, loved it! Order #79205",5,positive
+888,215,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+889,210,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+890,202,NOT WORKING AFTER 2 DAYS,1,negative
+891,206,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+892,206,Worth every rupee :)   ,5,positive
+893,214,"Great product, loved it! http://shop.com/p/12",5,positive
+894,214,TERRIBLE. DON'T BUY ORDER #68597,1,negative
+895,208,Worth every rupee :) http://shop.com/p/12,5,positive
+896,210,Not working after 2 days http://shop.com/p/12,1,negative
+897,218,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+898,206,Worth every rupee :)   ,5,positive
+899,217,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+900,207,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+901,208,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+902,213,EXCELLENT QUALITY AND FAST DELIVERY ORDER #78271,5,positive
+903,213,"Very good, will buy again Contact: abc@mail.com",5,positive
+904,217,Excellent quality and fast delivery Order #30772,5,positive
+905,218,"Great product, loved it!",5,positive
+906,210,"Great product, loved it! http://shop.com/p/12",5,positive
+907,212,"Very good, will buy again http://shop.com/p/12",5,positive
+908,202,"Great product, loved it!   ",5,positive
+909,210,AMAZING! HIGHLY RECOMMENDED,5,positive
+910,216,Worth every rupee :)   ,5,positive
+911,206,NOT WORKING AFTER 2 DAYS HTTP://SHOP.COM/P/12,1,negative
+912,219,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+913,214,Worth every rupee :),5,positive
+914,214,"Great product, loved it! http://shop.com/p/12",5,positive
+915,205,Fine for the price http://shop.com/p/12,3,neutral
+916,205,"It is okay, nothing special   ",3,neutral
+917,219,Worth every rupee :),5,positive
+918,214,,5,positive
+919,219,TERRIBLE. DON'T BUY,1,negative
+920,201,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+921,217,,5,positive
+922,204,"It is okay, nothing special Order #77262",3,neutral
+923,202,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+924,207,Excellent quality and fast delivery   ,5,positive
+925,216,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+926,205,Excellent quality and fast delivery   ,5,positive
+927,219,Excellent quality and fast delivery Order #47190,5,positive
+928,208,Worth every rupee :) Contact: abc@mail.com,5,positive
+929,208,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+930,202,"Bad quality, waste of money!!   ",1,negative
+931,214,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+932,214,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+933,201,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+934,220,"Very good, will buy again http://shop.com/p/12",5,positive
+935,208,"Very good, will buy again",5,positive
+936,202,Amazing! Highly recommended http://shop.com/p/12,5,positive
+937,202,Worth every rupee :),5,positive
+938,210,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+939,207,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+940,205,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+941,215,Amazing! Highly recommended,5,positive
+942,217,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+943,220,Excellent quality and fast delivery,5,positive
+944,208,Worth every rupee :) Contact: abc@mail.com,5,positive
+945,217,"GREAT PRODUCT, LOVED IT!",5,positive
+946,219,"GREAT PRODUCT, LOVED IT! ORDER #14188",5,positive
+947,216,AMAZING! HIGHLY RECOMMENDED ORDER #17668,5,positive
+948,206,Not working after 2 days Order #40919,1,negative
+949,218,Amazing! Highly recommended Order #15846,5,positive
+950,216,Worth every rupee :)   ,5,positive
+951,202,Amazing! Highly recommended,5,positive
+952,216,Amazing! Highly recommended   ,5,positive
+953,202,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+954,212,Amazing! Highly recommended,5,positive
+955,201,"Great product, loved it! Contact: abc@mail.com",5,positive
+956,205,"Great product, loved it! Contact: abc@mail.com",5,positive
+957,212,WORTH EVERY RUPEE :),5,positive
+958,208,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+959,213,Excellent quality and fast delivery Order #71571,5,positive
+960,209,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+961,214,"VERY GOOD, WILL BUY AGAIN",5,positive
+962,208,Worth every rupee :)   ,5,positive
+963,212,Terrible. Don't buy Order #70516,1,negative
+964,209,"Great product, loved it! Order #90665",5,positive
+965,202,Excellent quality and fast delivery   ,5,positive
+966,214,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+967,204,"Great product, loved it!",5,positive
+968,220,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+969,205,Not working after 2 days Order #47985,1,negative
+970,220,"Very good, will buy again   ",5,positive
+971,205,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+972,203,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+973,209,"GREAT PRODUCT, LOVED IT!",5,positive
+974,212,Amazing! Highly recommended   ,5,positive
+975,207,Terrible. Don't buy Order #60613,1,negative
+976,211,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+977,201,Very slow delivery... disappointed,1,negative
+978,212,Amazing! Highly recommended,5,positive
+979,201,Worth every rupee :)   ,5,positive
+980,203,Amazing! Highly recommended http://shop.com/p/12,5,positive
+981,214,"IT IS OKAY, NOTHING SPECIAL",3,neutral
+982,207,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+983,213,WORTH EVERY RUPEE :),5,positive
+984,209,Worst product ever <br>,1,negative
+985,216,,5,positive
+986,203,Worst product ever <br> Order #46427,1,negative
+987,215,Worth every rupee :),5,positive
+988,205,"Very good, will buy again Order #26087",5,positive
+989,218,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+990,212,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+991,203,Not working after 2 days Order #48422,1,negative
+992,215,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+993,207,Average product Order #12068,3,neutral
+994,220,VERY SLOW DELIVERY... DISAPPOINTED HTTP://SHOP.COM/P/12,1,negative
+995,220,Worth every rupee :)   ,5,positive
+996,208,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+997,208,"GREAT PRODUCT, LOVED IT!",5,positive
+998,209,FINE FOR THE PRICE CONTACT: ABC@MAIL.COM,3,neutral
+999,215,Terrible. Don't buy Order #93796,1,negative
+1000,208,Terrible. Don't buy http://shop.com/p/12,1,negative
+1001,211,TERRIBLE. DON'T BUY,1,negative
+1002,202,Amazing! Highly recommended   ,5,positive
+1003,219,WORST PRODUCT EVER <BR>   ,1,negative
+1004,202,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1005,205,"It is okay, nothing special Order #58798",3,neutral
+1006,209,WORTH EVERY RUPEE :),5,positive
+1007,203,AMAZING! HIGHLY RECOMMENDED,5,positive
+1008,210,Fine for the price   ,3,neutral
+1009,207,"Very good, will buy again   ",5,positive
+1010,217,Fine for the price   ,3,neutral
+1011,204,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+1012,201,Average product http://shop.com/p/12,3,neutral
+1013,218,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1014,213,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+1015,218,"BAD QUALITY, WASTE OF MONEY!! ORDER #88840",1,negative
+1016,211,"BAD QUALITY, WASTE OF MONEY!! ORDER #94613",1,negative
+1017,210,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1018,209,,1,negative
+1019,219,Worth every rupee :),5,positive
+1020,211,"GREAT PRODUCT, LOVED IT! ORDER #74323",5,positive
+1021,203,Terrible. Don't buy Order #41335,1,negative
+1022,220,Fine for the price Contact: abc@mail.com,3,neutral
+1023,210,Worth every rupee :)   ,5,positive
+1024,207,AMAZING! HIGHLY RECOMMENDED,5,positive
+1025,210,"Very good, will buy again   ",5,positive
+1026,215,"Very good, will buy again Order #75473",5,positive
+1027,211,"GREAT PRODUCT, LOVED IT! ORDER #56951",5,positive
+1028,202,"It is okay, nothing special http://shop.com/p/12",3,neutral
+1029,216,Terrible. Don't buy   ,1,negative
+1030,213,"VERY GOOD, WILL BUY AGAIN",5,positive
+1031,203,"Bad quality, waste of money!!   ",1,negative
+1032,210,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+1033,202,"Very good, will buy again Contact: abc@mail.com",5,positive
+1034,209,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1035,215,AMAZING! HIGHLY RECOMMENDED ORDER #82637,5,positive
+1036,209,"Very good, will buy again   ",5,positive
+1037,218,Amazing! Highly recommended,5,positive
+1038,205,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1039,217,Amazing! Highly recommended http://shop.com/p/12,5,positive
+1040,206,Terrible. Don't buy   ,1,negative
+1041,202,Amazing! Highly recommended,5,positive
+1042,212,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1043,202,Excellent quality and fast delivery,5,positive
+1044,204,Fine for the price Order #23568,3,neutral
+1045,214,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+1046,219,"Great product, loved it! Contact: abc@mail.com",5,positive
+1047,201,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+1048,205,Very slow delivery... disappointed Order #22083,1,negative
+1049,215,FINE FOR THE PRICE,3,neutral
+1050,213,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1051,211,Worth every rupee :) Order #40428,5,positive
+1052,209,Worth every rupee :) Contact: abc@mail.com,5,positive
+1053,215,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1054,201,"Great product, loved it! http://shop.com/p/12",5,positive
+1055,209,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+1056,207,AMAZING! HIGHLY RECOMMENDED ORDER #88352,5,positive
+1057,208,"Very good, will buy again Contact: abc@mail.com",5,positive
+1058,203,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+1059,207,Excellent quality and fast delivery,5,positive
+1060,201,Worth every rupee :)   ,5,positive
+1061,207,Worst product ever <br> http://shop.com/p/12,1,negative
+1062,208,"Very good, will buy again   ",5,positive
+1063,207,"Great product, loved it! http://shop.com/p/12",5,positive
+1064,204,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1065,207,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+1066,207,"Great product, loved it! Order #93958",5,positive
+1067,205,"Great product, loved it! Contact: abc@mail.com",5,positive
+1068,216,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1069,217,Worth every rupee :) Order #23379,5,positive
+1070,202,"Very good, will buy again Order #70719",5,positive
+1071,210,"GREAT PRODUCT, LOVED IT!",5,positive
+1072,214,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1073,215,Amazing! Highly recommended   ,5,positive
+1074,214,WORST PRODUCT EVER <BR> HTTP://SHOP.COM/P/12,1,negative
+1075,208,WORST PRODUCT EVER <BR>   ,1,negative
+1076,211,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+1077,208,Average product http://shop.com/p/12,3,neutral
+1078,217,WORTH EVERY RUPEE :),5,positive
+1079,216,Worth every rupee :),5,positive
+1080,218,AVERAGE PRODUCT,3,neutral
+1081,208,Excellent quality and fast delivery   ,5,positive
+1082,215,Not working after 2 days http://shop.com/p/12,1,negative
+1083,214,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1084,201,Very slow delivery... disappointed Order #49071,1,negative
+1085,215,"Very good, will buy again",5,positive
+1086,216,"Great product, loved it! Order #63270",5,positive
+1087,202,NOT WORKING AFTER 2 DAYS HTTP://SHOP.COM/P/12,1,negative
+1088,207,"VERY GOOD, WILL BUY AGAIN",5,positive
+1089,211,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+1090,202,"Very good, will buy again Contact: abc@mail.com",5,positive
+1091,216,Worth every rupee :) Order #53319,5,positive
+1092,219,AMAZING! HIGHLY RECOMMENDED CONTACT: ABC@MAIL.COM,5,positive
+1093,207,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+1094,210,Not working after 2 days Order #31799,1,negative
+1095,214,Very slow delivery... disappointed   ,1,negative
+1096,203,"Very good, will buy again Order #76820",5,positive
+1097,207,"Very good, will buy again",5,positive
+1098,219,"GREAT PRODUCT, LOVED IT!   ",5,positive
+1099,212,Worth every rupee :)   ,5,positive
+1100,201,"Very good, will buy again   ",5,positive
+1101,213,Worth every rupee :) Contact: abc@mail.com,5,positive
+1102,202,"Great product, loved it! Order #41670",5,positive
+1103,208,"Great product, loved it! Contact: abc@mail.com",5,positive
+1104,214,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+1105,217,Worth every rupee :) Contact: abc@mail.com,5,positive
+1106,208,Fine for the price Contact: abc@mail.com,3,neutral
+1107,209,Not working after 2 days http://shop.com/p/12,1,negative
+1108,203,TERRIBLE. DON'T BUY HTTP://SHOP.COM/P/12,1,negative
+1109,215,"Great product, loved it!   ",5,positive
+1110,216,Average product Contact: abc@mail.com,3,neutral
+1111,213,Excellent quality and fast delivery,5,positive
+1112,212,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1113,204,Worth every rupee :) Order #69172,5,positive
+1114,205,Worst product ever <br> Order #63951,1,negative
+1115,203,"BAD QUALITY, WASTE OF MONEY!!   ",1,negative
+1116,206,"Very good, will buy again http://shop.com/p/12",5,positive
+1117,208,Worth every rupee :) http://shop.com/p/12,5,positive
+1118,212,FINE FOR THE PRICE   ,3,neutral
+1119,207,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1120,217,"Very good, will buy again Contact: abc@mail.com",5,positive
+1121,209,Excellent quality and fast delivery   ,5,positive
+1122,207,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1123,219,"GREAT PRODUCT, LOVED IT! ORDER #65530",5,positive
+1124,202,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1125,216,Terrible. Don't buy http://shop.com/p/12,1,negative
+1126,215,WORTH EVERY RUPEE :),5,positive
+1127,214,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1128,212,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1129,206,Average product Contact: abc@mail.com,3,neutral
+1130,213,Worth every rupee :) Contact: abc@mail.com,5,positive
+1131,210,"Very good, will buy again Contact: abc@mail.com",5,positive
+1132,211,AVERAGE PRODUCT,3,neutral
+1133,204,Worst product ever <br>,1,negative
+1134,211,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+1135,214,TERRIBLE. DON'T BUY,1,negative
+1136,204,Worst product ever <br> http://shop.com/p/12,1,negative
+1137,219,Terrible. Don't buy,1,negative
+1138,205,,5,positive
+1139,220,Worth every rupee :) Order #63679,5,positive
+1140,211,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+1141,202,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+1142,203,Very slow delivery... disappointed Order #61271,1,negative
+1143,203,"VERY GOOD, WILL BUY AGAIN ORDER #65547",5,positive
+1144,205,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1145,217,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+1146,215,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1147,214,Not working after 2 days Contact: abc@mail.com,1,negative
+1148,204,"Great product, loved it!",5,positive
+1149,207,,1,negative
+1150,206,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1151,215,"Very good, will buy again http://shop.com/p/12",5,positive
+1152,213,WORST PRODUCT EVER <BR>,1,negative
+1153,212,Excellent quality and fast delivery   ,5,positive
+1154,204,WORST PRODUCT EVER <BR> ORDER #31148,1,negative
+1155,217,Amazing! Highly recommended Order #28075,5,positive
+1156,212,Worst product ever <br> Order #32604,1,negative
+1157,206,"Great product, loved it!",5,positive
+1158,201,"Very good, will buy again http://shop.com/p/12",5,positive
+1159,209,WORTH EVERY RUPEE :),5,positive
+1160,212,Very slow delivery... disappointed   ,1,negative
+1161,209,Excellent quality and fast delivery,5,positive
+1162,216,"Great product, loved it! http://shop.com/p/12",5,positive
+1163,203,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1164,220,Worth every rupee :) http://shop.com/p/12,5,positive
+1165,211,"Great product, loved it! Order #88006",5,positive
+1166,205,"Very good, will buy again   ",5,positive
+1167,203,Average product http://shop.com/p/12,3,neutral
+1168,209,"Great product, loved it!",5,positive
+1169,215,,5,positive
+1170,212,Worst product ever <br>   ,1,negative
+1171,201,"Very good, will buy again   ",5,positive
+1172,208,Very slow delivery... disappointed Order #37304,1,negative
+1173,214,NOT WORKING AFTER 2 DAYS CONTACT: ABC@MAIL.COM,1,negative
+1174,220,Worst product ever <br> Contact: abc@mail.com,1,negative
+1175,204,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1176,211,Amazing! Highly recommended,5,positive
+1177,205,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+1178,216,NOT WORKING AFTER 2 DAYS HTTP://SHOP.COM/P/12,1,negative
+1179,215,"Great product, loved it!   ",5,positive
+1180,217,Terrible. Don't buy http://shop.com/p/12,1,negative
+1181,210,"Great product, loved it! Contact: abc@mail.com",5,positive
+1182,219,"GREAT PRODUCT, LOVED IT! ORDER #32486",5,positive
+1183,211,Very slow delivery... disappointed   ,1,negative
+1184,209,TERRIBLE. DON'T BUY,1,negative
+1185,212,TERRIBLE. DON'T BUY,1,negative
+1186,209,"Great product, loved it!",5,positive
+1187,212,"Great product, loved it!",5,positive
+1188,208,AMAZING! HIGHLY RECOMMENDED ORDER #53742,5,positive
+1189,206,Amazing! Highly recommended,5,positive
+1190,210,"Very good, will buy again Contact: abc@mail.com",5,positive
+1191,215,WORST PRODUCT EVER <BR> HTTP://SHOP.COM/P/12,1,negative
+1192,216,Excellent quality and fast delivery,5,positive
+1193,201,Worth every rupee :) Order #97380,5,positive
+1194,215,"Bad quality, waste of money!!   ",1,negative
+1195,220,VERY SLOW DELIVERY... DISAPPOINTED   ,1,negative
+1196,219,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1197,207,Worst product ever <br>,1,negative
+1198,206,"Very good, will buy again   ",5,positive
+1199,220,"Great product, loved it! Contact: abc@mail.com",5,positive
+1200,219,"Bad quality, waste of money!!",1,negative
+1201,210,,5,positive
+1202,202,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1203,219,Worth every rupee :)   ,5,positive
+1204,219,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1205,206,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+1206,220,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+1207,209,"VERY GOOD, WILL BUY AGAIN ORDER #12881",5,positive
+1208,201,EXCELLENT QUALITY AND FAST DELIVERY ORDER #81852,5,positive
+1209,219,Worth every rupee :) http://shop.com/p/12,5,positive
+1210,217,"Great product, loved it!",5,positive
+1211,214,"Great product, loved it!",5,positive
+1212,205,"Very good, will buy again Order #87296",5,positive
+1213,220,Excellent quality and fast delivery,5,positive
+1214,201,"Very good, will buy again",5,positive
+1215,202,"Great product, loved it! Contact: abc@mail.com",5,positive
+1216,207,Excellent quality and fast delivery Order #94362,5,positive
+1217,219,WORTH EVERY RUPEE :) CONTACT: ABC@MAIL.COM,5,positive
+1218,217,Amazing! Highly recommended,5,positive
+1219,219,"Great product, loved it! http://shop.com/p/12",5,positive
+1220,201,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+1221,204,Worth every rupee :) Contact: abc@mail.com,5,positive
+1222,216,Amazing! Highly recommended,5,positive
+1223,210,"It is okay, nothing special",3,neutral
+1224,219,"IT IS OKAY, NOTHING SPECIAL HTTP://SHOP.COM/P/12",3,neutral
+1225,220,Fine for the price http://shop.com/p/12,3,neutral
+1226,213,Worth every rupee :) Contact: abc@mail.com,5,positive
+1227,216,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1228,219,Very slow delivery... disappointed,1,negative
+1229,203,Worth every rupee :) Contact: abc@mail.com,5,positive
+1230,212,Excellent quality and fast delivery,5,positive
+1231,204,WORST PRODUCT EVER <BR> ORDER #47316,1,negative
+1232,205,WORST PRODUCT EVER <BR> CONTACT: ABC@MAIL.COM,1,negative
+1233,202,AMAZING! HIGHLY RECOMMENDED ORDER #35657,5,positive
+1234,201,WORST PRODUCT EVER <BR> HTTP://SHOP.COM/P/12,1,negative
+1235,207,"Great product, loved it! http://shop.com/p/12",5,positive
+1236,207,"BAD QUALITY, WASTE OF MONEY!! HTTP://SHOP.COM/P/12",1,negative
+1237,211,"Bad quality, waste of money!! Order #80399",1,negative
+1238,201,"Very good, will buy again Order #76093",5,positive
+1239,208,"Very good, will buy again Order #44735",5,positive
+1240,210,Excellent quality and fast delivery   ,5,positive
+1241,217,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1242,205,"VERY GOOD, WILL BUY AGAIN",5,positive
+1243,212,Excellent quality and fast delivery Order #56893,5,positive
+1244,216,Amazing! Highly recommended,5,positive
+1245,216,Worst product ever <br> Order #31992,1,negative
+1246,208,"It is okay, nothing special",3,neutral
+1247,216,Very slow delivery... disappointed Contact: abc@mail.com,1,negative
+1248,208,"Great product, loved it!   ",5,positive
+1249,207,"Very good, will buy again   ",5,positive
+1250,204,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1251,215,Terrible. Don't buy   ,1,negative
+1252,213,"Very good, will buy again",5,positive
+1253,220,Amazing! Highly recommended http://shop.com/p/12,5,positive
+1254,202,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1255,202,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+1256,211,Terrible. Don't buy   ,1,negative
+1257,208,"Bad quality, waste of money!!",1,negative
+1258,209,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+1259,219,AMAZING! HIGHLY RECOMMENDED ORDER #25315,5,positive
+1260,213,Excellent quality and fast delivery,5,positive
+1261,203,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1262,205,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1263,215,Worth every rupee :),5,positive
+1264,210,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1265,202,Fine for the price Order #88846,3,neutral
+1266,210,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+1267,208,"Great product, loved it! Order #92085",5,positive
+1268,210,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1269,218,AMAZING! HIGHLY RECOMMENDED,5,positive
+1270,218,Amazing! Highly recommended Order #24037,5,positive
+1271,213,Worth every rupee :),5,positive
+1272,215,Worst product ever <br>,1,negative
+1273,203,"Bad quality, waste of money!! Order #72631",1,negative
+1274,214,Amazing! Highly recommended,5,positive
+1275,204,Terrible. Don't buy   ,1,negative
+1276,204,"Great product, loved it!",5,positive
+1277,214,"Very good, will buy again   ",5,positive
+1278,205,Worth every rupee :)   ,5,positive
+1279,220,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1280,215,Worst product ever <br> Contact: abc@mail.com,1,negative
+1281,218,Worth every rupee :),5,positive
+1282,206,Excellent quality and fast delivery Order #47910,5,positive
+1283,215,Average product   ,3,neutral
+1284,203,"Very good, will buy again   ",5,positive
+1285,202,Worst product ever <br> Contact: abc@mail.com,1,negative
+1286,206,Worst product ever <br>,1,negative
+1287,219,,5,positive
+1288,204,,1,negative
+1289,220,Worth every rupee :) Contact: abc@mail.com,5,positive
+1290,205,"Very good, will buy again   ",5,positive
+1291,217,WORTH EVERY RUPEE :),5,positive
+1292,214,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+1293,212,Worst product ever <br> http://shop.com/p/12,1,negative
+1294,213,Amazing! Highly recommended,5,positive
+1295,205,VERY SLOW DELIVERY... DISAPPOINTED   ,1,negative
+1296,218,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+1297,203,"Bad quality, waste of money!! Order #45060",1,negative
+1298,214,Excellent quality and fast delivery Order #70117,5,positive
+1299,209,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1300,202,"GREAT PRODUCT, LOVED IT! ORDER #82689",5,positive
+1301,220,"GREAT PRODUCT, LOVED IT!   ",5,positive
+1302,207,"Great product, loved it! Order #10695",5,positive
+1303,220,Amazing! Highly recommended   ,5,positive
+1304,208,"Very good, will buy again http://shop.com/p/12",5,positive
+1305,204,Worst product ever <br>,1,negative
+1306,211,"Very good, will buy again",5,positive
+1307,219,Terrible. Don't buy Order #94984,1,negative
+1308,202,FINE FOR THE PRICE ORDER #64062,3,neutral
+1309,204,"Very good, will buy again http://shop.com/p/12",5,positive
+1310,219,"Very good, will buy again http://shop.com/p/12",5,positive
+1311,219,,5,positive
+1312,211,Worst product ever <br>   ,1,negative
+1313,204,"Very good, will buy again Contact: abc@mail.com",5,positive
+1314,213,"VERY GOOD, WILL BUY AGAIN ORDER #64461",5,positive
+1315,214,Amazing! Highly recommended   ,5,positive
+1316,204,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1317,204,Average product Contact: abc@mail.com,3,neutral
+1318,203,Worth every rupee :) Order #66638,5,positive
+1319,219,Not working after 2 days http://shop.com/p/12,1,negative
+1320,214,Amazing! Highly recommended   ,5,positive
+1321,219,"Very good, will buy again Contact: abc@mail.com",5,positive
+1322,207,Terrible. Don't buy Contact: abc@mail.com,1,negative
+1323,203,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1324,211,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1325,219,Terrible. Don't buy Contact: abc@mail.com,1,negative
+1326,211,Worth every rupee :) http://shop.com/p/12,5,positive
+1327,217,Excellent quality and fast delivery   ,5,positive
+1328,220,"Very good, will buy again Contact: abc@mail.com",5,positive
+1329,213,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+1330,206,"VERY GOOD, WILL BUY AGAIN ORDER #37184",5,positive
+1331,214,TERRIBLE. DON'T BUY   ,1,negative
+1332,220,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1333,213,Worth every rupee :) Order #23141,5,positive
+1334,204,"Great product, loved it!   ",5,positive
+1335,201,"GREAT PRODUCT, LOVED IT!",5,positive
+1336,202,Worst product ever <br> http://shop.com/p/12,1,negative
+1337,209,"GREAT PRODUCT, LOVED IT!",5,positive
+1338,202,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1339,202,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1340,216,Worth every rupee :) http://shop.com/p/12,5,positive
+1341,207,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+1342,220,Excellent quality and fast delivery   ,5,positive
+1343,206,"Bad quality, waste of money!! Contact: abc@mail.com",1,negative
+1344,205,Amazing! Highly recommended,5,positive
+1345,208,Fine for the price   ,3,neutral
+1346,215,Excellent quality and fast delivery   ,5,positive
+1347,208,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+1348,205,"Very good, will buy again Contact: abc@mail.com",5,positive
+1349,212,"Bad quality, waste of money!! Order #96882",1,negative
+1350,215,AVERAGE PRODUCT ORDER #84758,3,neutral
+1351,207,Very slow delivery... disappointed   ,1,negative
+1352,201,"Great product, loved it!",5,positive
+1353,219,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+1354,218,"Very good, will buy again Order #42344",5,positive
+1355,208,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1356,211,"Very good, will buy again   ",5,positive
+1357,211,Terrible. Don't buy http://shop.com/p/12,1,negative
+1358,209,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1359,207,AMAZING! HIGHLY RECOMMENDED HTTP://SHOP.COM/P/12,5,positive
+1360,205,"Great product, loved it! http://shop.com/p/12",5,positive
+1361,217,Excellent quality and fast delivery   ,5,positive
+1362,208,"Great product, loved it! Order #88577",5,positive
+1363,211,"GREAT PRODUCT, LOVED IT! ORDER #10927",5,positive
+1364,218,WORTH EVERY RUPEE :)   ,5,positive
+1365,201,WORTH EVERY RUPEE :) HTTP://SHOP.COM/P/12,5,positive
+1366,214,Excellent quality and fast delivery   ,5,positive
+1367,207,Worth every rupee :),5,positive
+1368,218,WORTH EVERY RUPEE :) ORDER #54455,5,positive
+1369,215,Excellent quality and fast delivery,5,positive
+1370,217,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1371,208,"Very good, will buy again",5,positive
+1372,219,TERRIBLE. DON'T BUY CONTACT: ABC@MAIL.COM,1,negative
+1373,216,WORST PRODUCT EVER <BR>   ,1,negative
+1374,218,Terrible. Don't buy Contact: abc@mail.com,1,negative
+1375,211,"Great product, loved it! Contact: abc@mail.com",5,positive
+1376,204,FINE FOR THE PRICE HTTP://SHOP.COM/P/12,3,neutral
+1377,218,Not working after 2 days   ,1,negative
+1378,211,"Bad quality, waste of money!!   ",1,negative
+1379,203,Excellent quality and fast delivery Order #61956,5,positive
+1380,201,Terrible. Don't buy   ,1,negative
+1381,205,AMAZING! HIGHLY RECOMMENDED,5,positive
+1382,204,Worth every rupee :) http://shop.com/p/12,5,positive
+1383,215,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1384,207,Worth every rupee :) Contact: abc@mail.com,5,positive
+1385,219,Worth every rupee :) http://shop.com/p/12,5,positive
+1386,212,"Very good, will buy again   ",5,positive
+1387,204,Amazing! Highly recommended   ,5,positive
+1388,215,"Great product, loved it!",5,positive
+1389,208,Worth every rupee :) Order #10777,5,positive
+1390,214,"IT IS OKAY, NOTHING SPECIAL   ",3,neutral
+1391,220,"Very good, will buy again http://shop.com/p/12",5,positive
+1392,205,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+1393,210,AMAZING! HIGHLY RECOMMENDED,5,positive
+1394,214,AVERAGE PRODUCT CONTACT: ABC@MAIL.COM,3,neutral
+1395,213,Terrible. Don't buy Contact: abc@mail.com,1,negative
+1396,218,"IT IS OKAY, NOTHING SPECIAL   ",3,neutral
+1397,202,Worth every rupee :)   ,5,positive
+1398,217,Terrible. Don't buy Order #86580,1,negative
+1399,214,WORST PRODUCT EVER <BR>,1,negative
+1400,219,Worth every rupee :) http://shop.com/p/12,5,positive
+1401,215,Worth every rupee :)   ,5,positive
+1402,205,"Great product, loved it!",5,positive
+1403,211,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+1404,208,"Very good, will buy again",5,positive
+1405,203,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+1406,216,Not working after 2 days Order #55827,1,negative
+1407,201,"Great product, loved it! http://shop.com/p/12",5,positive
+1408,215,TERRIBLE. DON'T BUY ORDER #32786,1,negative
+1409,213,"Bad quality, waste of money!! http://shop.com/p/12",1,negative
+1410,209,"GREAT PRODUCT, LOVED IT! ORDER #57910",5,positive
+1411,203,VERY SLOW DELIVERY... DISAPPOINTED,1,negative
+1412,203,"Great product, loved it!",5,positive
+1413,212,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+1414,218,Worth every rupee :)   ,5,positive
+1415,213,"Bad quality, waste of money!!   ",1,negative
+1416,201,EXCELLENT QUALITY AND FAST DELIVERY CONTACT: ABC@MAIL.COM,5,positive
+1417,218,Amazing! Highly recommended Order #23964,5,positive
+1418,211,Amazing! Highly recommended Order #57917,5,positive
+1419,205,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1420,203,"Great product, loved it! Order #78976",5,positive
+1421,209,"Bad quality, waste of money!!   ",1,negative
+1422,205,"It is okay, nothing special   ",3,neutral
+1423,208,"Great product, loved it!   ",5,positive
+1424,206,"Bad quality, waste of money!!",1,negative
+1425,220,WORTH EVERY RUPEE :)   ,5,positive
+1426,207,"Great product, loved it! Contact: abc@mail.com",5,positive
+1427,213,WORTH EVERY RUPEE :)   ,5,positive
+1428,201,"Great product, loved it! Contact: abc@mail.com",5,positive
+1429,216,Amazing! Highly recommended Order #35025,5,positive
+1430,208,Worst product ever <br>,1,negative
+1431,218,Worst product ever <br> http://shop.com/p/12,1,negative
+1432,204,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1433,218,NOT WORKING AFTER 2 DAYS ORDER #47840,1,negative
+1434,218,"Very good, will buy again Contact: abc@mail.com",5,positive
+1435,208,NOT WORKING AFTER 2 DAYS CONTACT: ABC@MAIL.COM,1,negative
+1436,201,,1,negative
+1437,211,Fine for the price   ,3,neutral
+1438,214,EXCELLENT QUALITY AND FAST DELIVERY,5,positive
+1439,215,"GREAT PRODUCT, LOVED IT!",5,positive
+1440,213,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+1441,209,AMAZING! HIGHLY RECOMMENDED   ,5,positive
+1442,220,"Very good, will buy again",5,positive
+1443,213,Very slow delivery... disappointed http://shop.com/p/12,1,negative
+1444,205,Worth every rupee :) http://shop.com/p/12,5,positive
+1445,216,Amazing! Highly recommended   ,5,positive
+1446,218,EXCELLENT QUALITY AND FAST DELIVERY HTTP://SHOP.COM/P/12,5,positive
+1447,210,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1448,214,"VERY GOOD, WILL BUY AGAIN CONTACT: ABC@MAIL.COM",5,positive
+1449,218,Not working after 2 days,1,negative
+1450,206,EXCELLENT QUALITY AND FAST DELIVERY   ,5,positive
+1451,205,"Great product, loved it!   ",5,positive
+1452,201,Amazing! Highly recommended   ,5,positive
+1453,214,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+1454,217,FINE FOR THE PRICE,3,neutral
+1455,204,Average product,3,neutral
+1456,220,Excellent quality and fast delivery   ,5,positive
+1457,209,AVERAGE PRODUCT CONTACT: ABC@MAIL.COM,3,neutral
+1458,207,Worth every rupee :) http://shop.com/p/12,5,positive
+1459,204,Excellent quality and fast delivery,5,positive
+1460,203,AVERAGE PRODUCT   ,3,neutral
+1461,215,"GREAT PRODUCT, LOVED IT! HTTP://SHOP.COM/P/12",5,positive
+1462,215,Very slow delivery... disappointed Order #31521,1,negative
+1463,210,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1464,215,"Very good, will buy again Contact: abc@mail.com",5,positive
+1465,205,"VERY GOOD, WILL BUY AGAIN HTTP://SHOP.COM/P/12",5,positive
+1466,208,"VERY GOOD, WILL BUY AGAIN   ",5,positive
+1467,213,Worth every rupee :) Contact: abc@mail.com,5,positive
+1468,201,Worst product ever <br> http://shop.com/p/12,1,negative
+1469,213,"GREAT PRODUCT, LOVED IT! CONTACT: ABC@MAIL.COM",5,positive
+1470,217,Excellent quality and fast delivery http://shop.com/p/12,5,positive
+1471,209,Fine for the price Order #43895,3,neutral
+1472,218,Worth every rupee :) Contact: abc@mail.com,5,positive
+1473,209,"It is okay, nothing special Contact: abc@mail.com",3,neutral
+1474,206,Amazing! Highly recommended Order #51412,5,positive
+1475,202,Amazing! Highly recommended Contact: abc@mail.com,5,positive
+1476,218,WORTH EVERY RUPEE :) ORDER #28523,5,positive
+1477,208,"VERY GOOD, WILL BUY AGAIN",5,positive
+1478,212,Not working after 2 days   ,1,negative
+1479,209,"Great product, loved it! Contact: abc@mail.com",5,positive
+1480,217,Excellent quality and fast delivery   ,5,positive
+1481,218,NOT WORKING AFTER 2 DAYS CONTACT: ABC@MAIL.COM,1,negative
+1482,214,"Great product, loved it!",5,positive
+1483,217,"IT IS OKAY, NOTHING SPECIAL   ",3,neutral
+1484,204,"Bad quality, waste of money!!   ",1,negative
+1485,202,"Very good, will buy again Order #86804",5,positive
+1486,211,,3,neutral
+1487,218,"GREAT PRODUCT, LOVED IT!   ",5,positive
+1488,216,Worth every rupee :)   ,5,positive
+1489,220,"Very good, will buy again Order #68424",5,positive
+1490,204,Excellent quality and fast delivery Contact: abc@mail.com,5,positive
+1491,204,Amazing! Highly recommended http://shop.com/p/12,5,positive
+1492,209,"Very good, will buy again Contact: abc@mail.com",5,positive
+1493,210,Excellent quality and fast delivery Order #91426,5,positive
+1494,215,"Very good, will buy again   ",5,positive
+1495,202,"GREAT PRODUCT, LOVED IT! ORDER #28947",5,positive
+1496,217,Worth every rupee :)   ,5,positive
+1497,211,"Great product, loved it! http://shop.com/p/12",5,positive
+1498,201,TERRIBLE. DON'T BUY HTTP://SHOP.COM/P/12,1,negative
+1499,207,TERRIBLE. DON'T BUY HTTP://SHOP.COM/P/12,1,negative
+1500,204,Amazing! Highly recommended http://shop.com/p/12,5,positive

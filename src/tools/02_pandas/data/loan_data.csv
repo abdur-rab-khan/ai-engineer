@@ -1,0 +1,3001 @@
+loan_id,age,income,credit_score,loan_amount,employment_type,education,city,has_property,defaulted
+1,28.0,30013.0,733.0,67780.0,Salaried,Graduate,Hyderabad,No,0
+2,44.0,59778.0,687.0,59088.0,Self-Employed,Postgraduate,Pune,Yes,0
+3,28.0,50267.0,684.0,170593.0,Salaried,Graduate,Ahmedabad,Yes,0
+4,50.0,52498.0,679.0,214320.0,Business,Graduate,Bangalore,No,0
+5,30.0,42754.0,776.0,171447.0,Self-Employed,Postgraduate,Chennai,Yes,0
+6,33.0,,553.0,50573.0,Salaried,Postgraduate,Delhi,No,1
+7,46.0,25697.0,734.0,87668.0,Self-Employed,Graduate,Hyderabad,Yes,0
+8,,56413.0,644.0,281706.0,Salaried,Graduate,Kolkata,No,1
+9,51.0,59957.0,715.0,58191.0,Salaried,Graduate,Pune,No,0
+10,40.0,47409.0,716.0,135229.0,Salaried,Graduate,Delhi,No,0
+11,43.0,49704.0,731.0,93157.0,Salaried,Postgraduate,Hyderabad,No,0
+12,53.0,35596.0,791.0,144538.0,Salaried,Graduate,Delhi,Yes,0
+13,54.0,60061.0,584.0,117796.0,Student,Graduate,Chennai,Yes,1
+14,,51213.0,750.0,194667.0,Salaried,Postgraduate,Delhi,No,0
+15,28.0,42688.0,676.0,52167.0,Business,Graduate,Chennai,Yes,0
+16,39.0,67322.0,648.0,53949.0,Salaried,High School,Chennai,Yes,0
+17,25.0,62900.0,822.0,60916.0,Business,High School,Ahmedabad,No,0
+18,32.0,,729.0,32228.0,Self-Employed,Graduate,Delhi,No,0
+19,45.0,50983.0,651.0,220390.0,Self-Employed,Graduate,Ahmedabad,No,0
+20,26.0,30835.0,747.0,36291.0,Business,High School,Bangalore,No,0
+21,40.0,52790.0,677.0,34327.0,Salaried,Graduate,Delhi,No,0
+22,62.0,10000.0,650.0,43406.0,Self-Employed,Graduate,Ahmedabad,No,0
+23,24.0,53943.0,638.0,117972.0,Business,Graduate,Hyderabad,Yes,0
+24,31.0,64240.0,701.0,202311.0,Salaried,High School,Hyderabad,Yes,0
+25,33.0,47784.0,637.0,41911.0,Salaried,Graduate,Bangalore,Yes,0
+26,61.0,26706.0,691.0,122395.0,Student,,Delhi,No,0
+27,53.0,89127.0,742.0,246881.0,Business,Graduate,Mumbai,No,0
+28,29.0,73119.0,688.0,66031.0,Salaried,Postgraduate,Kolkata,Yes,0
+29,51.0,39379.0,818.0,132004.0,Business,High School,Mumbai,No,0
+30,21.0,44780.0,681.0,96055.0,Business,Graduate,Hyderabad,No,0
+31,56.0,10379.0,774.0,21696.0,Salaried,High School,Bangalore,Yes,0
+32,30.0,59468.0,748.0,138976.0,Salaried,High School,Kolkata,No,0
+33,52.0,22615.0,787.0,63018.0,Salaried,Graduate,Chennai,Yes,0
+34,42.0,63327.0,818.0,208154.0,Salaried,Graduate,Mumbai,No,0
+35,53.0,70519.0,557.0,81722.0,Salaried,Graduate,Delhi,No,1
+36,36.0,48595.0,699.0,189260.0,Student,Postgraduate,Delhi,No,0
+37,44.0,28711.0,672.0,17862.0,Self-Employed,Postgraduate,Chennai,No,0
+38,60.0,74980.0,688.0,273398.0,Business,High School,Mumbai,No,0
+39,56.0,50043.0,652.0,66299.0,Self-Employed,Graduate,Delhi,Yes,0
+40,44.0,51865.0,642.0,130218.0,Salaried,Graduate,Pune,Yes,0
+41,61.0,31369.0,603.0,94953.0,Self-Employed,Graduate,Delhi,No,1
+42,26.0,53861.0,687.0,183839.0,Self-Employed,Graduate,Pune,No,0
+43,51.0,45942.0,745.0,186509.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+44,48.0,23430.0,645.0,66140.0,Salaried,Graduate,Pune,No,1
+45,32.0,76800.0,657.0,342572.0,Business,Postgraduate,Mumbai,No,1
+46,38.0,85183.0,631.0,408685.0,Salaried,Graduate,Bangalore,No,0
+47,38.0,70364.0,610.0,344236.0,Salaried,Postgraduate,Hyderabad,Yes,0
+48,50.0,67377.0,663.0,130578.0,Self-Employed,Graduate,Pune,No,0
+49,48.0,85302.0,704.0,55001.0,Student,High School,Ahmedabad,Yes,0
+50,,29050.0,768.0,108098.0,Salaried,Graduate,Pune,Yes,0
+51,49.0,28810.0,597.0,47062.0,Salaried,Graduate,Bangalore,No,0
+52,64.0,41712.0,678.0,164954.0,Student,High School,Delhi,Yes,0
+53,57.0,55957.0,762.0,29238.0,Student,Graduate,Hyderabad,Yes,0
+54,46.0,44148.0,597.0,176474.0,Salaried,Postgraduate,Hyderabad,No,1
+55,21.0,29600.0,769.0,24143.0,Business,Postgraduate,Mumbai,No,0
+56,37.0,,649.0,223357.0,Business,Graduate,Kolkata,Yes,0
+57,26.0,48112.0,730.0,165068.0,Salaried,Graduate,Ahmedabad,No,0
+58,40.0,66826.0,665.0,82043.0,Business,Postgraduate,Ahmedabad,No,0
+59,64.0,50891.0,712.0,141742.0,Salaried,Postgraduate,Kolkata,No,0
+60,38.0,11909.0,793.0,33028.0,Business,High School,Mumbai,No,0
+61,56.0,57709.0,672.0,257132.0,Salaried,High School,Ahmedabad,Yes,1
+62,40.0,81636.0,750.0,236378.0,Self-Employed,High School,Pune,No,0
+63,46.0,50579.0,699.0,150581.0,Business,Graduate,Kolkata,Yes,0
+64,22.0,69739.0,625.0,134980.0,Salaried,Postgraduate,Delhi,No,0
+65,51.0,39898.0,670.0,3261970.0,Business,High School,Chennai,No,0
+66,31.0,61315.0,665.0,44536.0,Salaried,Graduate,Hyderabad,No,0
+67,41.0,35108.0,581.0,170477.0,Salaried,High School,Pune,No,1
+68,64.0,45070.0,712.0,145492.0,Business,High School,Bangalore,Yes,0
+69,30.0,45227.0,726.0,194725.0,Business,Graduate,Mumbai,No,0
+70,61.0,59534.0,737.0,239017.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+71,57.0,33517.0,780.0,49662.0,Business,Graduate,Chennai,Yes,0
+72,23.0,20702.0,747.0,37281.0,Salaried,Graduate,Ahmedabad,No,0
+73,37.0,59402.0,638.0,104016.0,Salaried,Graduate,Hyderabad,Yes,0
+74,64.0,58651.0,653.0,88846.0,Business,Postgraduate,Bangalore,No,0
+75,40.0,52250.0,739.0,29865.0,Business,Postgraduate,Hyderabad,Yes,0
+76,55.0,68658.0,707.0,289825.0,Salaried,Graduate,Bangalore,No,0
+77,61.0,45947.0,679.0,134181.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+78,21.0,55627.0,619.0,175800.0,Self-Employed,Graduate,Hyderabad,Yes,0
+79,53.0,,643.0,116650.0,Salaried,High School,Chennai,Yes,0
+80,61.0,44828.0,721.0,47501.0,Business,Graduate,Chennai,Yes,0
+81,46.0,56804.0,543.0,139878.0,Salaried,Postgraduate,Pune,Yes,1
+82,63.0,95332.0,516.0,173633.0,Salaried,Graduate,Kolkata,Yes,1
+83,51.0,64846.0,729.0,292732.0,Salaried,Postgraduate,Pune,Yes,0
+84,48.0,60972.0,643.0,222879.0,Self-Employed,Graduate,Mumbai,Yes,1
+85,26.0,65469.0,713.0,80655.0,Student,Postgraduate,Pune,Yes,0
+86,55.0,,790.0,36586.0,Salaried,Postgraduate,Mumbai,No,0
+87,58.0,56384.0,609.0,167328.0,Student,Postgraduate,Chennai,No,0
+88,35.0,68209.0,563.0,59175.0,Salaried,Postgraduate,Chennai,No,1
+89,27.0,51689.0,661.0,42022.0,Salaried,Graduate,Ahmedabad,No,0
+90,46.0,49136.0,632.0,57168.0,Business,,Pune,Yes,0
+91,62.0,31201.0,678.0,129398.0,Salaried,Graduate,Ahmedabad,Yes,0
+92,53.0,41332.0,718.0,175032.0,Salaried,Postgraduate,Chennai,Yes,0
+93,56.0,33330.0,703.0,107883.0,Self-Employed,Graduate,Pune,Yes,0
+94,45.0,69990.0,683.0,39917.0,Salaried,High School,Bangalore,Yes,0
+95,39.0,80033.0,754.0,154227.0,Business,Graduate,Ahmedabad,Yes,0
+96,34.0,88701.0,727.0,204375.0,Salaried,High School,Delhi,Yes,0
+97,,33000.0,667.0,58731.0,Salaried,Graduate,Mumbai,Yes,0
+98,49.0,36632.0,724.0,114111.0,Salaried,High School,Mumbai,No,0
+99,53.0,35006.0,572.0,27303.0,Salaried,Postgraduate,Chennai,No,0
+100,57.0,29629.0,754.0,17477.0,Self-Employed,Graduate,Kolkata,No,0
+101,64.0,29952.0,682.0,94211.0,Salaried,Postgraduate,Hyderabad,Yes,0
+102,57.0,39690.0,596.0,67091.0,Business,,Pune,No,0
+103,40.0,67490.0,651.0,242247.0,Salaried,Graduate,Delhi,No,0
+104,26.0,35643.0,753.0,142542.0,Salaried,Postgraduate,Mumbai,Yes,0
+105,45.0,71062.0,626.0,230934.0,Self-Employed,Graduate,Chennai,No,0
+106,40.0,,709.0,383158.0,Salaried,High School,Delhi,Yes,0
+107,62.0,55702.0,742.0,189006.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+108,22.0,74583.0,682.0,296645.0,Self-Employed,High School,Kolkata,No,0
+109,58.0,22775.0,619.0,77084.0,Salaried,Graduate,Kolkata,Yes,0
+110,48.0,38836.0,676.0,160179.0,Salaried,Graduate,Pune,No,0
+111,24.0,53788.0,581.0,121438.0,Business,Graduate,Bangalore,No,0
+112,31.0,54465.0,646.0,133690.0,Salaried,Graduate,Kolkata,Yes,0
+113,23.0,78585.0,602.0,157826.0,Self-Employed,High School,Mumbai,No,1
+114,61.0,30023.0,677.0,92896.0,Salaried,Graduate,Ahmedabad,Yes,0
+115,,39261.0,591.0,85820.0,Business,Graduate,Kolkata,Yes,0
+116,48.0,48300.0,686.0,238862.0,Salaried,Graduate,Mumbai,No,0
+117,43.0,39628.0,759.0,127345.0,Salaried,High School,Delhi,No,0
+118,38.0,29147.0,764.0,58605.0,Salaried,Graduate,Ahmedabad,No,0
+119,28.0,40469.0,593.0,112777.0,Self-Employed,Postgraduate,Chennai,Yes,1
+120,53.0,45089.0,633.0,180931.0,Salaried,Postgraduate,Bangalore,Yes,1
+121,26.0,78951.0,740.0,325872.0,Business,Postgraduate,Kolkata,No,0
+122,30.0,29595.0,729.0,99645.0,Salaried,Graduate,Chennai,No,0
+123,63.0,66304.0,637.0,33847.0,Business,Graduate,Ahmedabad,Yes,0
+124,25.0,75443.0,646.0,332610.0,Business,,Pune,No,0
+125,62.0,39748.0,686.0,182607.0,Business,High School,Hyderabad,Yes,0
+126,24.0,55198.0,552.0,244109.0,Self-Employed,Graduate,Hyderabad,Yes,1
+127,42.0,61519.0,717.0,216548.0,Self-Employed,Graduate,Mumbai,No,0
+128,46.0,58220.0,756.0,36210.0,Business,Graduate,Chennai,No,0
+129,25.0,51643.0,653.0,246777.0,Salaried,Postgraduate,Chennai,No,0
+130,60.0,36423.0,581.0,29325.0,Business,Graduate,Delhi,Yes,0
+131,63.0,63249.0,779.0,74171.0,Self-Employed,Graduate,Kolkata,No,0
+132,30.0,,695.0,141373.0,Business,Graduate,Pune,Yes,0
+133,30.0,50573.0,730.0,130384.0,Salaried,Postgraduate,Pune,Yes,0
+134,,53516.0,588.0,208520.0,Self-Employed,Graduate,Delhi,No,0
+135,37.0,67120.0,588.0,224795.0,Salaried,Graduate,Kolkata,Yes,1
+136,22.0,88559.0,709.0,45949.0,Salaried,Postgraduate,Mumbai,Yes,0
+137,54.0,,752.0,119571.0,Salaried,Postgraduate,Ahmedabad,No,0
+138,36.0,51051.0,601.0,222684.0,Self-Employed,,Hyderabad,No,1
+139,,20312.0,673.0,88046.0,Salaried,High School,Delhi,Yes,0
+140,49.0,79629.0,569.0,96219.0,Business,Postgraduate,Chennai,No,0
+141,46.0,50877.0,631.0,104966.0,Business,Postgraduate,Chennai,No,0
+142,57.0,44006.0,662.0,45673.0,Business,High School,Bangalore,Yes,0
+143,56.0,51045.0,714.0,198140.0,Business,High School,Ahmedabad,Yes,0
+144,62.0,52055.0,533.0,173032.0,Salaried,High School,Mumbai,Yes,0
+145,61.0,35363.0,772.0,94771.0,Business,Graduate,Delhi,Yes,0
+146,48.0,73759.0,668.0,136374.0,Salaried,Graduate,Ahmedabad,Yes,0
+147,,62895.0,771.0,254218.0,Salaried,,Kolkata,No,0
+148,41.0,65683.0,729.0,266768.0,Salaried,Postgraduate,Pune,Yes,0
+149,50.0,,740.0,98655.0,Salaried,Graduate,Bangalore,No,0
+150,23.0,35318.0,821.0,37433.0,Salaried,Postgraduate,Chennai,No,0
+151,38.0,47729.0,625.0,123815.0,Salaried,Graduate,Chennai,Yes,0
+152,33.0,65999.0,689.0,299127.0,Student,Graduate,Mumbai,Yes,0
+153,45.0,60034.0,611.0,187809.0,Salaried,Postgraduate,Pune,Yes,1
+154,61.0,34446.0,673.0,134098.0,Business,High School,Hyderabad,Yes,0
+155,42.0,63355.0,730.0,115687.0,Business,High School,Hyderabad,Yes,0
+156,46.0,30558.0,759.0,62468.0,Business,Graduate,Kolkata,No,0
+157,38.0,36768.0,653.0,37762.0,Business,Graduate,Ahmedabad,Yes,0
+158,36.0,53154.0,596.0,108574.0,Student,Graduate,Mumbai,No,0
+159,50.0,26571.0,685.0,33566.0,Salaried,Postgraduate,Hyderabad,No,0
+160,31.0,30729.0,620.0,89895.0,Salaried,Postgraduate,Hyderabad,No,0
+161,59.0,81042.0,640.0,184138.0,Salaried,High School,Delhi,No,0
+162,26.0,77325.0,727.0,329473.0,Salaried,High School,Delhi,Yes,0
+163,30.0,95794.0,714.0,212881.0,Salaried,Graduate,Ahmedabad,No,0
+164,54.0,59011.0,738.0,85892.0,Salaried,Postgraduate,Delhi,No,0
+165,24.0,62895.0,656.0,55288.0,Student,Graduate,Pune,Yes,1
+166,39.0,46901.0,751.0,76757.0,Salaried,Graduate,Hyderabad,Yes,0
+167,37.0,42991.0,681.0,156407.0,Business,Graduate,Pune,No,0
+168,62.0,67438.0,660.0,223762.0,Salaried,Postgraduate,Hyderabad,No,0
+169,27.0,77240.0,603.0,254101.0,Self-Employed,High School,Mumbai,No,1
+170,40.0,65733.0,534.0,286712.0,Salaried,Graduate,Hyderabad,No,0
+171,41.0,33204.0,571.0,54376.0,Student,High School,Kolkata,No,0
+172,57.0,57832.0,695.0,151437.0,Self-Employed,Graduate,Hyderabad,No,0
+173,44.0,34597.0,616.0,43483.0,Salaried,Graduate,Ahmedabad,Yes,0
+174,26.0,43510.0,565.0,64594.0,Business,Graduate,Pune,No,1
+175,59.0,,651.0,179442.0,Salaried,High School,Bangalore,Yes,0
+176,27.0,26008.0,700.0,95758.0,Business,High School,Pune,No,0
+177,51.0,93374.0,709.0,396998.0,Salaried,High School,Bangalore,Yes,0
+178,33.0,60991.0,678.0,114813.0,Salaried,Postgraduate,Bangalore,No,0
+179,26.0,40678.0,676.0,93150.0,Salaried,Graduate,Pune,No,0
+180,29.0,51364.0,642.0,230854.0,Self-Employed,High School,Bangalore,Yes,1
+181,62.0,36301.0,724.0,145606.0,Business,Graduate,Mumbai,No,0
+182,63.0,39062.0,668.0,140877.0,Self-Employed,Graduate,Bangalore,No,0
+183,47.0,,675.0,120026.0,Salaried,High School,Mumbai,Yes,0
+184,56.0,43422.0,753.0,88354.0,Salaried,Postgraduate,Ahmedabad,No,0
+185,60.0,31341.0,735.0,117699.0,Salaried,Graduate,Kolkata,No,0
+186,,45572.0,667.0,41925.0,Salaried,Graduate,Bangalore,No,0
+187,54.0,23708.0,657.0,69834.0,Salaried,Graduate,Ahmedabad,Yes,0
+188,43.0,24564.0,657.0,19003.0,Salaried,Postgraduate,Bangalore,Yes,0
+189,28.0,24359.0,539.0,80507.0,Self-Employed,Graduate,Bangalore,No,1
+190,44.0,,757.0,255104.0,Self-Employed,High School,Hyderabad,No,0
+191,23.0,58112.0,632.0,44692.0,Salaried,High School,Ahmedabad,Yes,0
+192,47.0,61917.0,740.0,147944.0,Business,Graduate,Chennai,No,0
+193,32.0,50225.0,683.0,68609.0,Business,High School,Chennai,No,0
+194,25.0,60126.0,777.0,246009.0,Business,Graduate,Kolkata,Yes,0
+195,52.0,73517.0,717.0,338897.0,Business,Postgraduate,Ahmedabad,Yes,0
+196,36.0,58156.0,744.0,111430.0,Salaried,Graduate,Chennai,Yes,0
+197,40.0,82807.0,639.0,52329.0,Student,Graduate,Pune,Yes,0
+198,24.0,49256.0,590.0,223595.0,Salaried,Graduate,Bangalore,Yes,1
+199,24.0,61978.0,690.0,266527.0,Salaried,High School,Pune,Yes,0
+200,61.0,64080.0,546.0,261819.0,Business,High School,Delhi,No,1
+201,47.0,31359.0,647.0,65970.0,Business,High School,Hyderabad,No,0
+202,38.0,50855.0,597.0,43668.0,Salaried,Graduate,Kolkata,Yes,0
+203,50.0,13172.0,621.0,64371.0,Business,Postgraduate,Mumbai,No,0
+204,52.0,47403.0,722.0,128953.0,Self-Employed,Graduate,Kolkata,Yes,0
+205,26.0,44418.0,717.0,93489.0,Salaried,High School,Chennai,No,0
+206,61.0,43221.0,669.0,172774.0,Business,High School,Ahmedabad,No,0
+207,49.0,41850.0,702.0,147235.0,Salaried,Postgraduate,Chennai,No,0
+208,34.0,60239.0,642.0,41468.0,Business,High School,Kolkata,Yes,0
+209,32.0,32283.0,850.0,155371.0,Business,Graduate,Kolkata,Yes,0
+210,24.0,87200.0,701.0,261799.0,Salaried,,Bangalore,Yes,0
+211,32.0,61350.0,639.0,82643.0,Business,Graduate,Hyderabad,Yes,0
+212,35.0,33941.0,741.0,19410.0,Salaried,Graduate,Delhi,Yes,0
+213,30.0,62944.0,767.0,187892.0,Business,Graduate,Kolkata,No,0
+214,50.0,69897.0,626.0,221796.0,Business,Graduate,Chennai,No,0
+215,32.0,57382.0,581.0,54416.0,Self-Employed,Graduate,Hyderabad,Yes,0
+216,42.0,29884.0,595.0,88223.0,Business,High School,Chennai,No,0
+217,45.0,94746.0,633.0,231441.0,Self-Employed,Postgraduate,Chennai,No,0
+218,24.0,62789.0,676.0,155046.0,Salaried,Graduate,Delhi,No,0
+219,28.0,25048.0,566.0,122452.0,Self-Employed,High School,Hyderabad,Yes,1
+220,24.0,54182.0,651.0,99234.0,Self-Employed,Graduate,Hyderabad,No,0
+221,51.0,45594.0,665.0,204203.0,Salaried,Graduate,Chennai,No,0
+222,51.0,50129.0,703.0,102781.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+223,26.0,26126.0,723.0,34166.0,Salaried,High School,Bangalore,Yes,0
+224,53.0,51087.0,708.0,60548.0,Business,Graduate,Delhi,Yes,0
+225,56.0,,805.0,157960.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+226,25.0,43009.0,757.0,26012.0,Business,Graduate,Pune,No,0
+227,26.0,,696.0,85828.0,Salaried,Graduate,Bangalore,Yes,0
+228,55.0,40467.0,612.0,82234.0,Business,Postgraduate,Pune,Yes,0
+229,34.0,44192.0,633.0,152710.0,Business,Graduate,Kolkata,No,0
+230,,66405.0,580.0,145500.0,Salaried,Graduate,Delhi,Yes,0
+231,46.0,32228.0,691.0,19074.0,Salaried,Graduate,Mumbai,Yes,0
+232,24.0,37032.0,703.0,104664.0,Student,Graduate,Kolkata,Yes,0
+233,40.0,24908.0,743.0,111590.0,Student,Postgraduate,Hyderabad,Yes,0
+234,35.0,33543.0,699.0,150594.0,Salaried,,Chennai,No,0
+235,57.0,52582.0,754.0,260921.0,Business,Graduate,Bangalore,No,0
+236,53.0,62789.0,755.0,128138.0,Business,Postgraduate,Delhi,Yes,0
+237,33.0,33877.0,608.0,35608.0,Salaried,Graduate,Pune,No,0
+238,49.0,,644.0,50561.0,Salaried,Graduate,Kolkata,No,0
+239,38.0,52104.0,679.0,229357.0,Business,Graduate,Chennai,Yes,1
+240,42.0,22348.0,631.0,86419.0,Salaried,Graduate,Pune,No,1
+241,53.0,53491.0,663.0,177808.0,Business,Graduate,Delhi,Yes,0
+242,33.0,73887.0,701.0,202112.0,Salaried,High School,Hyderabad,Yes,0
+243,46.0,12157.0,671.0,31098.0,Salaried,Graduate,Mumbai,No,0
+244,39.0,90104.0,680.0,245334.0,Salaried,Graduate,Chennai,Yes,0
+245,49.0,37790.0,614.0,80769.0,Self-Employed,Postgraduate,Pune,No,0
+246,37.0,17018.0,715.0,44860.0,Salaried,High School,Kolkata,Yes,0
+247,62.0,52768.0,710.0,76328.0,Salaried,Postgraduate,Ahmedabad,No,0
+248,38.0,66622.0,627.0,68618.0,Salaried,High School,Delhi,Yes,0
+249,,44391.0,589.0,64404.0,Salaried,Graduate,Mumbai,No,0
+250,42.0,56232.0,766.0,273813.0,Business,Graduate,Hyderabad,Yes,0
+251,31.0,92395.0,802.0,458103.0,Salaried,Graduate,Mumbai,No,0
+252,41.0,54113.0,696.0,210056.0,Salaried,Postgraduate,Chennai,No,0
+253,61.0,109650.0,655.0,467916.0,Salaried,Graduate,Ahmedabad,No,0
+254,25.0,75293.0,753.0,72737.0,Salaried,High School,Ahmedabad,No,0
+255,22.0,51031.0,713.0,53767.0,Salaried,Graduate,Kolkata,Yes,0
+256,,55831.0,665.0,51194.0,Self-Employed,Graduate,Kolkata,Yes,0
+257,40.0,43611.0,748.0,34208.0,Self-Employed,Graduate,Bangalore,No,0
+258,26.0,54992.0,623.0,212436.0,Salaried,Graduate,Ahmedabad,No,0
+259,51.0,61231.0,632.0,46157.0,Salaried,High School,Kolkata,No,0
+260,47.0,41917.0,705.0,199973.0,Salaried,Graduate,Mumbai,Yes,0
+261,51.0,22401.0,688.0,77130.0,Business,Graduate,Hyderabad,Yes,0
+262,39.0,76426.0,725.0,96980.0,Salaried,Graduate,Pune,No,0
+263,61.0,69470.0,764.0,290305.0,Self-Employed,Postgraduate,Delhi,Yes,0
+264,50.0,21658.0,571.0,91107.0,Student,Graduate,Bangalore,No,1
+265,61.0,53420.0,683.0,162263.0,Salaried,Graduate,Ahmedabad,No,0
+266,24.0,70541.0,813.0,64152.0,Salaried,Postgraduate,Pune,No,0
+267,50.0,68475.0,638.0,157732.0,Business,Graduate,Delhi,Yes,0
+268,36.0,36121.0,630.0,107222.0,Business,Graduate,Kolkata,No,1
+269,29.0,69642.0,523.0,267918.0,Salaried,Postgraduate,Delhi,Yes,1
+270,28.0,50302.0,687.0,92720.0,Self-Employed,High School,Pune,Yes,0
+271,29.0,57774.0,721.0,255893.0,Self-Employed,Graduate,Delhi,No,0
+272,25.0,,720.0,51471.0,Salaried,Graduate,Mumbai,No,0
+273,40.0,10000.0,607.0,49919.0,Self-Employed,High School,Ahmedabad,No,1
+274,55.0,34453.0,679.0,35065.0,Salaried,Postgraduate,Chennai,No,0
+275,41.0,60732.0,696.0,258006.0,Business,High School,Hyderabad,No,0
+276,26.0,45891.0,684.0,50250.0,Salaried,Postgraduate,Mumbai,No,0
+277,52.0,63004.0,603.0,246781.0,Salaried,Graduate,Hyderabad,No,1
+278,28.0,72123.0,685.0,315924.0,Self-Employed,High School,Mumbai,No,0
+279,59.0,43390.0,623.0,82794.0,Salaried,Graduate,Delhi,No,0
+280,,41421.0,549.0,39599.0,Salaried,Postgraduate,Chennai,Yes,0
+281,21.0,10000.0,728.0,49996.0,Salaried,Graduate,Hyderabad,No,0
+282,33.0,19047.0,690.0,92754.0,Self-Employed,Graduate,Kolkata,No,0
+283,57.0,23201.0,721.0,90616.0,Salaried,Graduate,Bangalore,No,0
+284,61.0,61133.0,643.0,136889.0,Business,Graduate,Bangalore,No,0
+285,39.0,43589.0,724.0,48157.0,Business,Graduate,Kolkata,Yes,0
+286,64.0,,752.0,93618.0,Salaried,Postgraduate,Hyderabad,No,0
+287,31.0,37025.0,803.0,138531.0,Self-Employed,High School,Ahmedabad,Yes,0
+288,39.0,34420.0,737.0,40810.0,Salaried,High School,Hyderabad,No,0
+289,41.0,68469.0,707.0,39411.0,Salaried,Graduate,Delhi,No,0
+290,29.0,51867.0,583.0,236937.0,Salaried,Graduate,Mumbai,No,1
+291,37.0,69827.0,673.0,254865.0,Salaried,Postgraduate,Delhi,No,0
+292,42.0,10000.0,580.0,36223.0,Business,Postgraduate,Hyderabad,No,0
+293,51.0,60655.0,623.0,288859.0,Student,Graduate,Chennai,Yes,0
+294,42.0,40324.0,817.0,114648.0,Salaried,Postgraduate,Mumbai,Yes,0
+295,25.0,44371.0,608.0,85696.0,Salaried,Postgraduate,Bangalore,Yes,0
+296,41.0,77057.0,516.0,353878.0,Salaried,High School,Kolkata,No,1
+297,58.0,42203.0,737.0,208320.0,Salaried,High School,Pune,No,0
+298,21.0,59838.0,633.0,35428.0,Business,Graduate,Chennai,Yes,0
+299,64.0,29641.0,734.0,58927.0,Salaried,Postgraduate,Bangalore,Yes,0
+300,26.0,50722.0,598.0,108080.0,Business,Postgraduate,Bangalore,No,1
+301,21.0,18175.0,650.0,18185.0,Salaried,Graduate,Chennai,No,0
+302,27.0,48854.0,764.0,73138.0,Self-Employed,High School,Bangalore,Yes,0
+303,32.0,57708.0,587.0,35205.0,Self-Employed,Postgraduate,Chennai,Yes,0
+304,,,668.0,262100.0,Salaried,Graduate,Delhi,Yes,0
+305,57.0,33642.0,700.0,33005.0,Self-Employed,Postgraduate,Kolkata,No,0
+306,46.0,39421.0,630.0,177171.0,Business,Graduate,Ahmedabad,No,0
+307,49.0,37118.0,697.0,116101.0,Salaried,High School,Ahmedabad,No,0
+308,59.0,44920.0,681.0,94454.0,Salaried,Graduate,Kolkata,No,0
+309,26.0,30722.0,717.0,127189.0,Salaried,Graduate,Mumbai,No,0
+310,30.0,10000.0,809.0,34280.0,Student,Graduate,Kolkata,Yes,0
+311,63.0,29146.0,850.0,113337.0,Student,Graduate,Hyderabad,No,0
+312,54.0,49021.0,712.0,218143.0,Salaried,Postgraduate,Pune,No,0
+313,23.0,47038.0,672.0,194478.0,Business,Postgraduate,Kolkata,Yes,0
+314,30.0,61042.0,711.0,244543.0,Business,High School,Kolkata,Yes,0
+315,37.0,66844.0,664.0,252957.0,Business,High School,Ahmedabad,No,1
+316,22.0,41009.0,569.0,90166.0,Salaried,Graduate,Hyderabad,No,0
+317,46.0,,677.0,62777.0,Student,Graduate,Chennai,Yes,0
+318,49.0,58064.0,756.0,176842.0,Business,Graduate,Bangalore,Yes,0
+319,35.0,49804.0,577.0,240828.0,Self-Employed,Graduate,Chennai,Yes,1
+320,30.0,44831.0,611.0,123474.0,Salaried,Graduate,Pune,Yes,1
+321,39.0,,639.0,111478.0,Salaried,Postgraduate,Chennai,No,0
+322,61.0,59011.0,706.0,151055.0,Salaried,High School,Pune,Yes,0
+323,52.0,52458.0,846.0,124112.0,Business,,Delhi,No,0
+324,62.0,53278.0,623.0,138966.0,Business,,Bangalore,Yes,0
+325,45.0,66994.0,686.0,208662.0,Business,Graduate,Bangalore,No,0
+326,25.0,36209.0,680.0,172576.0,Salaried,Graduate,Delhi,No,0
+327,23.0,32396.0,659.0,57174.0,Business,Graduate,Mumbai,Yes,0
+328,29.0,45317.0,677.0,220290.0,Business,High School,Pune,Yes,0
+329,43.0,,647.0,105979.0,Salaried,Graduate,Hyderabad,Yes,0
+330,30.0,49092.0,850.0,64956.0,Salaried,,Hyderabad,No,0
+331,34.0,51939.0,732.0,91516.0,Business,High School,Hyderabad,No,0
+332,,48624.0,648.0,223280.0,Self-Employed,Postgraduate,Delhi,No,0
+333,22.0,42772.0,763.0,175624.0,Salaried,High School,Delhi,No,0
+334,24.0,83060.0,698.0,95114.0,Business,Graduate,Delhi,Yes,0
+335,38.0,68813.0,684.0,215423.0,Salaried,High School,Chennai,No,0
+336,54.0,48057.0,667.0,83930.0,Self-Employed,Graduate,Chennai,No,0
+337,57.0,51861.0,662.0,172898.0,Business,Postgraduate,Hyderabad,Yes,1
+338,33.0,77527.0,595.0,99321.0,Salaried,Graduate,Hyderabad,No,1
+339,33.0,38309.0,563.0,79821.0,Salaried,Postgraduate,Chennai,No,1
+340,46.0,30688.0,706.0,68998.0,Self-Employed,Graduate,Bangalore,Yes,0
+341,59.0,54538.0,667.0,159234.0,Self-Employed,Postgraduate,Chennai,Yes,0
+342,28.0,58278.0,741.0,91900.0,Salaried,Graduate,Ahmedabad,No,0
+343,60.0,59770.0,618.0,225623.0,Salaried,Graduate,Delhi,Yes,1
+344,56.0,66556.0,603.0,275655.0,Salaried,Postgraduate,Pune,Yes,1
+345,32.0,35348.0,734.0,119475.0,Business,Graduate,Bangalore,Yes,0
+346,50.0,21831.0,659.0,99634.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+347,48.0,38309.0,740.0,155428.0,Salaried,Graduate,Pune,No,0
+348,21.0,61637.0,682.0,43027.0,Salaried,High School,Delhi,Yes,0
+349,38.0,31562.0,811.0,27814.0,Salaried,Graduate,Bangalore,Yes,0
+350,31.0,11323.0,733.0,39289.0,Salaried,Graduate,Bangalore,Yes,0
+351,23.0,52885.0,709.0,198236.0,Salaried,Graduate,Kolkata,No,0
+352,41.0,38658.0,736.0,187707.0,Business,Postgraduate,Bangalore,Yes,0
+353,51.0,15458.0,661.0,7961.0,Business,Graduate,Mumbai,No,0
+354,44.0,51489.0,565.0,80648.0,Salaried,Postgraduate,Kolkata,Yes,0
+355,24.0,42275.0,705.0,179368.0,Business,Graduate,Ahmedabad,Yes,0
+356,57.0,83520.0,816.0,376834.0,Self-Employed,Graduate,Ahmedabad,No,0
+357,24.0,51777.0,520.0,134100.0,Self-Employed,Graduate,Delhi,Yes,1
+358,38.0,61722.0,713.0,165224.0,Business,Postgraduate,Pune,No,0
+359,46.0,49655.0,573.0,215567.0,Salaried,Graduate,Bangalore,No,0
+360,61.0,38049.0,678.0,97781.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+361,,40248.0,686.0,162740.0,Salaried,Graduate,Ahmedabad,Yes,0
+362,29.0,71619.0,732.0,341571.0,Business,Graduate,Delhi,Yes,0
+363,39.0,64956.0,695.0,109016.0,Salaried,Postgraduate,Hyderabad,No,0
+364,58.0,20227.0,776.0,35090.0,Self-Employed,Graduate,Chennai,Yes,0
+365,31.0,25028.0,762.0,118225.0,Salaried,Graduate,Mumbai,Yes,0
+366,60.0,26138.0,666.0,62976.0,Salaried,Graduate,Ahmedabad,Yes,0
+367,44.0,71202.0,757.0,40640.0,Salaried,Graduate,Delhi,Yes,0
+368,48.0,15373.0,658.0,42448.0,Business,Postgraduate,Pune,No,0
+369,50.0,65730.0,646.0,215293.0,Salaried,High School,Hyderabad,Yes,0
+370,63.0,57967.0,596.0,92824.0,Salaried,High School,Kolkata,No,0
+371,51.0,52936.0,772.0,199746.0,Salaried,High School,Ahmedabad,Yes,0
+372,39.0,40540.0,659.0,62766.0,Salaried,Graduate,Delhi,Yes,0
+373,46.0,73772.0,510.0,76606.0,Salaried,Postgraduate,Pune,No,0
+374,51.0,52269.0,718.0,84788.0,Salaried,Graduate,Hyderabad,No,0
+375,47.0,21116.0,650.0,61291.0,Salaried,Postgraduate,Pune,No,0
+376,21.0,25774.0,659.0,112144.0,Student,Graduate,Mumbai,Yes,0
+377,60.0,17105.0,664.0,49297.0,Salaried,Graduate,Kolkata,No,0
+378,33.0,74007.0,656.0,319742.0,Salaried,Graduate,Hyderabad,Yes,1
+379,49.0,78485.0,850.0,61912.0,Business,Postgraduate,Delhi,No,0
+380,45.0,71726.0,796.0,156122.0,Salaried,High School,Chennai,No,0
+381,26.0,47137.0,729.0,115877.0,Business,Graduate,Ahmedabad,Yes,0
+382,59.0,21472.0,697.0,88202.0,Salaried,Graduate,Chennai,No,0
+383,24.0,28920.0,759.0,93930.0,Salaried,Postgraduate,Pune,Yes,0
+384,62.0,30223.0,697.0,121879.0,Student,High School,Kolkata,No,0
+385,61.0,49086.0,737.0,99326.0,Salaried,High School,Bangalore,Yes,0
+386,46.0,77749.0,719.0,365665.0,Business,,Mumbai,No,0
+387,62.0,77670.0,689.0,323220.0,Salaried,Graduate,Pune,No,0
+388,58.0,40233.0,746.0,185864.0,Salaried,Graduate,Bangalore,Yes,0
+389,60.0,,651.0,16826.0,Salaried,Graduate,Pune,No,0
+390,56.0,26660.0,684.0,14118.0,Salaried,Graduate,Chennai,No,0
+391,61.0,73772.0,611.0,241210.0,Business,Graduate,Kolkata,Yes,1
+392,55.0,54633.0,620.0,148416.0,Salaried,Graduate,Hyderabad,No,0
+393,59.0,42887.0,503.0,171775.0,Salaried,High School,Hyderabad,Yes,1
+394,25.0,,712.0,38950.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+395,39.0,34983.0,731.0,111229.0,Self-Employed,Graduate,Ahmedabad,No,0
+396,42.0,25925.0,756.0,36166.0,Salaried,Graduate,Kolkata,No,0
+397,61.0,91441.0,603.0,257470.0,Salaried,Graduate,Ahmedabad,No,0
+398,42.0,84370.0,711.0,102294.0,Salaried,High School,Pune,Yes,0
+399,40.0,33563.0,680.0,154576.0,Self-Employed,Graduate,Kolkata,No,0
+400,55.0,14923.0,732.0,19769.0,Business,Graduate,Hyderabad,No,0
+401,49.0,53380.0,634.0,164829.0,Salaried,High School,Hyderabad,Yes,0
+402,46.0,47051.0,656.0,24713.0,Salaried,Postgraduate,Chennai,No,0
+403,61.0,62563.0,571.0,75324.0,Salaried,Postgraduate,Mumbai,No,0
+404,57.0,67092.0,630.0,184302.0,Self-Employed,Graduate,Mumbai,Yes,0
+405,52.0,26599.0,680.0,18202.0,Salaried,Graduate,Ahmedabad,Yes,0
+406,63.0,75604.0,692.0,222466.0,Salaried,Graduate,Bangalore,Yes,0
+407,23.0,42937.0,562.0,57085.0,Self-Employed,Graduate,Mumbai,Yes,0
+408,45.0,,644.0,234300.0,Salaried,Graduate,Mumbai,No,0
+409,22.0,44771.0,691.0,197320.0,Salaried,Graduate,Mumbai,Yes,0
+410,55.0,68450.0,779.0,267876.0,Business,Graduate,Delhi,Yes,0
+411,26.0,,621.0,7853.0,Business,Graduate,Chennai,No,0
+412,45.0,64767.0,714.0,177044.0,Self-Employed,Postgraduate,Kolkata,No,0
+413,55.0,33362.0,641.0,33372.0,Salaried,Graduate,Mumbai,Yes,0
+414,48.0,51469.0,649.0,120477.0,Salaried,Graduate,Hyderabad,Yes,1
+415,23.0,74894.0,619.0,320394.0,Salaried,Graduate,Chennai,Yes,1
+416,41.0,33937.0,607.0,23254.0,Self-Employed,Graduate,Kolkata,No,0
+417,55.0,30800.0,647.0,50279.0,Business,High School,Ahmedabad,Yes,0
+418,63.0,42560.0,753.0,179585.0,Salaried,Graduate,Ahmedabad,Yes,0
+419,60.0,41299.0,627.0,96089.0,Salaried,Graduate,Chennai,Yes,0
+420,56.0,28997.0,616.0,45209.0,Salaried,Graduate,Kolkata,No,0
+421,34.0,52125.0,695.0,248759.0,Self-Employed,Graduate,Chennai,Yes,0
+422,54.0,53163.0,680.0,63837.0,Salaried,Graduate,Kolkata,No,0
+423,28.0,59260.0,675.0,239928.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+424,35.0,33609.0,698.0,43737.0,Self-Employed,Graduate,Delhi,No,0
+425,33.0,31120.0,609.0,150426.0,Salaried,Graduate,Mumbai,Yes,0
+426,42.0,47628.0,617.0,192289.0,Business,High School,Bangalore,No,0
+427,59.0,45099.0,749.0,78649.0,Business,Graduate,Ahmedabad,No,0
+428,58.0,45483.0,670.0,224061.0,Self-Employed,Graduate,Chennai,No,0
+429,60.0,35855.0,722.0,36395.0,Salaried,Postgraduate,Pune,No,0
+430,62.0,56601.0,766.0,247244.0,Salaried,Graduate,Bangalore,No,0
+431,22.0,31150.0,739.0,113618.0,Salaried,Postgraduate,Delhi,No,0
+432,64.0,47557.0,584.0,60991.0,Salaried,Graduate,Pune,Yes,1
+433,59.0,43873.0,672.0,129806.0,Salaried,Graduate,Ahmedabad,Yes,0
+434,53.0,49331.0,753.0,27313.0,Business,Graduate,Ahmedabad,Yes,0
+435,24.0,73705.0,717.0,226943.0,Salaried,Graduate,Ahmedabad,Yes,0
+436,53.0,23710.0,693.0,73973.0,Salaried,Graduate,Chennai,No,0
+437,50.0,10000.0,565.0,23384.0,Business,Graduate,Hyderabad,No,1
+438,25.0,38116.0,637.0,160463.0,Self-Employed,Graduate,Mumbai,Yes,0
+439,29.0,26974.0,685.0,126464.0,Salaried,Graduate,Hyderabad,Yes,0
+440,54.0,10000.0,580.0,29019.0,Student,Postgraduate,Chennai,No,0
+441,28.0,,736.0,300029.0,Salaried,High School,Pune,No,0
+442,36.0,61194.0,672.0,70762.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+443,47.0,63343.0,541.0,316173.0,Salaried,High School,Hyderabad,Yes,1
+444,59.0,44291.0,640.0,193136.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+445,33.0,58416.0,660.0,278681.0,Business,High School,Mumbai,Yes,0
+446,21.0,41547.0,671.0,166242.0,Self-Employed,Postgraduate,Chennai,No,1
+447,58.0,,779.0,129464.0,Salaried,Graduate,Bangalore,No,0
+448,62.0,53781.0,720.0,80541.0,Business,Graduate,Mumbai,No,0
+449,58.0,49269.0,584.0,137939.0,Salaried,Graduate,Bangalore,Yes,0
+450,,50779.0,576.0,44264.0,Business,Graduate,Kolkata,Yes,0
+451,52.0,79309.0,661.0,236593.0,Salaried,High School,Delhi,Yes,0
+452,26.0,53347.0,689.0,115477.0,Salaried,Graduate,Chennai,No,0
+453,49.0,29408.0,749.0,111036.0,Business,Graduate,Delhi,No,0
+454,47.0,56724.0,801.0,188075.0,Self-Employed,High School,Pune,No,0
+455,,59781.0,805.0,96208.0,Salaried,High School,Delhi,Yes,0
+456,51.0,47106.0,649.0,179026.0,Self-Employed,Graduate,Kolkata,Yes,0
+457,60.0,48958.0,745.0,93021.0,Salaried,Graduate,Kolkata,Yes,0
+458,55.0,28676.0,710.0,46417.0,Salaried,Graduate,Hyderabad,No,0
+459,22.0,,604.0,123803.0,Salaried,High School,Pune,No,0
+460,51.0,25710.0,548.0,31118.0,Salaried,High School,Ahmedabad,No,1
+461,53.0,44984.0,690.0,88314.0,Salaried,Graduate,Ahmedabad,Yes,0
+462,45.0,36614.0,575.0,61120.0,Self-Employed,Graduate,Ahmedabad,Yes,1
+463,48.0,69658.0,620.0,41640.0,Self-Employed,Graduate,Kolkata,No,0
+464,24.0,80999.0,632.0,150168.0,Salaried,Graduate,Delhi,No,0
+465,32.0,27114.0,695.0,70517.0,Self-Employed,,Delhi,No,0
+466,58.0,49908.0,770.0,211302.0,Salaried,Graduate,Pune,No,0
+467,21.0,43793.0,681.0,57463.0,Student,Graduate,Hyderabad,Yes,0
+468,64.0,59289.0,642.0,116992.0,Business,Postgraduate,Delhi,No,0
+469,30.0,51925.0,535.0,32826.0,Business,Graduate,Delhi,No,1
+470,55.0,42252.0,712.0,35407.0,Business,Graduate,Bangalore,Yes,0
+471,30.0,,682.0,109068.0,Self-Employed,Graduate,Bangalore,No,0
+472,22.0,45707.0,642.0,125680.0,Salaried,Graduate,Delhi,Yes,0
+473,47.0,81783.0,762.0,316269.0,Business,Graduate,Pune,No,0
+474,54.0,34127.0,597.0,134266.0,Business,High School,Hyderabad,Yes,0
+475,24.0,55150.0,632.0,254402.0,Salaried,Postgraduate,Mumbai,No,0
+476,32.0,60193.0,663.0,275990.0,Salaried,Postgraduate,Mumbai,No,1
+477,34.0,58770.0,641.0,56228.0,Salaried,Postgraduate,Mumbai,Yes,0
+478,63.0,44042.0,719.0,44229.0,Salaried,Graduate,Kolkata,No,0
+479,34.0,77365.0,712.0,211637.0,Student,Postgraduate,Kolkata,Yes,0
+480,23.0,10000.0,754.0,31526.0,Salaried,Graduate,Delhi,No,0
+481,64.0,28121.0,715.0,89720.0,Salaried,Graduate,Ahmedabad,Yes,0
+482,25.0,63271.0,672.0,170088.0,Salaried,Postgraduate,Bangalore,Yes,0
+483,42.0,32398.0,656.0,159249.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+484,28.0,31230.0,712.0,87141.0,Self-Employed,Graduate,Delhi,No,0
+485,32.0,40656.0,667.0,191445.0,Self-Employed,Postgraduate,Kolkata,No,0
+486,54.0,34287.0,683.0,169613.0,Salaried,Postgraduate,Bangalore,No,0
+487,26.0,62742.0,716.0,156736.0,Business,Graduate,Kolkata,Yes,0
+488,49.0,68088.0,690.0,75029.0,Salaried,Graduate,Mumbai,No,0
+489,45.0,51766.0,702.0,101805.0,Salaried,High School,Hyderabad,No,0
+490,52.0,71093.0,625.0,150250.0,Salaried,Postgraduate,Kolkata,No,0
+491,28.0,22271.0,774.0,100163.0,Salaried,High School,Delhi,Yes,0
+492,36.0,51518.0,603.0,248710.0,Salaried,High School,Pune,No,0
+493,21.0,76959.0,711.0,97233.0,Self-Employed,Graduate,Ahmedabad,No,0
+494,59.0,69537.0,646.0,41050.0,Salaried,Graduate,Ahmedabad,Yes,0
+495,64.0,,756.0,333640.0,Business,Graduate,Hyderabad,No,0
+496,40.0,38199.0,742.0,115128.0,Salaried,High School,Mumbai,No,0
+497,44.0,68344.0,680.0,265194.0,Salaried,Postgraduate,Ahmedabad,No,0
+498,26.0,41464.0,789.0,82618.0,Self-Employed,Graduate,Delhi,No,0
+499,59.0,61903.0,667.0,75109.0,Self-Employed,Postgraduate,Pune,Yes,0
+500,54.0,76218.0,742.0,128882.0,Student,Postgraduate,Kolkata,Yes,0
+501,26.0,34119.0,629.0,24503.0,Salaried,Graduate,Mumbai,No,0
+502,44.0,12885.0,708.0,28815.0,Salaried,Graduate,Pune,No,0
+503,28.0,86951.0,615.0,82301.0,Student,Graduate,Hyderabad,No,0
+504,47.0,59763.0,681.0,154605.0,Salaried,Postgraduate,Mumbai,No,0
+505,49.0,47858.0,676.0,196051.0,Self-Employed,Graduate,Pune,Yes,0
+506,37.0,46760.0,741.0,33402.0,Salaried,Postgraduate,Mumbai,No,0
+507,40.0,10000.0,633.0,45352.0,Salaried,Postgraduate,Chennai,Yes,0
+508,52.0,54175.0,850.0,57111.0,Student,Graduate,Ahmedabad,No,0
+509,27.0,39389.0,583.0,135967.0,Student,Postgraduate,Delhi,No,0
+510,22.0,51049.0,696.0,80780.0,Student,Postgraduate,Bangalore,No,0
+511,39.0,50606.0,700.0,217714.0,Business,Graduate,Delhi,No,0
+512,42.0,10000.0,718.0,5466.0,Salaried,Postgraduate,Pune,Yes,0
+513,,59799.0,644.0,143293.0,Self-Employed,Graduate,Mumbai,No,0
+514,39.0,53779.0,697.0,259675.0,Salaried,,Ahmedabad,Yes,0
+515,25.0,56465.0,640.0,56918.0,Business,High School,Mumbai,Yes,0
+516,53.0,46332.0,811.0,181756.0,Self-Employed,Graduate,Chennai,Yes,0
+517,54.0,50978.0,636.0,192176.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+518,32.0,53456.0,670.0,103506.0,Salaried,Graduate,Kolkata,No,0
+519,49.0,55485.0,634.0,42837.0,Salaried,Graduate,Mumbai,Yes,0
+520,31.0,59512.0,624.0,252862.0,Business,High School,Pune,Yes,0
+521,38.0,55655.0,582.0,254452.0,Student,Graduate,Mumbai,Yes,1
+522,35.0,86995.0,727.0,93540.0,Salaried,Graduate,Chennai,No,0
+523,63.0,35480.0,633.0,153104.0,Salaried,Postgraduate,Delhi,Yes,1
+524,42.0,42501.0,624.0,180608.0,Business,High School,Hyderabad,No,1
+525,48.0,83859.0,613.0,259678.0,Self-Employed,High School,Pune,Yes,0
+526,30.0,46908.0,701.0,188847.0,Self-Employed,High School,Delhi,Yes,0
+527,61.0,68633.0,682.0,46509.0,Business,Postgraduate,Delhi,Yes,0
+528,51.0,52710.0,682.0,144046.0,Self-Employed,Graduate,Hyderabad,Yes,0
+529,25.0,45444.0,627.0,220470.0,Self-Employed,Graduate,Delhi,Yes,0
+530,35.0,69725.0,710.0,278096.0,Self-Employed,High School,Ahmedabad,No,0
+531,43.0,60368.0,634.0,103024.0,Salaried,High School,Kolkata,No,0
+532,39.0,19320.0,685.0,63870.0,Salaried,Graduate,Bangalore,Yes,0
+533,56.0,53470.0,670.0,77878.0,Salaried,,Pune,No,0
+534,45.0,30099.0,562.0,45135.0,Self-Employed,Graduate,Pune,Yes,0
+535,45.0,75423.0,822.0,101976.0,Salaried,Graduate,Kolkata,No,0
+536,37.0,85072.0,720.0,115266.0,Business,Graduate,Pune,Yes,0
+537,58.0,87479.0,693.0,240288.0,Salaried,Graduate,Pune,No,0
+538,51.0,57150.0,704.0,108247.0,Self-Employed,Graduate,Chennai,Yes,0
+539,52.0,40769.0,824.0,163109.0,Salaried,Graduate,Bangalore,No,0
+540,49.0,56435.0,760.0,255284.0,Salaried,High School,Chennai,Yes,0
+541,50.0,31206.0,704.0,84074.0,Salaried,Graduate,Pune,No,0
+542,54.0,96910.0,630.0,131886.0,Business,Graduate,Pune,Yes,0
+543,31.0,73887.0,641.0,368770.0,Salaried,Graduate,Kolkata,Yes,1
+544,44.0,56091.0,554.0,39917.0,Salaried,Graduate,Mumbai,Yes,0
+545,26.0,69941.0,654.0,207962.0,Business,High School,Chennai,No,0
+546,37.0,40166.0,726.0,59784.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+547,33.0,27841.0,724.0,131394.0,Business,Postgraduate,Mumbai,Yes,0
+548,29.0,10000.0,723.0,19623.0,Business,High School,Bangalore,No,0
+549,45.0,51661.0,644.0,248551.0,Self-Employed,Postgraduate,Kolkata,Yes,1
+550,40.0,45837.0,719.0,223575.0,Salaried,Graduate,Chennai,Yes,0
+551,40.0,60386.0,738.0,286434.0,Salaried,Graduate,Bangalore,Yes,0
+552,59.0,,524.0,204425.0,Salaried,Graduate,Pune,Yes,1
+553,36.0,59478.0,701.0,228126.0,Salaried,Postgraduate,Kolkata,No,0
+554,26.0,66222.0,826.0,317036.0,Self-Employed,High School,Pune,No,0
+555,55.0,20796.0,660.0,31329.0,Business,,Bangalore,Yes,0
+556,30.0,67378.0,503.0,279252.0,Self-Employed,Postgraduate,Pune,No,1
+557,63.0,41868.0,623.0,42316.0,Salaried,Postgraduate,Kolkata,Yes,0
+558,50.0,60352.0,553.0,128456.0,Business,Postgraduate,Pune,No,1
+559,32.0,70445.0,636.0,162604.0,Salaried,High School,Hyderabad,No,0
+560,46.0,70582.0,594.0,351426.0,Salaried,Graduate,Chennai,No,1
+561,62.0,52583.0,745.0,102242.0,Salaried,Graduate,Kolkata,Yes,0
+562,61.0,53570.0,734.0,160512.0,Business,High School,Chennai,Yes,0
+563,38.0,67838.0,704.0,227305.0,Self-Employed,High School,Pune,No,0
+564,,19976.0,766.0,70920.0,Self-Employed,Postgraduate,Kolkata,No,0
+565,24.0,30968.0,640.0,32228.0,Self-Employed,High School,Kolkata,No,0
+566,,44415.0,685.0,133959.0,Self-Employed,Graduate,Delhi,No,0
+567,50.0,23344.0,834.0,78348.0,Salaried,High School,Chennai,No,0
+568,52.0,44566.0,721.0,203447.0,Self-Employed,Graduate,Chennai,Yes,0
+569,52.0,43473.0,721.0,209010.0,Salaried,Postgraduate,Bangalore,Yes,0
+570,55.0,51742.0,626.0,80594.0,Salaried,Graduate,Bangalore,Yes,0
+571,43.0,48862.0,651.0,70720.0,Salaried,Postgraduate,Chennai,No,0
+572,37.0,71387.0,610.0,255341.0,Salaried,High School,Mumbai,Yes,0
+573,31.0,61460.0,798.0,166106.0,Business,Graduate,Bangalore,Yes,0
+574,34.0,48579.0,571.0,186837.0,Salaried,Graduate,Chennai,No,1
+575,,43335.0,744.0,187126.0,Salaried,Graduate,Pune,Yes,0
+576,21.0,49049.0,721.0,26883.0,Salaried,Postgraduate,Mumbai,Yes,0
+577,27.0,49403.0,568.0,220055.0,Self-Employed,Graduate,Delhi,No,1
+578,55.0,100375.0,760.0,170081.0,Salaried,Graduate,Mumbai,No,0
+579,49.0,,662.0,101374.0,Business,Postgraduate,Hyderabad,Yes,0
+580,28.0,31474.0,588.0,76676.0,Salaried,Graduate,Mumbai,No,0
+581,22.0,28541.0,706.0,123754.0,Salaried,Graduate,Kolkata,No,0
+582,30.0,55385.0,622.0,77523.0,Salaried,Postgraduate,Hyderabad,No,0
+583,26.0,54593.0,666.0,156311.0,Business,Postgraduate,Hyderabad,No,0
+584,33.0,38539.0,645.0,30245.0,Salaried,Graduate,Delhi,Yes,0
+585,57.0,67922.0,618.0,258565.0,Salaried,Graduate,Delhi,No,0
+586,59.0,57393.0,597.0,272011.0,Salaried,High School,Kolkata,Yes,1
+587,33.0,68762.0,736.0,295268.0,Salaried,Postgraduate,Hyderabad,Yes,0
+588,33.0,74069.0,703.0,263803.0,Salaried,Graduate,Bangalore,Yes,0
+589,57.0,10000.0,698.0,10352.0,Salaried,Postgraduate,Delhi,Yes,0
+590,39.0,,655.0,313961.0,Business,Postgraduate,Bangalore,No,0
+591,30.0,24199.0,684.0,49555.0,Business,Postgraduate,Bangalore,Yes,0
+592,53.0,54988.0,628.0,184071.0,Salaried,Graduate,Hyderabad,No,1
+593,42.0,48542.0,627.0,83900.0,Salaried,Graduate,Bangalore,No,0
+594,60.0,49396.0,800.0,208597.0,Salaried,Graduate,Kolkata,No,0
+595,59.0,25908.0,742.0,57073.0,Business,High School,Mumbai,No,0
+596,55.0,70610.0,641.0,159441.0,Self-Employed,Graduate,Chennai,Yes,0
+597,63.0,24190.0,575.0,12583.0,Salaried,Graduate,Mumbai,No,0
+598,44.0,65011.0,561.0,200820.0,Self-Employed,High School,Delhi,No,0
+599,45.0,21362.0,636.0,34784.0,Salaried,Graduate,Ahmedabad,No,0
+600,21.0,,688.0,230757.0,Salaried,Graduate,Kolkata,Yes,0
+601,28.0,86088.0,688.0,346433.0,Student,Graduate,Ahmedabad,Yes,0
+602,27.0,97233.0,690.0,465194.0,Salaried,Graduate,Hyderabad,No,0
+603,61.0,17626.0,703.0,39726.0,Salaried,Graduate,Delhi,No,0
+604,32.0,,607.0,124884.0,Self-Employed,Graduate,Ahmedabad,Yes,1
+605,48.0,39547.0,786.0,100177.0,Self-Employed,Graduate,Kolkata,No,0
+606,39.0,95101.0,666.0,436706.0,Salaried,Graduate,Hyderabad,No,1
+607,54.0,48633.0,701.0,95281.0,Self-Employed,Graduate,Kolkata,No,0
+608,36.0,71493.0,634.0,141439.0,Self-Employed,High School,Bangalore,No,0
+609,,55994.0,702.0,120205.0,Business,Postgraduate,Kolkata,Yes,0
+610,43.0,26016.0,825.0,71285.0,Salaried,Postgraduate,Kolkata,No,0
+611,31.0,12804.0,611.0,57551.0,Salaried,High School,Delhi,Yes,1
+612,39.0,37738.0,602.0,54101.0,Business,Graduate,Mumbai,Yes,0
+613,37.0,96337.0,619.0,330521.0,Self-Employed,Postgraduate,Kolkata,No,0
+614,52.0,55152.0,657.0,103510.0,Salaried,Graduate,Chennai,No,0
+615,35.0,71087.0,644.0,61986.0,Self-Employed,Graduate,Bangalore,Yes,0
+616,23.0,,607.0,103663.0,Salaried,,Hyderabad,Yes,1
+617,55.0,43496.0,677.0,175550.0,Student,Postgraduate,Mumbai,No,0
+618,64.0,65577.0,789.0,313726.0,Self-Employed,Graduate,Delhi,Yes,0
+619,32.0,28177.0,670.0,64841.0,Business,Graduate,Mumbai,No,0
+620,58.0,48721.0,673.0,190324.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+621,22.0,32405.0,704.0,111154.0,Business,High School,Delhi,Yes,0
+622,35.0,,725.0,218586.0,Salaried,Postgraduate,Mumbai,Yes,0
+623,21.0,57970.0,776.0,39490.0,Salaried,Postgraduate,Ahmedabad,No,0
+624,,63668.0,697.0,52385.0,Salaried,Graduate,Mumbai,Yes,0
+625,47.0,67422.0,680.0,92954.0,Business,Graduate,Delhi,No,0
+626,63.0,45447.0,611.0,176036.0,Self-Employed,Graduate,Pune,No,0
+627,57.0,70065.0,732.0,286744.0,Salaried,Graduate,Hyderabad,Yes,0
+628,62.0,38203.0,621.0,130368.0,Salaried,High School,Chennai,No,1
+629,49.0,62514.0,619.0,85288.0,Self-Employed,Graduate,Mumbai,Yes,0
+630,38.0,10581.0,694.0,42316.0,Self-Employed,High School,Delhi,Yes,0
+631,60.0,35073.0,788.0,35445.0,Salaried,Graduate,Mumbai,No,0
+632,23.0,96316.0,731.0,435647.0,Self-Employed,Graduate,Delhi,Yes,0
+633,56.0,62220.0,677.0,138843.0,Salaried,Postgraduate,Delhi,Yes,0
+634,64.0,62227.0,611.0,234714.0,Salaried,Graduate,Kolkata,Yes,1
+635,21.0,33522.0,787.0,42329.0,Salaried,Graduate,Hyderabad,Yes,0
+636,49.0,28116.0,676.0,53822.0,Salaried,Graduate,Delhi,No,0
+637,59.0,44713.0,660.0,122010.0,Salaried,Graduate,Mumbai,Yes,0
+638,51.0,48657.0,719.0,133009.0,Business,Graduate,Kolkata,No,0
+639,63.0,88289.0,649.0,82762.0,Salaried,High School,Chennai,Yes,0
+640,33.0,70379.0,627.0,208845.0,Salaried,High School,Mumbai,No,0
+641,49.0,52179.0,634.0,43728.0,Salaried,Graduate,Hyderabad,Yes,0
+642,57.0,51314.0,634.0,238947.0,Salaried,Postgraduate,Kolkata,No,1
+643,24.0,65163.0,601.0,156258.0,Business,Postgraduate,Bangalore,No,1
+644,45.0,23624.0,593.0,58490.0,Business,,Chennai,No,0
+645,63.0,11573.0,748.0,35835.0,Self-Employed,Graduate,Pune,Yes,0
+646,,64868.0,727.0,260610.0,Salaried,Graduate,Delhi,Yes,0
+647,56.0,51440.0,622.0,41816.0,Salaried,Graduate,Bangalore,No,0
+648,53.0,23758.0,742.0,87035.0,Salaried,Graduate,Bangalore,Yes,0
+649,32.0,10000.0,702.0,45974.0,Self-Employed,High School,Mumbai,No,0
+650,37.0,67877.0,657.0,168090.0,Salaried,High School,Bangalore,No,0
+651,42.0,39569.0,594.0,22147.0,Business,Postgraduate,Ahmedabad,No,1
+652,39.0,58005.0,704.0,93571.0,Student,Graduate,Delhi,Yes,0
+653,47.0,44725.0,811.0,211760.0,Self-Employed,Graduate,Mumbai,Yes,0
+654,49.0,49315.0,681.0,50848.0,Salaried,Postgraduate,Pune,Yes,0
+655,39.0,38155.0,750.0,21415.0,Business,Graduate,Ahmedabad,Yes,0
+656,49.0,48470.0,665.0,228360.0,Salaried,Graduate,Chennai,No,0
+657,50.0,61541.0,745.0,269772.0,Student,Postgraduate,Hyderabad,Yes,0
+658,63.0,44485.0,669.0,114405.0,Salaried,High School,Chennai,No,0
+659,56.0,43344.0,512.0,22724.0,Self-Employed,High School,Mumbai,Yes,0
+660,45.0,62151.0,629.0,194344.0,Salaried,Graduate,Delhi,Yes,0
+661,28.0,63484.0,689.0,265073.0,Self-Employed,,Kolkata,No,0
+662,35.0,27250.0,756.0,48704.0,Salaried,Graduate,Chennai,No,0
+663,35.0,49422.0,669.0,63127.0,Salaried,Postgraduate,Pune,Yes,0
+664,33.0,39525.0,682.0,180667.0,Salaried,Postgraduate,Bangalore,Yes,0
+665,62.0,50274.0,639.0,198867.0,Salaried,Graduate,Delhi,Yes,1
+666,44.0,78679.0,789.0,197985.0,Salaried,Graduate,Mumbai,Yes,0
+667,64.0,57179.0,785.0,261455.0,Business,Postgraduate,Ahmedabad,Yes,0
+668,26.0,93285.0,633.0,301936.0,Salaried,Postgraduate,Delhi,Yes,1
+669,52.0,54392.0,574.0,258275.0,Self-Employed,Graduate,Kolkata,No,1
+670,46.0,46671.0,553.0,45001.0,Salaried,,Bangalore,No,1
+671,54.0,49606.0,722.0,122223.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+672,38.0,52853.0,689.0,187970.0,Student,Graduate,Mumbai,Yes,0
+673,43.0,,625.0,131857.0,Salaried,Graduate,Hyderabad,No,0
+674,36.0,30161.0,699.0,62552.0,Student,Postgraduate,Mumbai,No,0
+675,51.0,45337.0,594.0,164546.0,Self-Employed,Graduate,Mumbai,Yes,1
+676,29.0,35512.0,736.0,114547.0,Self-Employed,Graduate,Bangalore,Yes,0
+677,50.0,70592.0,653.0,125049.0,Salaried,Postgraduate,Chennai,Yes,1
+678,42.0,11487.0,604.0,28695.0,Student,Postgraduate,Ahmedabad,Yes,0
+679,56.0,53138.0,654.0,195604.0,Business,High School,Delhi,Yes,0
+680,22.0,19637.0,652.0,65216.0,Salaried,Graduate,Chennai,Yes,0
+681,29.0,58645.0,706.0,148877.0,Salaried,Postgraduate,Kolkata,No,0
+682,47.0,42022.0,762.0,70178.0,Salaried,High School,Ahmedabad,No,0
+683,37.0,13664.0,758.0,13878.0,Salaried,High School,Bangalore,No,0
+684,33.0,68845.0,691.0,294711.0,Salaried,Postgraduate,Mumbai,No,0
+685,62.0,10000.0,667.0,41914.0,Student,Postgraduate,Ahmedabad,No,0
+686,60.0,49372.0,640.0,160946.0,Business,High School,Kolkata,Yes,1
+687,25.0,63824.0,556.0,196006.0,Salaried,High School,Bangalore,No,0
+688,44.0,77535.0,679.0,86334.0,Salaried,Postgraduate,Delhi,No,0
+689,50.0,17797.0,620.0,44676.0,Self-Employed,Graduate,Hyderabad,Yes,0
+690,55.0,39680.0,765.0,106239.0,Business,High School,Delhi,Yes,0
+691,29.0,71673.0,666.0,184656.0,Business,Postgraduate,Hyderabad,Yes,0
+692,,73025.0,732.0,116067.0,Business,Postgraduate,Mumbai,Yes,0
+693,49.0,75615.0,646.0,79937.0,Business,Graduate,Ahmedabad,No,0
+694,59.0,101232.0,633.0,474900.0,Salaried,Graduate,Pune,Yes,0
+695,50.0,39826.0,722.0,119619.0,Salaried,Graduate,Delhi,Yes,0
+696,59.0,57448.0,699.0,251712.0,Business,Graduate,Delhi,Yes,0
+697,22.0,43083.0,703.0,151822.0,Self-Employed,Postgraduate,Chennai,Yes,0
+698,30.0,10498.0,673.0,44001.0,Business,Graduate,Chennai,No,0
+699,44.0,48200.0,735.0,70950.0,Self-Employed,Graduate,Mumbai,Yes,0
+700,34.0,10113.0,725.0,9882.0,Salaried,Graduate,Kolkata,No,0
+701,29.0,39583.0,528.0,129136.0,Salaried,Graduate,Ahmedabad,No,1
+702,52.0,20637.0,662.0,61334.0,Business,Graduate,Bangalore,No,0
+703,64.0,58777.0,751.0,54903.0,Salaried,Graduate,Hyderabad,No,0
+704,,34429.0,609.0,111923.0,Salaried,Graduate,Kolkata,No,0
+705,47.0,14296.0,562.0,18850.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+706,47.0,67313.0,670.0,66421.0,Salaried,Postgraduate,Delhi,No,0
+707,39.0,37925.0,716.0,187104.0,Self-Employed,High School,Ahmedabad,Yes,0
+708,50.0,41358.0,648.0,124104.0,Self-Employed,Graduate,Mumbai,Yes,0
+709,56.0,30445.0,771.0,60401.0,Self-Employed,Graduate,Hyderabad,No,0
+710,,72982.0,809.0,68694.0,Student,Graduate,Delhi,Yes,0
+711,33.0,55410.0,545.0,256285.0,Salaried,Postgraduate,Mumbai,No,1
+712,28.0,37738.0,653.0,178939.0,Student,Postgraduate,Delhi,Yes,1
+713,55.0,11719.0,520.0,19410.0,Business,Graduate,Delhi,No,1
+714,49.0,100213.0,726.0,246285.0,Business,Graduate,Mumbai,Yes,0
+715,50.0,89587.0,632.0,305041.0,Business,High School,Bangalore,Yes,0
+716,48.0,78862.0,647.0,78878.0,Salaried,High School,Mumbai,Yes,0
+717,44.0,35937.0,760.0,104803.0,Salaried,Graduate,Pune,Yes,0
+718,56.0,39981.0,587.0,59327.0,Salaried,Graduate,Bangalore,Yes,0
+719,27.0,58013.0,569.0,87814.0,Self-Employed,Graduate,Hyderabad,No,0
+720,51.0,32123.0,521.0,103236.0,Salaried,Graduate,Kolkata,No,1
+721,57.0,30212.0,769.0,57262.0,Salaried,Graduate,Delhi,Yes,0
+722,30.0,79171.0,753.0,235659.0,Business,High School,Kolkata,Yes,0
+723,52.0,48897.0,659.0,82166.0,Business,Graduate,Hyderabad,Yes,0
+724,24.0,27603.0,591.0,74379.0,Self-Employed,Graduate,Ahmedabad,No,0
+725,28.0,69053.0,738.0,324207.0,Salaried,Graduate,Pune,Yes,0
+726,38.0,38522.0,850.0,103288.0,Business,Graduate,Mumbai,Yes,0
+727,64.0,10413.0,664.0,28699.0,Student,High School,Delhi,Yes,0
+728,37.0,27304.0,596.0,74206.0,Salaried,Graduate,Mumbai,Yes,0
+729,39.0,39670.0,767.0,172744.0,Salaried,Postgraduate,Kolkata,No,0
+730,,54399.0,601.0,194086.0,Business,Graduate,Hyderabad,Yes,0
+731,56.0,53435.0,654.0,34082.0,Salaried,Postgraduate,Ahmedabad,No,0
+732,50.0,74555.0,495.0,76851.0,Self-Employed,Graduate,Hyderabad,No,1
+733,22.0,45259.0,659.0,140325.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+734,59.0,40687.0,591.0,159526.0,Salaried,High School,Delhi,No,1
+735,32.0,74901.0,768.0,76888.0,Salaried,Postgraduate,Bangalore,No,0
+736,43.0,69574.0,612.0,192200.0,Self-Employed,High School,Kolkata,No,0
+737,53.0,45731.0,735.0,155084.0,Self-Employed,Postgraduate,Kolkata,No,0
+738,,55841.0,673.0,128636.0,Business,,Ahmedabad,No,0
+739,51.0,40494.0,689.0,146620.0,Salaried,Graduate,Ahmedabad,No,0
+740,43.0,,717.0,54633.0,Business,Graduate,Bangalore,Yes,0
+741,27.0,,676.0,310355.0,Salaried,High School,Chennai,Yes,0
+742,30.0,39162.0,635.0,154521.0,Salaried,High School,Ahmedabad,No,0
+743,,55900.0,623.0,268386.0,Business,High School,Bangalore,Yes,0
+744,23.0,19693.0,716.0,66464.0,Salaried,Graduate,Mumbai,No,0
+745,37.0,64729.0,547.0,134773.0,Salaried,Graduate,Hyderabad,No,0
+746,42.0,25883.0,797.0,96947.0,Salaried,Graduate,Pune,No,0
+747,37.0,83559.0,689.0,344276.0,Self-Employed,Graduate,Chennai,No,0
+748,39.0,85948.0,656.0,203341.0,Business,High School,Delhi,Yes,0
+749,63.0,61313.0,699.0,130692.0,Business,Graduate,Pune,Yes,0
+750,22.0,52298.0,638.0,62031.0,Salaried,Postgraduate,Hyderabad,No,0
+751,64.0,46252.0,668.0,164012.0,Salaried,Graduate,Hyderabad,Yes,0
+752,52.0,49049.0,601.0,122716.0,Salaried,Postgraduate,Mumbai,No,1
+753,61.0,58185.0,706.0,63892.0,Student,Graduate,Mumbai,Yes,0
+754,49.0,51795.0,675.0,156761.0,Self-Employed,Graduate,Hyderabad,Yes,0
+755,62.0,69634.0,693.0,344998.0,Salaried,Postgraduate,Bangalore,No,0
+756,24.0,31634.0,784.0,23124.0,Salaried,Graduate,Delhi,Yes,0
+757,52.0,80562.0,624.0,227171.0,Salaried,Graduate,Kolkata,Yes,0
+758,52.0,41547.0,671.0,195737.0,Self-Employed,Graduate,Pune,Yes,0
+759,61.0,35082.0,564.0,168957.0,Salaried,Graduate,Hyderabad,Yes,1
+760,24.0,57252.0,719.0,116665.0,Self-Employed,Graduate,Chennai,No,0
+761,43.0,58531.0,679.0,74465.0,Salaried,Postgraduate,Chennai,Yes,0
+762,,15267.0,681.0,36538.0,Salaried,Postgraduate,Bangalore,No,0
+763,25.0,40378.0,669.0,78066.0,Self-Employed,High School,Mumbai,Yes,0
+764,48.0,10000.0,640.0,26716.0,Self-Employed,Graduate,Hyderabad,No,0
+765,42.0,36486.0,850.0,116092.0,Salaried,Graduate,Delhi,No,0
+766,42.0,37347.0,683.0,147785.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+767,51.0,55949.0,701.0,187637.0,Business,High School,Ahmedabad,No,0
+768,53.0,34244.0,600.0,154586.0,Self-Employed,Postgraduate,Ahmedabad,Yes,1
+769,50.0,38979.0,742.0,148537.0,Self-Employed,Graduate,Kolkata,No,0
+770,37.0,76078.0,671.0,215598.0,Self-Employed,High School,Ahmedabad,Yes,0
+771,63.0,91284.0,711.0,94648.0,Salaried,High School,Ahmedabad,No,0
+772,30.0,31582.0,743.0,130020.0,Salaried,Graduate,Delhi,No,0
+773,35.0,70385.0,673.0,261392.0,Salaried,Postgraduate,Hyderabad,Yes,0
+774,42.0,57756.0,633.0,116249.0,Salaried,Graduate,Pune,Yes,0
+775,34.0,15224.0,517.0,23503.0,Self-Employed,High School,Mumbai,No,1
+776,36.0,34177.0,653.0,118299.0,Self-Employed,Graduate,Kolkata,No,0
+777,61.0,10000.0,632.0,8790.0,Salaried,Graduate,Mumbai,Yes,0
+778,27.0,56471.0,600.0,228291.0,Student,Graduate,Ahmedabad,Yes,0
+779,43.0,28464.0,782.0,43293.0,Business,High School,Chennai,Yes,0
+780,41.0,52679.0,749.0,167026.0,Salaried,Postgraduate,Delhi,Yes,0
+781,24.0,101419.0,552.0,189251.0,Salaried,Graduate,Mumbai,Yes,0
+782,29.0,,691.0,216739.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+783,32.0,34660.0,623.0,142204.0,Student,Postgraduate,Kolkata,Yes,1
+784,41.0,29824.0,706.0,53433.0,Self-Employed,High School,Pune,Yes,0
+785,39.0,75860.0,624.0,49226.0,Self-Employed,Postgraduate,Kolkata,No,0
+786,47.0,29904.0,642.0,25367.0,Student,Graduate,Kolkata,No,0
+787,37.0,69822.0,747.0,58311.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+788,55.0,104717.0,737.0,268661.0,Business,Graduate,Hyderabad,No,0
+789,37.0,63508.0,786.0,55555.0,Salaried,Postgraduate,Mumbai,Yes,0
+790,58.0,,665.0,173665.0,Salaried,Graduate,Bangalore,No,0
+791,64.0,71361.0,578.0,259779.0,Salaried,High School,Bangalore,Yes,0
+792,50.0,38858.0,744.0,173284.0,Business,Postgraduate,Mumbai,Yes,0
+793,,55804.0,745.0,83508.0,Salaried,Postgraduate,Chennai,No,0
+794,60.0,30871.0,724.0,137222.0,Salaried,High School,Delhi,No,0
+795,56.0,75799.0,628.0,371520.0,Business,Graduate,Bangalore,Yes,1
+796,45.0,28297.0,605.0,93824.0,Salaried,Postgraduate,Chennai,Yes,0
+797,35.0,,718.0,244396.0,Self-Employed,Graduate,Hyderabad,Yes,0
+798,52.0,72634.0,618.0,194199.0,Salaried,Graduate,Hyderabad,Yes,1
+799,48.0,40167.0,658.0,33612.0,Salaried,High School,Kolkata,Yes,0
+800,54.0,35580.0,850.0,171486.0,Salaried,Graduate,Pune,No,0
+801,49.0,46606.0,829.0,221551.0,Business,Graduate,Hyderabad,No,0
+802,57.0,32151.0,735.0,62774.0,Salaried,Graduate,Chennai,Yes,0
+803,63.0,53128.0,634.0,73361.0,Salaried,Graduate,Delhi,Yes,0
+804,54.0,31661.0,629.0,25160.0,Self-Employed,Graduate,Hyderabad,No,1
+805,34.0,33109.0,730.0,90725.0,Salaried,High School,Hyderabad,No,0
+806,60.0,60938.0,785.0,284060.0,Salaried,Postgraduate,Delhi,No,0
+807,57.0,62351.0,644.0,42663.0,Salaried,High School,Delhi,Yes,0
+808,41.0,44130.0,648.0,143509.0,Business,Graduate,Bangalore,No,0
+809,23.0,17072.0,686.0,72727.0,Business,Postgraduate,Pune,Yes,0
+810,62.0,,583.0,162153.0,Salaried,Postgraduate,Pune,Yes,0
+811,44.0,41032.0,585.0,133514.0,Self-Employed,High School,Delhi,Yes,0
+812,38.0,91246.0,598.0,227856.0,Salaried,Postgraduate,Pune,Yes,0
+813,,47352.0,718.0,37612.0,Salaried,High School,Bangalore,No,0
+814,24.0,52716.0,699.0,146027.0,Salaried,High School,Ahmedabad,No,0
+815,57.0,41365.0,760.0,37260.0,Business,Postgraduate,Chennai,No,0
+816,29.0,54868.0,558.0,196557.0,Business,High School,Ahmedabad,Yes,1
+817,32.0,119531.0,574.0,226564.0,Self-Employed,Graduate,Chennai,Yes,0
+818,45.0,43021.0,712.0,176871.0,Salaried,Postgraduate,Hyderabad,No,0
+819,50.0,75527.0,619.0,237280.0,Self-Employed,Graduate,Pune,Yes,1
+820,21.0,51813.0,624.0,243917.0,Salaried,Postgraduate,Bangalore,No,1
+821,46.0,73476.0,751.0,280667.0,Salaried,Graduate,Delhi,No,0
+822,,11362.0,641.0,42742.0,Business,,Kolkata,Yes,0
+823,62.0,88898.0,649.0,166307.0,Student,Graduate,Pune,No,1
+824,37.0,56821.0,662.0,141406.0,Student,Graduate,Delhi,Yes,0
+825,42.0,44645.0,667.0,172109.0,Self-Employed,Postgraduate,Pune,Yes,0
+826,48.0,68066.0,728.0,255182.0,Self-Employed,Postgraduate,Pune,Yes,0
+827,27.0,52878.0,595.0,191170.0,Salaried,Graduate,Chennai,Yes,0
+828,28.0,27042.0,667.0,14489.0,Business,Graduate,Ahmedabad,Yes,0
+829,63.0,10000.0,761.0,5779.0,Salaried,Graduate,Ahmedabad,Yes,0
+830,46.0,86521.0,829.0,69528.0,Salaried,Graduate,Kolkata,No,0
+831,30.0,,585.0,29244.0,Salaried,High School,Kolkata,Yes,0
+832,50.0,37741.0,703.0,150127.0,Business,Graduate,Ahmedabad,No,0
+833,60.0,39296.0,667.0,116356.0,Salaried,Graduate,Chennai,No,0
+834,54.0,79289.0,673.0,219791.0,Business,Graduate,Mumbai,No,0
+835,38.0,40198.0,625.0,35583.0,Self-Employed,Graduate,Delhi,Yes,0
+836,50.0,62887.0,733.0,250655.0,Salaried,Graduate,Pune,Yes,0
+837,60.0,43307.0,729.0,39747.0,Business,Postgraduate,Kolkata,Yes,0
+838,32.0,24904.0,850.0,37310.0,Business,High School,Kolkata,Yes,0
+839,55.0,68026.0,588.0,284695.0,Salaried,Graduate,Ahmedabad,No,1
+840,64.0,72060.0,558.0,260612.0,Salaried,High School,Delhi,Yes,1
+841,36.0,36414.0,824.0,33383.0,Self-Employed,Graduate,Hyderabad,No,0
+842,60.0,49245.0,676.0,40998.0,Salaried,Graduate,Kolkata,No,0
+843,21.0,51940.0,648.0,120981.0,Salaried,Postgraduate,Pune,No,0
+844,37.0,58902.0,693.0,189386.0,Business,Graduate,Bangalore,No,0
+845,33.0,89426.0,582.0,144014.0,Salaried,Postgraduate,Chennai,Yes,0
+846,,43523.0,706.0,136370.0,Salaried,High School,Ahmedabad,Yes,0
+847,47.0,43399.0,674.0,91889.0,Salaried,Postgraduate,Pune,No,0
+848,,46494.0,755.0,146402.0,Salaried,Graduate,Pune,No,0
+849,37.0,31156.0,740.0,117296.0,Salaried,Graduate,Mumbai,No,0
+850,59.0,15557.0,746.0,66805.0,Salaried,Postgraduate,Bangalore,Yes,0
+851,31.0,52675.0,693.0,72761.0,Business,Graduate,Mumbai,No,0
+852,57.0,60546.0,792.0,53465.0,Business,Graduate,Ahmedabad,No,0
+853,48.0,50049.0,720.0,51686.0,Salaried,Graduate,Kolkata,Yes,0
+854,60.0,48746.0,643.0,60650.0,Business,Graduate,Chennai,No,0
+855,21.0,32025.0,623.0,62756.0,Salaried,High School,Delhi,Yes,1
+856,63.0,55048.0,631.0,34617.0,Salaried,Postgraduate,Pune,No,0
+857,21.0,53397.0,721.0,226746.0,Business,Graduate,Mumbai,Yes,0
+858,52.0,59498.0,587.0,257076.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+859,54.0,56474.0,691.0,209473.0,Student,Postgraduate,Mumbai,Yes,0
+860,28.0,57876.0,622.0,121781.0,Self-Employed,Postgraduate,Hyderabad,No,0
+861,22.0,76376.0,592.0,281092.0,Student,Graduate,Pune,No,0
+862,22.0,61444.0,604.0,189600.0,Salaried,High School,Hyderabad,Yes,0
+863,26.0,59612.0,678.0,207483.0,Salaried,Postgraduate,Mumbai,Yes,0
+864,27.0,15150.0,733.0,13566.0,Salaried,Postgraduate,Bangalore,No,0
+865,63.0,71070.0,633.0,315283.0,Business,Graduate,Kolkata,No,0
+866,29.0,44043.0,535.0,91128.0,Salaried,Postgraduate,Kolkata,No,1
+867,56.0,,850.0,88287.0,Salaried,High School,Pune,No,0
+868,23.0,24542.0,758.0,55432.0,Student,Graduate,Hyderabad,Yes,0
+869,49.0,,745.0,148054.0,Self-Employed,High School,Kolkata,Yes,0
+870,40.0,10000.0,794.0,49738.0,Salaried,Graduate,Hyderabad,No,0
+871,,79762.0,686.0,271826.0,Salaried,Graduate,Pune,Yes,0
+872,55.0,58503.0,671.0,265244.0,Business,High School,Ahmedabad,No,0
+873,30.0,11894.0,775.0,56849.0,Business,Graduate,Ahmedabad,Yes,0
+874,21.0,90728.0,774.0,282671.0,Self-Employed,Graduate,Bangalore,Yes,0
+875,30.0,60275.0,723.0,247268.0,Salaried,Graduate,Mumbai,No,0
+876,56.0,10000.0,742.0,45738.0,Salaried,Graduate,Kolkata,Yes,0
+877,47.0,41551.0,593.0,48824.0,Salaried,High School,Mumbai,Yes,1
+878,61.0,60690.0,662.0,103854.0,Business,Graduate,Kolkata,Yes,0
+879,57.0,84265.0,799.0,194422.0,Business,Graduate,Kolkata,No,0
+880,27.0,41815.0,736.0,138106.0,Business,Graduate,Mumbai,Yes,0
+881,23.0,10000.0,578.0,39573.0,Salaried,Graduate,Hyderabad,No,1
+882,21.0,79180.0,643.0,162518.0,Salaried,Postgraduate,Chennai,No,0
+883,29.0,59964.0,788.0,257371.0,Business,High School,Mumbai,No,0
+884,42.0,10000.0,712.0,34446.0,Self-Employed,Graduate,Kolkata,No,0
+885,21.0,56854.0,693.0,123606.0,Salaried,Postgraduate,Mumbai,Yes,0
+886,59.0,58971.0,695.0,210126.0,Business,Graduate,Hyderabad,Yes,0
+887,42.0,43506.0,674.0,188562.0,Salaried,Graduate,Mumbai,Yes,0
+888,,33454.0,643.0,67302.0,Self-Employed,Postgraduate,Mumbai,No,0
+889,59.0,37805.0,622.0,84737.0,Self-Employed,High School,Chennai,No,0
+890,22.0,43493.0,751.0,157151.0,Salaried,Postgraduate,Mumbai,Yes,0
+891,40.0,57094.0,697.0,138978.0,Business,Graduate,Ahmedabad,Yes,0
+892,50.0,65767.0,729.0,85465.0,Salaried,Postgraduate,Mumbai,No,0
+893,64.0,10000.0,718.0,43437.0,Salaried,,Chennai,No,0
+894,56.0,,779.0,77550.0,Student,Postgraduate,Bangalore,No,0
+895,30.0,59759.0,712.0,96125.0,Business,Graduate,Hyderabad,Yes,0
+896,32.0,53383.0,738.0,235161.0,Salaried,Graduate,Hyderabad,Yes,0
+897,56.0,41903.0,692.0,142001.0,Self-Employed,Graduate,Chennai,Yes,0
+898,49.0,78396.0,614.0,191462.0,Salaried,Graduate,Hyderabad,Yes,0
+899,31.0,,664.0,170549.0,Business,Postgraduate,Ahmedabad,Yes,0
+900,42.0,42676.0,721.0,56527.0,Salaried,Graduate,Hyderabad,No,0
+901,61.0,48338.0,727.0,38942.0,Salaried,Graduate,Kolkata,No,0
+902,30.0,65437.0,782.0,300513.0,Salaried,Graduate,Pune,Yes,0
+903,35.0,75653.0,648.0,53054.0,Business,Graduate,Hyderabad,No,0
+904,60.0,33690.0,696.0,26196.0,Business,Graduate,Chennai,No,0
+905,50.0,29076.0,671.0,112944.0,Salaried,High School,Pune,Yes,0
+906,30.0,55483.0,794.0,250886.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+907,33.0,27528.0,706.0,101680.0,Salaried,High School,Bangalore,Yes,0
+908,57.0,11100.0,708.0,17642.0,Salaried,Postgraduate,Kolkata,Yes,0
+909,33.0,33592.0,678.0,57709.0,Salaried,High School,Delhi,Yes,0
+910,51.0,58343.0,664.0,281575.0,Business,Graduate,Chennai,No,0
+911,42.0,,579.0,295943.0,Salaried,,Kolkata,No,0
+912,30.0,35825.0,592.0,151365.0,Salaried,Graduate,Bangalore,Yes,1
+913,37.0,47515.0,693.0,119199.0,Business,Graduate,Bangalore,Yes,0
+914,52.0,53111.0,684.0,212144.0,Salaried,Postgraduate,Ahmedabad,No,0
+915,56.0,37028.0,693.0,181936.0,Salaried,High School,Chennai,Yes,0
+916,,35457.0,746.0,74646.0,Student,Graduate,Kolkata,No,0
+917,60.0,56700.0,687.0,110131.0,Business,,Ahmedabad,Yes,0
+918,31.0,26051.0,656.0,18060.0,Salaried,Graduate,Ahmedabad,No,0
+919,49.0,34652.0,665.0,132253.0,Salaried,Postgraduate,Kolkata,No,0
+920,33.0,45948.0,697.0,72736.0,Business,,Hyderabad,Yes,0
+921,32.0,56449.0,653.0,92723.0,Salaried,High School,Ahmedabad,Yes,0
+922,60.0,19695.0,755.0,65861.0,Self-Employed,Graduate,Bangalore,No,0
+923,51.0,47384.0,679.0,181231.0,Salaried,Graduate,Hyderabad,No,0
+924,61.0,24183.0,698.0,56434.0,Business,High School,Pune,No,0
+925,21.0,36316.0,623.0,172517.0,Salaried,Graduate,Bangalore,No,0
+926,32.0,65773.0,755.0,80750.0,Salaried,Graduate,Bangalore,Yes,0
+927,23.0,48523.0,781.0,139410.0,Business,Postgraduate,Ahmedabad,No,0
+928,41.0,83381.0,585.0,273322.0,Salaried,High School,Bangalore,Yes,0
+929,41.0,48556.0,708.0,159177.0,Self-Employed,Graduate,Mumbai,Yes,0
+930,64.0,69360.0,672.0,239696.0,Student,Graduate,Pune,Yes,0
+931,31.0,65895.0,700.0,220911.0,Self-Employed,Graduate,Bangalore,Yes,1
+932,50.0,49736.0,712.0,202061.0,Salaried,Graduate,Ahmedabad,Yes,0
+933,64.0,23687.0,524.0,98618.0,Business,Graduate,Kolkata,No,0
+934,24.0,47897.0,733.0,234625.0,Salaried,Graduate,Pune,No,0
+935,40.0,39345.0,758.0,186048.0,Salaried,Postgraduate,Kolkata,No,0
+936,38.0,38572.0,766.0,109532.0,Salaried,High School,Pune,No,0
+937,22.0,53116.0,614.0,3261970.0,Self-Employed,Graduate,Delhi,Yes,0
+938,39.0,21009.0,678.0,48550.0,Salaried,Graduate,Chennai,No,0
+939,32.0,32523.0,642.0,111486.0,Salaried,High School,Hyderabad,Yes,0
+940,34.0,29759.0,546.0,15876.0,Salaried,Graduate,Bangalore,No,0
+941,30.0,,637.0,96757.0,Salaried,Graduate,Delhi,No,0
+942,43.0,34637.0,604.0,159864.0,Business,,Mumbai,No,0
+943,38.0,35951.0,703.0,127177.0,Salaried,Graduate,Pune,No,0
+944,53.0,52709.0,566.0,30453.0,Self-Employed,Graduate,Chennai,Yes,1
+945,36.0,,611.0,117181.0,Salaried,Graduate,Kolkata,Yes,0
+946,51.0,50096.0,644.0,107531.0,Business,High School,Bangalore,Yes,0
+947,44.0,,734.0,114606.0,Salaried,Graduate,Chennai,No,0
+948,36.0,33432.0,850.0,33994.0,Salaried,Postgraduate,Delhi,No,0
+949,57.0,90817.0,701.0,292275.0,Salaried,Postgraduate,Delhi,No,0
+950,53.0,36052.0,608.0,133548.0,Student,Graduate,Hyderabad,Yes,1
+951,44.0,10000.0,632.0,31795.0,Self-Employed,Graduate,Bangalore,Yes,0
+952,44.0,,726.0,98620.0,Salaried,Graduate,Delhi,No,0
+953,54.0,35841.0,586.0,145850.0,Salaried,Postgraduate,Delhi,Yes,0
+954,54.0,54877.0,757.0,223414.0,Salaried,High School,Bangalore,No,0
+955,52.0,48209.0,699.0,102405.0,Salaried,High School,Bangalore,Yes,0
+956,26.0,60998.0,671.0,103698.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+957,31.0,48008.0,562.0,167429.0,Salaried,High School,Kolkata,Yes,1
+958,38.0,,744.0,97994.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+959,46.0,72958.0,627.0,149861.0,Business,Graduate,Hyderabad,Yes,0
+960,38.0,10000.0,691.0,25275.0,Salaried,Graduate,Delhi,Yes,0
+961,57.0,23490.0,669.0,60167.0,Salaried,High School,Delhi,No,0
+962,36.0,33498.0,569.0,141807.0,Salaried,Postgraduate,Pune,Yes,0
+963,44.0,16143.0,664.0,77288.0,Business,High School,Chennai,No,0
+964,51.0,40412.0,595.0,149952.0,Business,Graduate,Hyderabad,No,0
+965,37.0,38438.0,634.0,34481.0,Business,High School,Delhi,No,0
+966,45.0,69494.0,710.0,140380.0,Business,High School,Chennai,No,0
+967,52.0,48235.0,729.0,65275.0,Salaried,Graduate,Bangalore,Yes,0
+968,37.0,45740.0,679.0,159390.0,Salaried,Graduate,Hyderabad,Yes,0
+969,63.0,42403.0,618.0,135335.0,Salaried,Graduate,Kolkata,No,1
+970,44.0,28960.0,635.0,142513.0,Salaried,Graduate,Chennai,No,0
+971,55.0,67816.0,633.0,170532.0,Business,Graduate,Hyderabad,No,0
+972,51.0,74202.0,530.0,72315.0,Salaried,Graduate,Kolkata,No,1
+973,56.0,25757.0,685.0,82236.0,Salaried,Graduate,Delhi,No,0
+974,50.0,82401.0,563.0,177265.0,Salaried,Postgraduate,Bangalore,Yes,0
+975,44.0,36580.0,685.0,47588.0,Business,Graduate,Bangalore,Yes,0
+976,54.0,34950.0,578.0,75822.0,Business,Graduate,Kolkata,Yes,0
+977,41.0,59456.0,596.0,93455.0,Business,Postgraduate,Kolkata,No,0
+978,58.0,61241.0,727.0,84969.0,Salaried,Postgraduate,Bangalore,Yes,0
+979,43.0,48575.0,682.0,130005.0,Business,High School,Delhi,No,0
+980,53.0,43074.0,548.0,178544.0,Business,Graduate,Kolkata,No,1
+981,30.0,73447.0,641.0,329446.0,Self-Employed,Postgraduate,Pune,No,0
+982,28.0,37534.0,698.0,62735.0,Self-Employed,Postgraduate,Chennai,No,0
+983,45.0,48625.0,637.0,122430.0,Salaried,Graduate,Delhi,No,0
+984,58.0,83876.0,656.0,360081.0,Self-Employed,High School,Hyderabad,No,1
+985,53.0,23258.0,697.0,115105.0,Business,Graduate,Chennai,Yes,0
+986,35.0,40827.0,683.0,176564.0,Salaried,Postgraduate,Pune,No,0
+987,,70503.0,611.0,191991.0,Salaried,High School,Kolkata,No,1
+988,50.0,60560.0,682.0,267409.0,Salaried,Postgraduate,Hyderabad,No,0
+989,45.0,67880.0,660.0,249786.0,Student,Graduate,Hyderabad,No,0
+990,64.0,23542.0,801.0,23797.0,Salaried,Graduate,Delhi,Yes,0
+991,,56422.0,673.0,49574.0,Student,High School,Chennai,Yes,0
+992,33.0,44296.0,689.0,208775.0,Self-Employed,High School,Pune,Yes,0
+993,23.0,95448.0,698.0,444787.0,Salaried,Graduate,Chennai,Yes,0
+994,32.0,66188.0,657.0,169616.0,Self-Employed,Postgraduate,Hyderabad,No,0
+995,28.0,49554.0,630.0,172359.0,Salaried,Graduate,Bangalore,Yes,0
+996,29.0,55718.0,712.0,104280.0,Salaried,Graduate,Pune,Yes,0
+997,43.0,51086.0,713.0,186785.0,Salaried,Postgraduate,Bangalore,No,0
+998,64.0,63980.0,826.0,160451.0,Self-Employed,Graduate,Pune,No,0
+999,49.0,32874.0,732.0,67989.0,Salaried,Postgraduate,Kolkata,No,0
+1000,39.0,77304.0,733.0,191924.0,Salaried,High School,Bangalore,Yes,0
+1001,31.0,23505.0,730.0,59938.0,Business,High School,Mumbai,Yes,0
+1002,55.0,54101.0,632.0,256570.0,Salaried,Graduate,Kolkata,Yes,0
+1003,45.0,33514.0,592.0,150224.0,Business,Postgraduate,Delhi,Yes,1
+1004,23.0,50857.0,610.0,69926.0,Salaried,Graduate,Pune,No,0
+1005,41.0,69760.0,728.0,122297.0,Self-Employed,High School,Delhi,No,0
+1006,28.0,15753.0,780.0,29099.0,Salaried,Postgraduate,Hyderabad,No,0
+1007,42.0,46610.0,731.0,25732.0,Salaried,Postgraduate,Bangalore,Yes,0
+1008,23.0,21205.0,668.0,61217.0,Self-Employed,Graduate,Ahmedabad,No,0
+1009,30.0,44412.0,797.0,118674.0,Business,Graduate,Pune,Yes,0
+1010,56.0,21152.0,649.0,22436.0,Salaried,Graduate,Mumbai,Yes,0
+1011,28.0,53236.0,600.0,263841.0,Salaried,High School,Hyderabad,No,0
+1012,25.0,41477.0,698.0,162830.0,Business,Graduate,Delhi,Yes,0
+1013,30.0,64942.0,770.0,85976.0,Business,High School,Bangalore,No,0
+1014,61.0,74571.0,621.0,273973.0,Self-Employed,Graduate,Ahmedabad,No,0
+1015,62.0,50213.0,561.0,102076.0,Salaried,Graduate,Delhi,No,1
+1016,50.0,67873.0,683.0,227226.0,Salaried,Graduate,Chennai,No,0
+1017,55.0,77649.0,734.0,203224.0,Business,Postgraduate,Chennai,Yes,0
+1018,61.0,31558.0,472.0,35498.0,Salaried,Graduate,Pune,Yes,0
+1019,34.0,78700.0,748.0,202290.0,Salaried,Graduate,Pune,Yes,0
+1020,38.0,49261.0,584.0,237812.0,Self-Employed,High School,Mumbai,Yes,1
+1021,22.0,30432.0,731.0,117668.0,Salaried,Graduate,Pune,No,0
+1022,44.0,55969.0,540.0,185796.0,Salaried,High School,Hyderabad,No,0
+1023,61.0,48558.0,577.0,208599.0,Self-Employed,High School,Hyderabad,No,1
+1024,,21860.0,723.0,92451.0,Business,Graduate,Kolkata,No,0
+1025,52.0,27979.0,765.0,125819.0,Business,Graduate,Ahmedabad,Yes,0
+1026,41.0,82746.0,679.0,81908.0,Salaried,Postgraduate,Pune,Yes,0
+1027,63.0,55571.0,848.0,60157.0,Business,High School,Ahmedabad,Yes,0
+1028,46.0,79636.0,608.0,326111.0,Self-Employed,High School,Kolkata,No,0
+1029,38.0,41669.0,608.0,207472.0,Salaried,Postgraduate,Bangalore,No,1
+1030,25.0,33967.0,659.0,102969.0,Salaried,High School,Bangalore,Yes,0
+1031,45.0,16334.0,656.0,79043.0,Student,Graduate,Hyderabad,Yes,1
+1032,64.0,69360.0,700.0,241558.0,Salaried,Graduate,Pune,Yes,0
+1033,,58213.0,628.0,51457.0,Salaried,Graduate,Bangalore,No,0
+1034,21.0,41849.0,720.0,195357.0,Self-Employed,Graduate,Mumbai,Yes,0
+1035,60.0,34147.0,718.0,146028.0,Business,High School,Kolkata,No,0
+1036,32.0,72537.0,793.0,211178.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1037,47.0,46454.0,646.0,178735.0,Self-Employed,Postgraduate,Delhi,No,1
+1038,48.0,46669.0,704.0,97165.0,Business,Graduate,Kolkata,No,0
+1039,42.0,37985.0,722.0,124249.0,Business,High School,Ahmedabad,Yes,0
+1040,42.0,41851.0,679.0,98751.0,Business,,Delhi,Yes,0
+1041,51.0,61002.0,665.0,175204.0,Salaried,Graduate,Hyderabad,No,0
+1042,31.0,21671.0,536.0,72912.0,Business,High School,Hyderabad,Yes,0
+1043,28.0,51615.0,686.0,38320.0,Self-Employed,Postgraduate,Delhi,No,0
+1044,64.0,69112.0,722.0,64420.0,Salaried,Postgraduate,Bangalore,Yes,0
+1045,21.0,48305.0,676.0,42067.0,Salaried,High School,Pune,No,0
+1046,29.0,71085.0,625.0,225850.0,Self-Employed,High School,Bangalore,Yes,0
+1047,53.0,76812.0,562.0,181129.0,Salaried,Graduate,Chennai,Yes,1
+1048,46.0,68072.0,712.0,187216.0,Salaried,Graduate,Mumbai,Yes,0
+1049,35.0,39255.0,682.0,108001.0,Salaried,Graduate,Chennai,No,0
+1050,26.0,49291.0,777.0,33622.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1051,37.0,56915.0,579.0,232342.0,Salaried,Graduate,Kolkata,No,0
+1052,23.0,40605.0,647.0,148334.0,Self-Employed,High School,Ahmedabad,Yes,0
+1053,45.0,39938.0,588.0,143599.0,Self-Employed,Graduate,Pune,Yes,1
+1054,42.0,38734.0,752.0,25337.0,Salaried,Graduate,Delhi,No,0
+1055,61.0,100871.0,767.0,346263.0,Business,Graduate,Pune,Yes,0
+1056,56.0,44578.0,815.0,122681.0,Salaried,Postgraduate,Delhi,Yes,0
+1057,41.0,71374.0,716.0,279968.0,Business,High School,Hyderabad,No,0
+1058,44.0,32612.0,735.0,30522.0,Salaried,Postgraduate,Delhi,Yes,0
+1059,51.0,84036.0,711.0,324395.0,Business,Graduate,Mumbai,No,0
+1060,33.0,42429.0,720.0,204830.0,Business,Graduate,Hyderabad,No,0
+1061,47.0,51060.0,683.0,221061.0,Salaried,Graduate,Bangalore,No,0
+1062,21.0,,723.0,60374.0,Student,Graduate,Delhi,Yes,0
+1063,62.0,72332.0,830.0,60839.0,Salaried,Graduate,Mumbai,No,0
+1064,62.0,76664.0,695.0,221053.0,Business,Postgraduate,Ahmedabad,Yes,0
+1065,60.0,26255.0,682.0,42270.0,Salaried,High School,Kolkata,No,0
+1066,30.0,73496.0,694.0,216972.0,Salaried,Graduate,Chennai,Yes,0
+1067,55.0,23254.0,670.0,85566.0,Self-Employed,Graduate,Bangalore,Yes,0
+1068,46.0,62641.0,697.0,241839.0,Salaried,Graduate,Chennai,Yes,0
+1069,64.0,44241.0,667.0,219532.0,Business,High School,Hyderabad,Yes,1
+1070,21.0,76725.0,760.0,368995.0,Business,High School,Mumbai,Yes,0
+1071,38.0,54984.0,753.0,88645.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1072,25.0,68629.0,832.0,317084.0,Salaried,Graduate,Pune,Yes,0
+1073,,74755.0,678.0,334758.0,Student,High School,Pune,Yes,0
+1074,28.0,44179.0,700.0,165913.0,Business,Graduate,Kolkata,Yes,0
+1075,22.0,49422.0,697.0,82014.0,Self-Employed,Graduate,Chennai,Yes,0
+1076,25.0,27776.0,694.0,37418.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1077,63.0,44000.0,759.0,108250.0,Salaried,Graduate,Kolkata,Yes,0
+1078,44.0,88541.0,566.0,59832.0,Salaried,Postgraduate,Chennai,Yes,0
+1079,25.0,65116.0,712.0,115752.0,Business,Graduate,Hyderabad,Yes,0
+1080,38.0,29108.0,820.0,24166.0,Salaried,Graduate,Chennai,No,0
+1081,39.0,82629.0,775.0,236342.0,Salaried,Postgraduate,Delhi,Yes,0
+1082,56.0,57780.0,767.0,189198.0,Salaried,High School,Ahmedabad,No,0
+1083,30.0,66608.0,739.0,66666.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+1084,26.0,59811.0,638.0,265124.0,Self-Employed,Graduate,Bangalore,No,0
+1085,53.0,,628.0,54634.0,Business,Graduate,Mumbai,No,0
+1086,39.0,10046.0,628.0,22934.0,Business,Postgraduate,Kolkata,Yes,0
+1087,,72139.0,600.0,198701.0,Salaried,Postgraduate,Hyderabad,Yes,1
+1088,39.0,10000.0,746.0,31195.0,Salaried,Postgraduate,Bangalore,No,0
+1089,39.0,70320.0,783.0,136138.0,Salaried,Postgraduate,Ahmedabad,No,0
+1090,,51991.0,710.0,192828.0,Business,Graduate,Hyderabad,No,0
+1091,29.0,66709.0,736.0,135827.0,Business,Graduate,Delhi,Yes,0
+1092,25.0,53168.0,701.0,87042.0,Salaried,Graduate,Hyderabad,Yes,0
+1093,57.0,70875.0,720.0,179972.0,Salaried,Graduate,Kolkata,No,0
+1094,21.0,50323.0,532.0,50849.0,Business,Graduate,Pune,No,0
+1095,43.0,55619.0,702.0,269625.0,Self-Employed,High School,Chennai,No,0
+1096,21.0,58095.0,650.0,172858.0,Salaried,Postgraduate,Mumbai,No,0
+1097,56.0,87573.0,677.0,100555.0,Salaried,Graduate,Bangalore,Yes,0
+1098,38.0,,696.0,253127.0,Salaried,High School,Pune,Yes,0
+1099,64.0,23663.0,630.0,88540.0,Salaried,Graduate,Mumbai,Yes,0
+1100,23.0,38720.0,605.0,94371.0,Self-Employed,,Delhi,Yes,0
+1101,35.0,61960.0,628.0,305256.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+1102,38.0,75195.0,579.0,206994.0,Salaried,Graduate,Pune,Yes,0
+1103,24.0,35556.0,599.0,51819.0,Self-Employed,Graduate,Bangalore,No,0
+1104,40.0,94798.0,609.0,384941.0,Salaried,Graduate,Mumbai,No,1
+1105,41.0,53512.0,580.0,250401.0,Salaried,Postgraduate,Pune,Yes,1
+1106,40.0,58411.0,717.0,98170.0,Salaried,Postgraduate,Pune,No,0
+1107,44.0,24919.0,617.0,13213.0,Salaried,High School,Ahmedabad,Yes,0
+1108,29.0,72310.0,550.0,234412.0,Student,Graduate,Pune,No,0
+1109,31.0,,652.0,156017.0,Salaried,High School,Hyderabad,Yes,0
+1110,42.0,35082.0,602.0,58722.0,Salaried,Graduate,Mumbai,Yes,1
+1111,49.0,43656.0,782.0,211140.0,Business,High School,Delhi,Yes,0
+1112,38.0,77656.0,689.0,97409.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1113,41.0,59315.0,577.0,243500.0,Salaried,Graduate,Pune,Yes,0
+1114,64.0,32218.0,720.0,143157.0,Salaried,Graduate,Bangalore,No,0
+1115,49.0,39392.0,686.0,49988.0,Salaried,Graduate,Pune,No,0
+1116,22.0,78191.0,663.0,215498.0,Salaried,Graduate,Hyderabad,No,0
+1117,36.0,45272.0,790.0,28350.0,Self-Employed,Graduate,Pune,No,0
+1118,23.0,61208.0,612.0,207403.0,Salaried,Postgraduate,Ahmedabad,No,0
+1119,59.0,66103.0,752.0,195609.0,Salaried,Graduate,Delhi,Yes,0
+1120,57.0,10000.0,651.0,40022.0,Business,Graduate,Kolkata,No,0
+1121,41.0,75288.0,679.0,207475.0,Salaried,High School,Ahmedabad,No,0
+1122,32.0,32953.0,628.0,68953.0,Salaried,Postgraduate,Hyderabad,No,0
+1123,52.0,42788.0,632.0,47710.0,Salaried,High School,Delhi,No,0
+1124,29.0,80786.0,649.0,58960.0,Salaried,High School,Pune,No,0
+1125,54.0,78938.0,547.0,227321.0,Self-Employed,Graduate,Ahmedabad,No,1
+1126,59.0,59856.0,704.0,277431.0,Salaried,Postgraduate,Hyderabad,No,0
+1127,28.0,64569.0,688.0,254855.0,Salaried,Graduate,Chennai,No,0
+1128,,69559.0,575.0,157832.0,Salaried,Postgraduate,Pune,No,0
+1129,27.0,78602.0,726.0,387254.0,Business,Graduate,Hyderabad,No,0
+1130,48.0,81148.0,782.0,107765.0,Salaried,Postgraduate,Bangalore,No,0
+1131,50.0,52154.0,633.0,260214.0,Salaried,Graduate,Bangalore,Yes,0
+1132,21.0,35253.0,625.0,54135.0,Salaried,Postgraduate,Delhi,No,0
+1133,,44897.0,758.0,56435.0,Salaried,Graduate,Chennai,No,0
+1134,32.0,52544.0,708.0,229223.0,Salaried,Graduate,Ahmedabad,No,0
+1135,41.0,48939.0,670.0,127723.0,Salaried,Postgraduate,Bangalore,No,0
+1136,32.0,29756.0,737.0,134300.0,Salaried,Postgraduate,Mumbai,No,0
+1137,60.0,58736.0,699.0,227084.0,Business,High School,Pune,No,0
+1138,54.0,18644.0,780.0,22471.0,Business,Graduate,Bangalore,No,0
+1139,64.0,51708.0,679.0,54224.0,Salaried,Graduate,Hyderabad,Yes,0
+1140,37.0,52990.0,710.0,133029.0,Business,High School,Delhi,Yes,0
+1141,45.0,52305.0,757.0,158325.0,Salaried,Graduate,Kolkata,Yes,0
+1142,46.0,67024.0,509.0,161157.0,Business,High School,Mumbai,No,1
+1143,31.0,64372.0,759.0,93594.0,Self-Employed,Graduate,Pune,No,0
+1144,62.0,94454.0,645.0,139687.0,Self-Employed,Graduate,Delhi,No,0
+1145,59.0,39646.0,715.0,110794.0,Salaried,High School,Kolkata,No,0
+1146,64.0,55587.0,796.0,31370.0,Self-Employed,Graduate,Pune,Yes,0
+1147,41.0,54305.0,659.0,134419.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1148,26.0,53364.0,648.0,34661.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+1149,27.0,24703.0,676.0,109412.0,Salaried,High School,Kolkata,No,0
+1150,45.0,26330.0,578.0,86639.0,Salaried,Postgraduate,Ahmedabad,Yes,1
+1151,57.0,50129.0,834.0,61200.0,Salaried,Postgraduate,Kolkata,No,0
+1152,51.0,18482.0,677.0,73162.0,Salaried,Graduate,Chennai,No,0
+1153,53.0,43316.0,795.0,117680.0,Salaried,Graduate,Kolkata,Yes,0
+1154,55.0,37049.0,657.0,103670.0,Salaried,High School,Kolkata,No,0
+1155,58.0,44040.0,682.0,72779.0,Salaried,Graduate,Chennai,No,0
+1156,61.0,72647.0,746.0,165047.0,Salaried,High School,Hyderabad,Yes,0
+1157,36.0,28433.0,603.0,126575.0,Salaried,Graduate,Hyderabad,Yes,1
+1158,53.0,67396.0,673.0,78341.0,Salaried,Postgraduate,Delhi,No,0
+1159,33.0,38574.0,743.0,127552.0,Student,High School,Hyderabad,Yes,0
+1160,51.0,41065.0,665.0,60614.0,Salaried,Graduate,Kolkata,No,0
+1161,23.0,59311.0,646.0,148374.0,Business,Graduate,Kolkata,Yes,1
+1162,23.0,44517.0,758.0,129037.0,Salaried,Graduate,Pune,No,0
+1163,29.0,32151.0,778.0,33696.0,Salaried,Graduate,Pune,No,0
+1164,44.0,42594.0,789.0,36345.0,Salaried,Graduate,Kolkata,No,0
+1165,61.0,14467.0,633.0,38746.0,Salaried,Graduate,Ahmedabad,Yes,0
+1166,,57624.0,639.0,134958.0,Business,High School,Mumbai,No,0
+1167,,10000.0,647.0,46445.0,Salaried,Graduate,Chennai,No,1
+1168,51.0,67760.0,730.0,246713.0,Salaried,Graduate,Pune,Yes,0
+1169,59.0,62305.0,596.0,282594.0,Self-Employed,High School,Delhi,No,0
+1170,46.0,82029.0,600.0,383680.0,Self-Employed,Graduate,Bangalore,Yes,1
+1171,53.0,93642.0,630.0,54855.0,Self-Employed,Graduate,Ahmedabad,No,0
+1172,39.0,68715.0,614.0,306426.0,Salaried,Graduate,Bangalore,Yes,1
+1173,64.0,37452.0,742.0,180262.0,Business,Graduate,Hyderabad,No,0
+1174,,93452.0,737.0,237078.0,Salaried,Graduate,Chennai,Yes,0
+1175,60.0,26121.0,646.0,87817.0,Salaried,Postgraduate,Bangalore,No,0
+1176,63.0,11946.0,666.0,24572.0,Business,Graduate,Kolkata,No,0
+1177,59.0,87049.0,502.0,82171.0,Business,Graduate,Mumbai,Yes,1
+1178,35.0,62031.0,648.0,104319.0,Student,Graduate,Kolkata,No,0
+1179,37.0,12484.0,767.0,10767.0,Salaried,Graduate,Chennai,No,0
+1180,55.0,22893.0,644.0,61595.0,Business,Postgraduate,Kolkata,Yes,0
+1181,61.0,61026.0,604.0,209999.0,Salaried,Graduate,Mumbai,No,1
+1182,47.0,32601.0,776.0,17067.0,Business,High School,Kolkata,No,0
+1183,55.0,35477.0,602.0,54276.0,Business,Graduate,Bangalore,No,0
+1184,40.0,89328.0,788.0,74317.0,Salaried,High School,Kolkata,Yes,0
+1185,58.0,92964.0,850.0,450489.0,Salaried,Graduate,Bangalore,No,0
+1186,39.0,52935.0,672.0,217775.0,Business,Postgraduate,Chennai,Yes,0
+1187,48.0,46990.0,767.0,30048.0,Salaried,Graduate,Ahmedabad,Yes,0
+1188,44.0,68049.0,563.0,283284.0,Student,Graduate,Kolkata,Yes,1
+1189,57.0,38768.0,560.0,163705.0,Business,High School,Mumbai,Yes,0
+1190,56.0,10000.0,624.0,41236.0,Business,Graduate,Delhi,Yes,1
+1191,57.0,10000.0,738.0,44529.0,Salaried,Graduate,Delhi,Yes,0
+1192,26.0,48528.0,680.0,126557.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+1193,31.0,67638.0,667.0,106690.0,Business,Graduate,Bangalore,Yes,0
+1194,61.0,50320.0,590.0,222264.0,Salaried,Postgraduate,Hyderabad,Yes,1
+1195,26.0,66199.0,671.0,281737.0,Salaried,Graduate,Hyderabad,No,0
+1196,55.0,68197.0,635.0,118403.0,Self-Employed,High School,Bangalore,Yes,0
+1197,48.0,77721.0,615.0,241964.0,Salaried,Graduate,Bangalore,Yes,0
+1198,36.0,53725.0,609.0,161509.0,Salaried,Graduate,Pune,Yes,0
+1199,22.0,55518.0,693.0,149559.0,Salaried,Graduate,Mumbai,No,0
+1200,21.0,49264.0,630.0,159554.0,Salaried,High School,Kolkata,No,0
+1201,60.0,44832.0,680.0,39356.0,Salaried,Graduate,Ahmedabad,No,0
+1202,25.0,18559.0,556.0,47249.0,Salaried,Graduate,Chennai,Yes,1
+1203,53.0,,715.0,129212.0,Self-Employed,Postgraduate,Pune,Yes,0
+1204,27.0,42325.0,697.0,21614.0,Business,Postgraduate,Delhi,No,0
+1205,38.0,41179.0,664.0,116795.0,Self-Employed,Graduate,Bangalore,Yes,0
+1206,25.0,39168.0,691.0,83865.0,Salaried,Graduate,Pune,No,0
+1207,49.0,23192.0,745.0,56602.0,Salaried,,Delhi,No,0
+1208,25.0,48289.0,579.0,48341.0,Salaried,Graduate,Kolkata,No,1
+1209,48.0,60329.0,685.0,167431.0,Self-Employed,High School,Pune,Yes,0
+1210,63.0,35894.0,589.0,61579.0,Business,Graduate,Chennai,Yes,1
+1211,53.0,70752.0,686.0,35561.0,Business,High School,Hyderabad,Yes,0
+1212,49.0,42632.0,662.0,170956.0,Salaried,Graduate,Delhi,No,0
+1213,60.0,19347.0,678.0,64334.0,Salaried,Graduate,Chennai,Yes,0
+1214,57.0,77474.0,739.0,222786.0,Self-Employed,Graduate,Chennai,No,0
+1215,53.0,53969.0,737.0,178058.0,Student,Graduate,Pune,No,0
+1216,45.0,67266.0,756.0,131606.0,Student,Graduate,Chennai,Yes,0
+1217,38.0,,652.0,71372.0,Student,Graduate,Ahmedabad,No,0
+1218,48.0,31078.0,729.0,65456.0,Salaried,Graduate,Delhi,Yes,0
+1219,25.0,39562.0,715.0,160224.0,Business,Graduate,Ahmedabad,No,0
+1220,59.0,70686.0,654.0,228825.0,Salaried,High School,Bangalore,Yes,1
+1221,59.0,86704.0,688.0,352070.0,Salaried,Postgraduate,Mumbai,No,0
+1222,32.0,51266.0,671.0,233787.0,Self-Employed,Graduate,Pune,No,0
+1223,54.0,37456.0,778.0,60808.0,Salaried,High School,Kolkata,Yes,0
+1224,51.0,83647.0,737.0,386025.0,Salaried,Graduate,Chennai,No,0
+1225,58.0,37467.0,656.0,130449.0,Salaried,Graduate,Bangalore,No,0
+1226,60.0,56579.0,652.0,171067.0,Salaried,Graduate,Ahmedabad,Yes,0
+1227,53.0,41444.0,747.0,114570.0,Salaried,High School,Ahmedabad,Yes,0
+1228,62.0,55381.0,774.0,144502.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1229,35.0,31091.0,702.0,25885.0,Salaried,Graduate,Hyderabad,Yes,0
+1230,40.0,42507.0,726.0,31705.0,Self-Employed,High School,Chennai,Yes,0
+1231,27.0,37454.0,771.0,74511.0,Self-Employed,Graduate,Hyderabad,No,0
+1232,58.0,63245.0,668.0,89555.0,Salaried,Postgraduate,Pune,No,0
+1233,33.0,53264.0,686.0,47392.0,Business,Postgraduate,Hyderabad,No,0
+1234,43.0,67604.0,714.0,41236.0,Salaried,Graduate,Mumbai,Yes,0
+1235,28.0,33485.0,650.0,164168.0,Business,Postgraduate,Delhi,No,0
+1236,32.0,45831.0,799.0,66658.0,Student,High School,Hyderabad,Yes,0
+1237,50.0,,649.0,308199.0,Business,Postgraduate,Pune,Yes,0
+1238,32.0,67174.0,684.0,198181.0,Salaried,Postgraduate,Pune,No,0
+1239,43.0,21084.0,814.0,28743.0,Business,Graduate,Ahmedabad,No,0
+1240,40.0,56356.0,550.0,65027.0,Salaried,High School,Chennai,Yes,0
+1241,48.0,33735.0,695.0,47351.0,Business,Postgraduate,Mumbai,No,0
+1242,32.0,68186.0,634.0,145714.0,Salaried,Graduate,Ahmedabad,No,0
+1243,42.0,87210.0,680.0,124053.0,Self-Employed,,Kolkata,No,0
+1244,22.0,10000.0,596.0,42261.0,Salaried,Postgraduate,Delhi,No,1
+1245,43.0,36881.0,654.0,79355.0,Business,Graduate,Kolkata,No,0
+1246,25.0,55275.0,682.0,158709.0,Self-Employed,Graduate,Bangalore,No,0
+1247,53.0,49923.0,697.0,137565.0,Salaried,,Bangalore,No,0
+1248,58.0,68793.0,743.0,238568.0,Salaried,Postgraduate,Hyderabad,No,0
+1249,38.0,51581.0,517.0,257302.0,Business,Graduate,Ahmedabad,No,1
+1250,59.0,39405.0,671.0,3261970.0,Student,Postgraduate,Bangalore,Yes,0
+1251,38.0,29593.0,668.0,57763.0,Salaried,High School,Hyderabad,No,0
+1252,59.0,26229.0,676.0,128085.0,Self-Employed,Graduate,Delhi,No,0
+1253,,35145.0,682.0,175349.0,Salaried,Graduate,Mumbai,No,0
+1254,45.0,38698.0,622.0,155341.0,Salaried,Graduate,Hyderabad,No,1
+1255,38.0,57675.0,572.0,235863.0,Salaried,Graduate,Delhi,No,0
+1256,62.0,46865.0,695.0,109334.0,Self-Employed,High School,Mumbai,Yes,0
+1257,52.0,36982.0,610.0,108175.0,Salaried,Graduate,Mumbai,Yes,0
+1258,42.0,29814.0,708.0,62107.0,Business,Graduate,Pune,No,0
+1259,56.0,35947.0,614.0,118080.0,Salaried,Graduate,Delhi,Yes,0
+1260,41.0,38719.0,728.0,163233.0,Self-Employed,Graduate,Ahmedabad,No,0
+1261,59.0,35037.0,676.0,76496.0,Salaried,Postgraduate,Pune,Yes,0
+1262,41.0,63462.0,681.0,184571.0,Self-Employed,Graduate,Pune,No,0
+1263,56.0,77361.0,663.0,308467.0,Salaried,Postgraduate,Delhi,Yes,0
+1264,32.0,26479.0,652.0,38127.0,Salaried,Graduate,Mumbai,Yes,0
+1265,45.0,72385.0,664.0,235009.0,Salaried,Postgraduate,Bangalore,No,0
+1266,47.0,63865.0,763.0,254880.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+1267,44.0,53597.0,573.0,39376.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1268,40.0,80533.0,635.0,132211.0,Salaried,Graduate,Delhi,Yes,0
+1269,21.0,46595.0,754.0,28593.0,Salaried,Graduate,Mumbai,No,0
+1270,63.0,58038.0,737.0,30694.0,Salaried,Postgraduate,Bangalore,No,0
+1271,30.0,52474.0,774.0,139018.0,Salaried,Graduate,Bangalore,Yes,0
+1272,28.0,50987.0,676.0,186257.0,Salaried,Graduate,Ahmedabad,No,0
+1273,56.0,,588.0,131597.0,Salaried,Postgraduate,Delhi,No,0
+1274,24.0,50928.0,602.0,167802.0,Salaried,Postgraduate,Kolkata,Yes,1
+1275,54.0,59322.0,659.0,80778.0,Salaried,Graduate,Pune,Yes,0
+1276,36.0,36604.0,733.0,156076.0,Salaried,Graduate,Bangalore,No,0
+1277,52.0,37228.0,662.0,79357.0,Business,Graduate,Delhi,No,0
+1278,30.0,36513.0,657.0,134457.0,Business,Graduate,Chennai,Yes,0
+1279,51.0,42704.0,708.0,46323.0,Self-Employed,High School,Chennai,No,0
+1280,64.0,70266.0,682.0,293816.0,Salaried,Postgraduate,Pune,Yes,0
+1281,43.0,40756.0,649.0,115391.0,Salaried,Graduate,Ahmedabad,Yes,0
+1282,45.0,63049.0,610.0,306809.0,Salaried,Graduate,Ahmedabad,Yes,1
+1283,47.0,55309.0,746.0,128547.0,Self-Employed,High School,Kolkata,No,0
+1284,36.0,41172.0,753.0,182330.0,Business,Graduate,Hyderabad,Yes,0
+1285,45.0,76184.0,606.0,179371.0,Self-Employed,Graduate,Hyderabad,No,0
+1286,49.0,64722.0,652.0,63785.0,Business,Graduate,Chennai,No,0
+1287,22.0,50036.0,727.0,179847.0,Salaried,Graduate,Hyderabad,Yes,0
+1288,40.0,48377.0,600.0,64020.0,Salaried,Graduate,Delhi,Yes,0
+1289,44.0,51875.0,706.0,212653.0,Salaried,Graduate,Chennai,No,0
+1290,,19409.0,657.0,38952.0,Salaried,High School,Delhi,No,0
+1291,41.0,33501.0,595.0,130785.0,Salaried,Graduate,Chennai,Yes,1
+1292,38.0,59250.0,804.0,157989.0,Business,Graduate,Mumbai,Yes,0
+1293,45.0,18341.0,656.0,53492.0,Salaried,Postgraduate,Mumbai,Yes,0
+1294,33.0,35048.0,717.0,133387.0,Business,High School,Hyderabad,Yes,0
+1295,60.0,42149.0,602.0,147216.0,Business,Graduate,Kolkata,Yes,0
+1296,49.0,108073.0,789.0,377063.0,Self-Employed,High School,Hyderabad,Yes,0
+1297,48.0,63475.0,816.0,219957.0,Business,High School,Delhi,Yes,0
+1298,56.0,71947.0,575.0,225461.0,Salaried,,Bangalore,No,1
+1299,21.0,33897.0,668.0,140073.0,Business,Graduate,Pune,Yes,0
+1300,,57241.0,773.0,105901.0,Self-Employed,High School,Delhi,No,0
+1301,28.0,14797.0,647.0,19488.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+1302,48.0,,709.0,165231.0,Self-Employed,Graduate,Pune,Yes,0
+1303,36.0,,562.0,176067.0,Business,Graduate,Ahmedabad,Yes,1
+1304,52.0,21648.0,625.0,98558.0,Business,Postgraduate,Mumbai,Yes,0
+1305,62.0,57863.0,701.0,280224.0,Salaried,Graduate,Pune,Yes,0
+1306,37.0,59521.0,639.0,262018.0,Salaried,Graduate,Kolkata,No,0
+1307,35.0,37950.0,655.0,112484.0,Salaried,Graduate,Bangalore,Yes,1
+1308,42.0,,574.0,129671.0,Business,Graduate,Kolkata,Yes,1
+1309,42.0,35695.0,726.0,71551.0,Salaried,High School,Kolkata,No,0
+1310,36.0,43061.0,586.0,24391.0,Self-Employed,Postgraduate,Hyderabad,No,1
+1311,36.0,43665.0,788.0,175189.0,Salaried,Graduate,Mumbai,No,0
+1312,37.0,60192.0,632.0,241776.0,Business,Graduate,Ahmedabad,Yes,1
+1313,42.0,39312.0,736.0,21078.0,Business,Graduate,Pune,No,0
+1314,40.0,82043.0,729.0,359856.0,Salaried,High School,Hyderabad,Yes,0
+1315,41.0,81897.0,611.0,365791.0,Salaried,Postgraduate,Chennai,No,1
+1316,33.0,54724.0,640.0,106324.0,Business,Postgraduate,Pune,No,0
+1317,48.0,43107.0,648.0,24899.0,Salaried,Postgraduate,Delhi,No,0
+1318,42.0,39334.0,653.0,174725.0,Salaried,High School,Hyderabad,Yes,0
+1319,31.0,56335.0,589.0,46044.0,Business,Postgraduate,Hyderabad,No,0
+1320,54.0,59834.0,717.0,92439.0,Self-Employed,Graduate,Mumbai,Yes,0
+1321,59.0,45980.0,632.0,135254.0,Business,Graduate,Delhi,Yes,0
+1322,38.0,42137.0,672.0,175897.0,Salaried,Graduate,Delhi,No,0
+1323,43.0,57055.0,750.0,229257.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+1324,62.0,51381.0,720.0,183188.0,Business,Graduate,Hyderabad,Yes,0
+1325,34.0,38558.0,637.0,163063.0,Self-Employed,Graduate,Hyderabad,No,0
+1326,30.0,52261.0,753.0,187326.0,Business,Graduate,Mumbai,Yes,0
+1327,36.0,37895.0,727.0,127691.0,Business,High School,Kolkata,Yes,0
+1328,40.0,34967.0,631.0,43871.0,Salaried,High School,Kolkata,Yes,1
+1329,40.0,49900.0,644.0,123734.0,Salaried,Graduate,Mumbai,Yes,0
+1330,47.0,38507.0,750.0,97470.0,Self-Employed,Graduate,Delhi,No,0
+1331,33.0,35340.0,735.0,20612.0,Business,Graduate,Kolkata,No,0
+1332,44.0,70914.0,575.0,164863.0,Business,Postgraduate,Pune,No,1
+1333,25.0,42156.0,610.0,64157.0,Salaried,Graduate,Pune,No,0
+1334,62.0,86867.0,729.0,78485.0,Self-Employed,Graduate,Pune,No,0
+1335,33.0,62533.0,598.0,185000.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1336,35.0,33586.0,736.0,52614.0,Salaried,Graduate,Delhi,No,0
+1337,28.0,73195.0,816.0,99304.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+1338,37.0,35668.0,706.0,144119.0,Student,Graduate,Delhi,No,0
+1339,63.0,89467.0,615.0,370878.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+1340,47.0,54524.0,692.0,189409.0,Salaried,High School,Pune,Yes,0
+1341,50.0,60851.0,752.0,82362.0,Salaried,Graduate,Kolkata,Yes,0
+1342,47.0,50619.0,687.0,169428.0,Salaried,Graduate,Mumbai,No,0
+1343,,55318.0,714.0,205227.0,Self-Employed,High School,Bangalore,Yes,0
+1344,55.0,45418.0,624.0,70393.0,Business,,Delhi,No,0
+1345,36.0,31484.0,629.0,34577.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1346,55.0,56794.0,743.0,139195.0,Business,Graduate,Mumbai,Yes,0
+1347,64.0,70496.0,630.0,169852.0,Self-Employed,Graduate,Pune,No,0
+1348,21.0,26187.0,499.0,31159.0,Salaried,Graduate,Hyderabad,No,1
+1349,28.0,80809.0,659.0,110120.0,Salaried,Graduate,Pune,Yes,0
+1350,54.0,62023.0,702.0,170456.0,Salaried,Graduate,Kolkata,Yes,0
+1351,26.0,41262.0,754.0,118562.0,Salaried,High School,Hyderabad,Yes,0
+1352,52.0,40904.0,795.0,119455.0,Salaried,Graduate,Kolkata,Yes,0
+1353,31.0,87283.0,686.0,429358.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1354,46.0,68774.0,726.0,46645.0,Salaried,Graduate,Bangalore,No,0
+1355,49.0,72801.0,688.0,293993.0,Salaried,Graduate,Bangalore,Yes,0
+1356,34.0,44979.0,705.0,93697.0,Salaried,High School,Chennai,Yes,0
+1357,58.0,61110.0,667.0,237601.0,Student,Graduate,Ahmedabad,No,0
+1358,60.0,56988.0,707.0,217095.0,Salaried,High School,Ahmedabad,Yes,0
+1359,30.0,46507.0,629.0,152976.0,Business,Graduate,Delhi,Yes,0
+1360,53.0,52185.0,819.0,174308.0,Salaried,Graduate,Pune,Yes,0
+1361,50.0,72201.0,513.0,251706.0,Salaried,Graduate,Hyderabad,Yes,1
+1362,32.0,81992.0,720.0,316834.0,Salaried,High School,Ahmedabad,No,0
+1363,,44970.0,702.0,49120.0,Salaried,Graduate,Bangalore,No,0
+1364,34.0,23739.0,706.0,50416.0,Salaried,Graduate,Kolkata,No,0
+1365,32.0,82872.0,597.0,355441.0,Salaried,Graduate,Kolkata,No,1
+1366,52.0,83123.0,563.0,246499.0,Self-Employed,Graduate,Delhi,No,0
+1367,26.0,58008.0,722.0,64749.0,Salaried,Graduate,Bangalore,No,0
+1368,61.0,85853.0,774.0,414448.0,Salaried,High School,Pune,No,0
+1369,37.0,56552.0,695.0,279665.0,Salaried,Graduate,Kolkata,No,0
+1370,42.0,31819.0,736.0,89317.0,Business,Postgraduate,Ahmedabad,No,0
+1371,50.0,23757.0,648.0,68880.0,Salaried,Postgraduate,Delhi,No,1
+1372,59.0,23566.0,703.0,42751.0,Self-Employed,High School,Delhi,Yes,0
+1373,54.0,50091.0,766.0,141393.0,Self-Employed,Postgraduate,Pune,No,0
+1374,37.0,40675.0,658.0,197661.0,Salaried,High School,Mumbai,Yes,0
+1375,53.0,38423.0,763.0,63227.0,Salaried,Graduate,Hyderabad,Yes,0
+1376,38.0,47862.0,566.0,89539.0,Self-Employed,Graduate,Bangalore,No,0
+1377,43.0,67159.0,637.0,304818.0,Business,Graduate,Pune,No,1
+1378,51.0,39060.0,718.0,87095.0,Business,Graduate,Mumbai,No,0
+1379,45.0,35692.0,813.0,174048.0,Salaried,High School,Delhi,Yes,0
+1380,23.0,,681.0,83714.0,Salaried,Graduate,Delhi,No,0
+1381,22.0,,608.0,35636.0,Salaried,Graduate,Delhi,Yes,0
+1382,27.0,48600.0,812.0,232880.0,Salaried,Graduate,Pune,No,0
+1383,24.0,55598.0,671.0,87091.0,Student,Graduate,Delhi,No,0
+1384,53.0,81060.0,727.0,293724.0,Salaried,Graduate,Kolkata,Yes,0
+1385,29.0,106865.0,657.0,76219.0,Salaried,Graduate,Pune,No,0
+1386,31.0,62808.0,690.0,242887.0,Salaried,Graduate,Delhi,No,0
+1387,34.0,60827.0,641.0,90651.0,Business,High School,Hyderabad,Yes,0
+1388,28.0,26309.0,838.0,107897.0,Salaried,Postgraduate,Kolkata,Yes,0
+1389,59.0,57370.0,763.0,278227.0,Salaried,Graduate,Pune,Yes,0
+1390,24.0,51240.0,804.0,36048.0,Salaried,Graduate,Ahmedabad,Yes,0
+1391,29.0,67845.0,625.0,146271.0,Salaried,Graduate,Bangalore,Yes,0
+1392,30.0,42163.0,552.0,156889.0,Salaried,Graduate,Pune,No,1
+1393,24.0,54014.0,659.0,269204.0,Business,Graduate,Pune,Yes,0
+1394,32.0,,850.0,132514.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+1395,29.0,87971.0,657.0,437868.0,Self-Employed,High School,Chennai,No,1
+1396,36.0,81275.0,754.0,369503.0,Salaried,High School,Hyderabad,Yes,0
+1397,27.0,75321.0,608.0,281467.0,Salaried,,Bangalore,Yes,0
+1398,62.0,64542.0,622.0,143189.0,Business,Postgraduate,Mumbai,No,1
+1399,55.0,41373.0,674.0,120649.0,Salaried,Graduate,Ahmedabad,No,0
+1400,49.0,64531.0,828.0,241447.0,Self-Employed,Graduate,Mumbai,No,0
+1401,47.0,34555.0,757.0,123907.0,Self-Employed,Graduate,Chennai,No,0
+1402,51.0,45876.0,536.0,82476.0,Salaried,Graduate,Hyderabad,Yes,1
+1403,62.0,85567.0,727.0,257341.0,Salaried,Postgraduate,Chennai,Yes,0
+1404,26.0,60760.0,600.0,258692.0,Business,Graduate,Ahmedabad,Yes,1
+1405,44.0,54540.0,632.0,143868.0,Business,High School,Delhi,Yes,0
+1406,29.0,57114.0,716.0,174089.0,Salaried,Postgraduate,Mumbai,Yes,0
+1407,40.0,48123.0,778.0,94990.0,Salaried,Postgraduate,Bangalore,No,0
+1408,60.0,10000.0,774.0,12205.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1409,48.0,24712.0,703.0,19693.0,Business,Graduate,Mumbai,No,0
+1410,48.0,62345.0,704.0,145092.0,Salaried,Graduate,Kolkata,Yes,0
+1411,25.0,31589.0,774.0,105601.0,Business,Graduate,Hyderabad,Yes,0
+1412,56.0,47848.0,570.0,187567.0,Business,Postgraduate,Ahmedabad,Yes,0
+1413,52.0,25451.0,808.0,22352.0,Salaried,Graduate,Bangalore,Yes,0
+1414,36.0,35627.0,628.0,68874.0,Salaried,Graduate,Ahmedabad,Yes,0
+1415,35.0,49915.0,698.0,206427.0,Salaried,High School,Pune,No,0
+1416,46.0,68477.0,645.0,68830.0,Business,Graduate,Mumbai,Yes,0
+1417,54.0,72487.0,599.0,360243.0,Self-Employed,High School,Kolkata,No,1
+1418,43.0,35307.0,712.0,118176.0,Business,Graduate,Mumbai,Yes,0
+1419,58.0,56134.0,697.0,265518.0,Self-Employed,Postgraduate,Chennai,Yes,0
+1420,30.0,21491.0,673.0,81371.0,Self-Employed,High School,Delhi,No,0
+1421,51.0,51128.0,669.0,247329.0,Salaried,Graduate,Chennai,No,1
+1422,57.0,69066.0,787.0,241316.0,Salaried,Graduate,Bangalore,Yes,0
+1423,52.0,48659.0,833.0,83029.0,Business,High School,Mumbai,Yes,0
+1424,35.0,76314.0,768.0,312981.0,Salaried,Graduate,Kolkata,Yes,0
+1425,41.0,66738.0,699.0,101262.0,Student,Postgraduate,Bangalore,No,0
+1426,,54826.0,565.0,166810.0,Salaried,Graduate,Chennai,Yes,0
+1427,34.0,45006.0,724.0,98054.0,Self-Employed,Graduate,Mumbai,Yes,0
+1428,26.0,39313.0,727.0,161026.0,Self-Employed,Graduate,Ahmedabad,No,0
+1429,29.0,20841.0,734.0,81649.0,Salaried,Graduate,Hyderabad,No,0
+1430,49.0,24097.0,600.0,105726.0,Salaried,Graduate,Pune,Yes,1
+1431,30.0,69899.0,740.0,112626.0,Business,High School,Ahmedabad,No,0
+1432,55.0,80274.0,789.0,400487.0,Salaried,High School,Pune,No,0
+1433,55.0,28379.0,611.0,117040.0,Salaried,Graduate,Bangalore,No,1
+1434,39.0,51364.0,728.0,115064.0,Self-Employed,High School,Bangalore,Yes,0
+1435,37.0,18511.0,623.0,19890.0,Business,Graduate,Chennai,No,0
+1436,64.0,30464.0,673.0,63134.0,Business,Graduate,Pune,Yes,0
+1437,21.0,55197.0,614.0,53973.0,Salaried,Postgraduate,Hyderabad,No,0
+1438,32.0,39626.0,655.0,129544.0,Salaried,Postgraduate,Kolkata,Yes,0
+1439,51.0,11676.0,656.0,11771.0,Salaried,Graduate,Chennai,No,0
+1440,59.0,84377.0,709.0,205653.0,Student,Graduate,Chennai,No,0
+1441,41.0,49017.0,742.0,171758.0,Business,High School,Hyderabad,Yes,0
+1442,52.0,27912.0,765.0,70863.0,Self-Employed,Postgraduate,Kolkata,No,0
+1443,30.0,52561.0,634.0,234812.0,Salaried,Graduate,Chennai,Yes,1
+1444,61.0,48383.0,705.0,76661.0,Business,Graduate,Kolkata,Yes,0
+1445,46.0,58437.0,603.0,166985.0,Salaried,Graduate,Chennai,No,0
+1446,,43203.0,672.0,199136.0,Salaried,,Mumbai,No,0
+1447,28.0,56285.0,683.0,117602.0,Salaried,Graduate,Ahmedabad,No,0
+1448,42.0,68873.0,615.0,180943.0,Self-Employed,Graduate,Delhi,Yes,0
+1449,53.0,23636.0,719.0,111037.0,Salaried,Graduate,Chennai,No,0
+1450,39.0,36135.0,669.0,99260.0,Salaried,Postgraduate,Chennai,No,0
+1451,63.0,66785.0,691.0,293125.0,Business,Graduate,Chennai,No,0
+1452,57.0,38972.0,766.0,184418.0,Self-Employed,Graduate,Pune,No,0
+1453,26.0,48367.0,650.0,79925.0,Salaried,,Pune,Yes,0
+1454,57.0,40592.0,740.0,163841.0,Salaried,High School,Mumbai,Yes,0
+1455,37.0,41839.0,781.0,144006.0,Self-Employed,Graduate,Delhi,No,0
+1456,46.0,40141.0,777.0,198306.0,Salaried,Graduate,Mumbai,No,0
+1457,38.0,24826.0,667.0,77831.0,Salaried,Graduate,Ahmedabad,Yes,0
+1458,51.0,59184.0,612.0,240731.0,Student,Graduate,Ahmedabad,No,0
+1459,39.0,71246.0,630.0,146455.0,Self-Employed,Graduate,Mumbai,No,0
+1460,41.0,46470.0,569.0,150041.0,Salaried,Graduate,Kolkata,Yes,0
+1461,46.0,68989.0,728.0,276205.0,Self-Employed,Graduate,Chennai,Yes,0
+1462,30.0,40178.0,732.0,194908.0,Self-Employed,Graduate,Bangalore,Yes,0
+1463,39.0,,688.0,63695.0,Salaried,High School,Delhi,No,0
+1464,23.0,,584.0,49775.0,Self-Employed,Postgraduate,Chennai,No,0
+1465,23.0,58547.0,654.0,286492.0,Self-Employed,High School,Mumbai,Yes,1
+1466,49.0,47745.0,777.0,153352.0,Salaried,High School,Delhi,No,0
+1467,33.0,63532.0,723.0,36698.0,Salaried,Postgraduate,Mumbai,No,0
+1468,50.0,24260.0,735.0,3261970.0,Salaried,Graduate,Delhi,No,0
+1469,54.0,43921.0,850.0,206964.0,Business,Graduate,Mumbai,Yes,0
+1470,50.0,69296.0,703.0,341623.0,Business,Graduate,Bangalore,No,1
+1471,39.0,69243.0,529.0,136111.0,Business,High School,Kolkata,No,1
+1472,45.0,66721.0,603.0,268124.0,Salaried,Graduate,Bangalore,No,0
+1473,55.0,70415.0,701.0,180554.0,Self-Employed,Graduate,Delhi,Yes,0
+1474,36.0,42549.0,681.0,97482.0,Self-Employed,High School,Ahmedabad,Yes,0
+1475,39.0,15896.0,668.0,62183.0,Salaried,Postgraduate,Pune,Yes,0
+1476,31.0,44824.0,669.0,76867.0,Student,High School,Mumbai,No,0
+1477,29.0,62720.0,625.0,151701.0,Salaried,Postgraduate,Hyderabad,No,0
+1478,23.0,65989.0,706.0,106202.0,Salaried,Graduate,Hyderabad,Yes,0
+1479,24.0,39475.0,778.0,45075.0,Business,Postgraduate,Pune,Yes,0
+1480,27.0,30640.0,801.0,67618.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+1481,54.0,32630.0,799.0,157163.0,Salaried,Postgraduate,Chennai,No,0
+1482,48.0,,613.0,93317.0,Salaried,Postgraduate,Mumbai,No,0
+1483,24.0,12057.0,679.0,43098.0,Self-Employed,Postgraduate,Bangalore,No,0
+1484,54.0,39457.0,658.0,70345.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1485,54.0,50958.0,721.0,223915.0,Self-Employed,High School,Chennai,Yes,0
+1486,60.0,48042.0,674.0,159118.0,Business,Postgraduate,Pune,No,1
+1487,63.0,43395.0,664.0,207300.0,Salaried,Graduate,Pune,No,0
+1488,24.0,36215.0,782.0,71227.0,Self-Employed,Postgraduate,Delhi,No,0
+1489,44.0,38544.0,687.0,112593.0,Salaried,Graduate,Hyderabad,Yes,0
+1490,56.0,38898.0,689.0,52890.0,Self-Employed,Graduate,Delhi,No,0
+1491,31.0,64110.0,709.0,71257.0,Salaried,High School,Pune,Yes,0
+1492,47.0,49981.0,727.0,156646.0,Salaried,Graduate,Kolkata,Yes,0
+1493,24.0,113337.0,728.0,466424.0,Salaried,Graduate,Ahmedabad,Yes,0
+1494,34.0,43353.0,789.0,60654.0,Salaried,Graduate,Pune,Yes,0
+1495,64.0,58757.0,590.0,215234.0,Self-Employed,Graduate,Delhi,Yes,0
+1496,52.0,43799.0,703.0,154260.0,Salaried,Graduate,Mumbai,No,0
+1497,32.0,43313.0,673.0,115709.0,Salaried,Graduate,Kolkata,Yes,0
+1498,64.0,81247.0,659.0,321015.0,Student,Postgraduate,Pune,Yes,0
+1499,29.0,69951.0,733.0,221925.0,Salaried,Graduate,Delhi,No,0
+1500,37.0,14906.0,771.0,70941.0,Salaried,High School,Kolkata,Yes,0
+1501,40.0,29549.0,639.0,116325.0,Salaried,Graduate,Pune,Yes,0
+1502,48.0,47275.0,798.0,212249.0,Business,High School,Chennai,No,0
+1503,32.0,39658.0,580.0,84319.0,Salaried,Graduate,Mumbai,Yes,1
+1504,32.0,19833.0,721.0,82297.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+1505,50.0,52316.0,618.0,259702.0,Business,High School,Bangalore,Yes,1
+1506,30.0,,635.0,15367.0,Salaried,Postgraduate,Kolkata,Yes,0
+1507,27.0,52535.0,684.0,147114.0,Business,Graduate,Bangalore,Yes,0
+1508,27.0,64600.0,652.0,282981.0,Salaried,High School,Delhi,Yes,0
+1509,35.0,67455.0,480.0,154122.0,Salaried,Graduate,Pune,No,1
+1510,22.0,,723.0,131309.0,Self-Employed,Graduate,Mumbai,No,0
+1511,22.0,80216.0,735.0,309981.0,Salaried,Graduate,Hyderabad,Yes,0
+1512,52.0,56633.0,669.0,238489.0,Salaried,Graduate,Pune,No,0
+1513,,66917.0,663.0,93542.0,Salaried,Postgraduate,Mumbai,No,0
+1514,27.0,35275.0,654.0,79721.0,Salaried,Graduate,Pune,No,0
+1515,32.0,80433.0,560.0,183007.0,Business,Postgraduate,Hyderabad,No,1
+1516,50.0,49941.0,553.0,59315.0,Business,Graduate,Hyderabad,No,0
+1517,56.0,81535.0,736.0,74212.0,Salaried,Graduate,Mumbai,No,0
+1518,59.0,77163.0,755.0,297164.0,Salaried,Graduate,Chennai,Yes,0
+1519,30.0,55153.0,722.0,239031.0,Business,Postgraduate,Bangalore,Yes,0
+1520,58.0,,707.0,277996.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+1521,39.0,,735.0,222879.0,Self-Employed,High School,Kolkata,Yes,0
+1522,34.0,33616.0,730.0,167276.0,Business,Graduate,Ahmedabad,Yes,0
+1523,46.0,61904.0,625.0,54071.0,Salaried,High School,Mumbai,Yes,0
+1524,26.0,60881.0,696.0,139149.0,Salaried,,Pune,No,0
+1525,41.0,17627.0,659.0,15330.0,Business,High School,Bangalore,No,0
+1526,40.0,48344.0,660.0,171646.0,Salaried,Graduate,Chennai,Yes,0
+1527,47.0,67360.0,760.0,328431.0,Self-Employed,High School,Hyderabad,No,0
+1528,28.0,79315.0,790.0,52751.0,Business,Postgraduate,Pune,No,0
+1529,23.0,64506.0,516.0,185034.0,Salaried,Postgraduate,Chennai,Yes,1
+1530,37.0,19655.0,662.0,56993.0,Business,Graduate,Chennai,Yes,0
+1531,64.0,28911.0,658.0,35697.0,Salaried,Graduate,Ahmedabad,No,0
+1532,46.0,43080.0,761.0,183116.0,Business,Graduate,Ahmedabad,Yes,0
+1533,45.0,77976.0,578.0,177493.0,Salaried,High School,Pune,Yes,0
+1534,,37858.0,471.0,90560.0,Salaried,Graduate,Delhi,Yes,1
+1535,43.0,71172.0,737.0,343676.0,Self-Employed,High School,Ahmedabad,Yes,0
+1536,30.0,37537.0,747.0,60556.0,Business,High School,Pune,Yes,0
+1537,64.0,,555.0,135533.0,Business,Graduate,Ahmedabad,No,0
+1538,31.0,31199.0,671.0,123725.0,Self-Employed,Graduate,Chennai,Yes,1
+1539,49.0,46124.0,787.0,122686.0,Student,Graduate,Hyderabad,No,0
+1540,59.0,27368.0,605.0,87999.0,Self-Employed,Graduate,Kolkata,No,0
+1541,49.0,78862.0,687.0,208997.0,Business,Graduate,Kolkata,Yes,0
+1542,62.0,36103.0,716.0,64082.0,Salaried,Graduate,Chennai,Yes,0
+1543,28.0,19057.0,580.0,23483.0,Salaried,High School,Hyderabad,No,0
+1544,49.0,17474.0,641.0,75586.0,Salaried,High School,Delhi,No,0
+1545,25.0,48291.0,562.0,83952.0,Business,Graduate,Delhi,Yes,0
+1546,45.0,40839.0,668.0,203711.0,Salaried,Graduate,Chennai,No,0
+1547,29.0,62974.0,625.0,34339.0,Salaried,Postgraduate,Pune,No,0
+1548,49.0,45298.0,695.0,202426.0,Salaried,High School,Hyderabad,Yes,0
+1549,35.0,73319.0,724.0,349230.0,Salaried,Postgraduate,Chennai,No,0
+1550,26.0,42292.0,777.0,32318.0,Self-Employed,Graduate,Mumbai,Yes,0
+1551,59.0,70530.0,843.0,234447.0,Salaried,Graduate,Mumbai,No,0
+1552,60.0,30949.0,695.0,124479.0,Business,Postgraduate,Hyderabad,No,0
+1553,28.0,,658.0,65164.0,Business,Postgraduate,Ahmedabad,No,0
+1554,30.0,33533.0,654.0,149575.0,Self-Employed,Graduate,Hyderabad,No,0
+1555,22.0,27425.0,612.0,30062.0,Salaried,High School,Chennai,No,0
+1556,50.0,25187.0,711.0,120127.0,Business,Graduate,Bangalore,No,0
+1557,60.0,58273.0,645.0,173495.0,Salaried,Postgraduate,Delhi,No,0
+1558,30.0,44714.0,716.0,91649.0,Salaried,Graduate,Delhi,Yes,0
+1559,40.0,52836.0,615.0,151287.0,Salaried,High School,Ahmedabad,No,0
+1560,52.0,,647.0,122732.0,Salaried,Graduate,Kolkata,Yes,0
+1561,40.0,16286.0,710.0,41521.0,Self-Employed,Graduate,Bangalore,Yes,0
+1562,54.0,61399.0,671.0,73929.0,Salaried,Graduate,Mumbai,No,0
+1563,54.0,25896.0,546.0,111376.0,Business,,Kolkata,Yes,1
+1564,53.0,38464.0,679.0,86670.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+1565,52.0,12157.0,624.0,31627.0,Salaried,Postgraduate,Delhi,No,1
+1566,39.0,63092.0,763.0,289787.0,Salaried,Graduate,Chennai,Yes,0
+1567,38.0,16219.0,748.0,74307.0,Self-Employed,High School,Mumbai,Yes,0
+1568,47.0,25998.0,520.0,105198.0,Salaried,Graduate,Delhi,No,1
+1569,25.0,27448.0,736.0,17431.0,Salaried,Graduate,Hyderabad,No,0
+1570,47.0,47425.0,707.0,217145.0,Self-Employed,Postgraduate,Mumbai,No,0
+1571,22.0,46815.0,576.0,63168.0,Salaried,Graduate,Ahmedabad,Yes,1
+1572,52.0,66238.0,741.0,163761.0,Salaried,Graduate,Ahmedabad,No,0
+1573,47.0,47909.0,590.0,218631.0,Salaried,Postgraduate,Kolkata,Yes,0
+1574,,69315.0,760.0,64303.0,Self-Employed,Graduate,Hyderabad,No,0
+1575,34.0,57586.0,635.0,63285.0,Salaried,Postgraduate,Hyderabad,Yes,1
+1576,,31090.0,574.0,96138.0,Business,Graduate,Bangalore,No,1
+1577,48.0,36656.0,828.0,95479.0,Salaried,Graduate,Delhi,No,0
+1578,51.0,80212.0,572.0,180761.0,Salaried,High School,Delhi,Yes,0
+1579,61.0,74549.0,624.0,308893.0,Business,Graduate,Delhi,No,0
+1580,28.0,66482.0,637.0,300901.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+1581,22.0,69110.0,648.0,342884.0,Student,Graduate,Chennai,Yes,0
+1582,49.0,59303.0,729.0,62465.0,Salaried,Graduate,Chennai,Yes,0
+1583,28.0,56702.0,684.0,200901.0,Salaried,Graduate,Chennai,No,0
+1584,27.0,50994.0,750.0,225447.0,Self-Employed,High School,Bangalore,No,0
+1585,33.0,83977.0,706.0,132879.0,Business,Postgraduate,Mumbai,Yes,0
+1586,52.0,40707.0,563.0,108287.0,Business,High School,Delhi,No,1
+1587,23.0,54806.0,718.0,29171.0,Self-Employed,Graduate,Kolkata,Yes,0
+1588,38.0,15835.0,696.0,17510.0,Business,Graduate,Ahmedabad,No,0
+1589,25.0,21386.0,636.0,22777.0,Salaried,Graduate,Mumbai,Yes,0
+1590,57.0,86303.0,825.0,317943.0,Self-Employed,Graduate,Chennai,No,0
+1591,54.0,62336.0,723.0,205716.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+1592,24.0,45746.0,746.0,30839.0,Salaried,Postgraduate,Kolkata,Yes,0
+1593,,51566.0,748.0,164012.0,Salaried,Postgraduate,Delhi,Yes,0
+1594,41.0,22838.0,651.0,18422.0,Salaried,Graduate,Chennai,Yes,0
+1595,41.0,41438.0,724.0,58423.0,Salaried,Graduate,Kolkata,No,0
+1596,28.0,20837.0,702.0,94936.0,Salaried,Postgraduate,Ahmedabad,No,0
+1597,41.0,44094.0,641.0,110794.0,Salaried,High School,Chennai,Yes,0
+1598,,63606.0,594.0,255445.0,Self-Employed,Postgraduate,Bangalore,No,1
+1599,30.0,59066.0,682.0,113076.0,Salaried,High School,Chennai,Yes,0
+1600,26.0,81782.0,721.0,81658.0,Salaried,Postgraduate,Delhi,No,0
+1601,37.0,55895.0,681.0,251352.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+1602,42.0,10000.0,667.0,12372.0,Salaried,Graduate,Mumbai,Yes,0
+1603,33.0,89013.0,682.0,184558.0,Salaried,Postgraduate,Hyderabad,No,0
+1604,25.0,,660.0,121313.0,Business,High School,Mumbai,Yes,0
+1605,24.0,53242.0,788.0,168411.0,Business,Graduate,Delhi,Yes,0
+1606,56.0,52037.0,699.0,243323.0,Self-Employed,Graduate,Kolkata,Yes,0
+1607,26.0,54818.0,646.0,271049.0,Self-Employed,Postgraduate,Pune,No,0
+1608,33.0,50961.0,553.0,59107.0,Salaried,Graduate,Hyderabad,No,1
+1609,54.0,51314.0,666.0,77979.0,Salaried,High School,Pune,Yes,0
+1610,47.0,23567.0,640.0,79568.0,Salaried,Graduate,Mumbai,Yes,0
+1611,22.0,101740.0,637.0,118048.0,Salaried,Postgraduate,Hyderabad,No,0
+1612,28.0,63029.0,746.0,185304.0,Student,Postgraduate,Mumbai,No,0
+1613,41.0,51038.0,686.0,111147.0,Business,Postgraduate,Chennai,No,0
+1614,36.0,86837.0,562.0,390470.0,Self-Employed,High School,Chennai,No,1
+1615,64.0,28562.0,723.0,132283.0,Self-Employed,Graduate,Chennai,Yes,0
+1616,26.0,67368.0,569.0,112150.0,Self-Employed,Graduate,Pune,No,0
+1617,22.0,38897.0,729.0,36194.0,Salaried,Graduate,Pune,Yes,0
+1618,45.0,58047.0,647.0,287905.0,Business,Postgraduate,Kolkata,Yes,0
+1619,63.0,58489.0,686.0,68697.0,Self-Employed,Graduate,Pune,Yes,0
+1620,21.0,10000.0,678.0,12805.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1621,57.0,21367.0,670.0,34930.0,Salaried,,Chennai,Yes,0
+1622,64.0,81729.0,695.0,166224.0,Salaried,Graduate,Kolkata,Yes,0
+1623,39.0,44957.0,686.0,52375.0,Salaried,Graduate,Chennai,No,0
+1624,39.0,90032.0,811.0,175566.0,Salaried,,Delhi,Yes,0
+1625,64.0,76203.0,696.0,45654.0,Self-Employed,Graduate,Pune,No,0
+1626,48.0,45595.0,697.0,187141.0,Business,Graduate,Chennai,Yes,0
+1627,45.0,43830.0,630.0,73897.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1628,33.0,82968.0,707.0,346809.0,Salaried,Graduate,Hyderabad,Yes,0
+1629,61.0,92060.0,608.0,314030.0,Salaried,Postgraduate,Ahmedabad,No,0
+1630,32.0,44268.0,761.0,117862.0,Salaried,Graduate,Kolkata,No,0
+1631,38.0,80763.0,576.0,393745.0,Salaried,Graduate,Delhi,Yes,1
+1632,58.0,70600.0,621.0,158145.0,Salaried,Postgraduate,Delhi,No,0
+1633,43.0,,566.0,96470.0,Salaried,Graduate,Delhi,No,0
+1634,54.0,52023.0,709.0,161192.0,Salaried,Postgraduate,Chennai,No,0
+1635,64.0,36552.0,650.0,41328.0,Salaried,Postgraduate,Pune,No,0
+1636,49.0,28913.0,728.0,50473.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1637,28.0,23915.0,612.0,109646.0,Business,High School,Kolkata,Yes,0
+1638,54.0,88218.0,717.0,398279.0,Student,High School,Pune,No,0
+1639,47.0,50219.0,721.0,130357.0,Business,Graduate,Chennai,No,0
+1640,28.0,27104.0,695.0,71886.0,Salaried,Graduate,Bangalore,Yes,0
+1641,25.0,,682.0,213686.0,Salaried,Graduate,Kolkata,No,0
+1642,62.0,40423.0,690.0,35524.0,Self-Employed,High School,Mumbai,No,0
+1643,25.0,36980.0,616.0,60618.0,Business,Graduate,Hyderabad,Yes,1
+1644,41.0,91360.0,605.0,284124.0,Self-Employed,Graduate,Kolkata,No,0
+1645,64.0,23386.0,718.0,45492.0,Business,Graduate,Chennai,Yes,0
+1646,59.0,54701.0,654.0,79878.0,Salaried,Graduate,Mumbai,Yes,0
+1647,57.0,38182.0,712.0,130320.0,Student,Graduate,Kolkata,No,0
+1648,53.0,34990.0,789.0,106683.0,Business,Graduate,Pune,Yes,0
+1649,41.0,20723.0,648.0,40862.0,Salaried,High School,Hyderabad,No,0
+1650,33.0,51192.0,638.0,241537.0,Salaried,Graduate,Pune,Yes,0
+1651,,32522.0,657.0,130075.0,Self-Employed,Graduate,Bangalore,No,0
+1652,46.0,61828.0,683.0,196776.0,Salaried,Graduate,Bangalore,Yes,0
+1653,38.0,49060.0,723.0,70774.0,Salaried,Postgraduate,Ahmedabad,No,0
+1654,63.0,43747.0,678.0,149459.0,Self-Employed,High School,Chennai,Yes,0
+1655,37.0,32629.0,825.0,117295.0,Self-Employed,Graduate,Ahmedabad,No,0
+1656,22.0,78614.0,709.0,244938.0,Business,Postgraduate,Bangalore,Yes,0
+1657,47.0,64714.0,735.0,218139.0,Salaried,Graduate,Bangalore,Yes,0
+1658,39.0,36373.0,677.0,44740.0,Business,Graduate,Hyderabad,No,0
+1659,48.0,22816.0,751.0,45802.0,Salaried,Graduate,Hyderabad,Yes,0
+1660,48.0,12240.0,666.0,55182.0,Business,Graduate,Mumbai,Yes,0
+1661,48.0,72747.0,635.0,81259.0,Salaried,Graduate,Bangalore,Yes,0
+1662,35.0,68183.0,743.0,215023.0,Salaried,Postgraduate,Pune,Yes,0
+1663,32.0,70931.0,676.0,321988.0,Business,High School,Mumbai,Yes,0
+1664,34.0,47594.0,697.0,26829.0,Salaried,Graduate,Hyderabad,No,0
+1665,,66120.0,749.0,320817.0,Business,Graduate,Mumbai,No,0
+1666,53.0,70544.0,690.0,315687.0,Salaried,Graduate,Kolkata,No,0
+1667,38.0,48604.0,670.0,180700.0,Salaried,Graduate,Hyderabad,No,0
+1668,61.0,42837.0,643.0,158116.0,Self-Employed,Postgraduate,Delhi,Yes,0
+1669,54.0,30474.0,754.0,134230.0,Salaried,Graduate,Hyderabad,No,0
+1670,44.0,58523.0,656.0,74293.0,Self-Employed,Postgraduate,Bangalore,No,0
+1671,56.0,61184.0,676.0,223304.0,Salaried,Graduate,Pune,No,1
+1672,62.0,41869.0,700.0,85643.0,Self-Employed,Graduate,Bangalore,Yes,0
+1673,45.0,44225.0,700.0,196376.0,Self-Employed,Postgraduate,Pune,No,0
+1674,25.0,45654.0,751.0,132396.0,Salaried,Graduate,Delhi,No,0
+1675,39.0,65825.0,675.0,259757.0,Salaried,Postgraduate,Bangalore,No,0
+1676,31.0,22513.0,776.0,28178.0,Self-Employed,Graduate,Pune,No,0
+1677,51.0,,663.0,44330.0,Salaried,Postgraduate,Kolkata,Yes,0
+1678,24.0,28285.0,706.0,120827.0,Self-Employed,,Ahmedabad,Yes,0
+1679,41.0,47029.0,667.0,107158.0,Student,Graduate,Ahmedabad,Yes,0
+1680,40.0,56306.0,827.0,161892.0,Salaried,Graduate,Bangalore,Yes,0
+1681,37.0,28622.0,655.0,107759.0,Salaried,Postgraduate,Bangalore,No,0
+1682,48.0,68180.0,662.0,86152.0,Business,High School,Bangalore,No,0
+1683,45.0,,688.0,147518.0,Business,Graduate,Hyderabad,Yes,0
+1684,29.0,,661.0,114537.0,Salaried,Graduate,Ahmedabad,No,0
+1685,56.0,72456.0,702.0,335113.0,Business,Postgraduate,Delhi,Yes,0
+1686,40.0,31697.0,766.0,35474.0,Salaried,Postgraduate,Chennai,No,0
+1687,27.0,32173.0,690.0,69845.0,Self-Employed,Postgraduate,Bangalore,No,0
+1688,51.0,60292.0,693.0,290422.0,Salaried,Graduate,Bangalore,Yes,0
+1689,38.0,49232.0,664.0,209576.0,Salaried,Postgraduate,Hyderabad,No,0
+1690,49.0,32136.0,645.0,113025.0,Salaried,Graduate,Chennai,Yes,1
+1691,54.0,78501.0,687.0,233163.0,Salaried,Graduate,Kolkata,No,0
+1692,48.0,55976.0,681.0,239258.0,Salaried,Graduate,Chennai,No,0
+1693,62.0,64043.0,762.0,304767.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1694,47.0,36515.0,613.0,170099.0,Student,Graduate,Kolkata,Yes,1
+1695,37.0,83598.0,782.0,282232.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1696,64.0,46881.0,670.0,176997.0,Self-Employed,Graduate,Mumbai,Yes,0
+1697,43.0,70381.0,690.0,280741.0,Salaried,Graduate,Mumbai,No,0
+1698,52.0,38343.0,605.0,158819.0,Student,High School,Hyderabad,Yes,0
+1699,35.0,53373.0,719.0,202755.0,Salaried,High School,Mumbai,No,0
+1700,60.0,61157.0,613.0,80102.0,Salaried,Postgraduate,Chennai,Yes,0
+1701,62.0,89908.0,706.0,352270.0,Self-Employed,Graduate,Kolkata,Yes,0
+1702,62.0,41205.0,699.0,92987.0,Salaried,High School,Ahmedabad,Yes,0
+1703,38.0,54051.0,657.0,75622.0,Salaried,Graduate,Mumbai,No,0
+1704,58.0,61837.0,535.0,59450.0,Salaried,Postgraduate,Hyderabad,No,1
+1705,50.0,21703.0,831.0,34321.0,Salaried,Graduate,Ahmedabad,No,0
+1706,25.0,10000.0,606.0,27849.0,Salaried,Graduate,Delhi,Yes,0
+1707,61.0,30083.0,699.0,48462.0,Business,Postgraduate,Kolkata,No,0
+1708,44.0,69344.0,629.0,242468.0,Salaried,High School,Ahmedabad,Yes,0
+1709,44.0,84328.0,753.0,408128.0,Salaried,Graduate,Mumbai,No,0
+1710,37.0,31540.0,653.0,22022.0,Salaried,Graduate,Pune,No,0
+1711,58.0,25666.0,627.0,27923.0,Salaried,Graduate,Mumbai,Yes,0
+1712,25.0,80695.0,722.0,130142.0,Salaried,Graduate,Pune,No,0
+1713,37.0,38691.0,591.0,159393.0,Salaried,High School,Kolkata,No,1
+1714,45.0,42564.0,651.0,73241.0,Salaried,Postgraduate,Bangalore,No,0
+1715,29.0,79183.0,728.0,107837.0,Student,Postgraduate,Kolkata,No,0
+1716,30.0,75894.0,785.0,90154.0,Salaried,Postgraduate,Kolkata,No,0
+1717,48.0,68681.0,613.0,80675.0,Salaried,Postgraduate,Mumbai,No,1
+1718,46.0,15771.0,637.0,58971.0,Self-Employed,High School,Hyderabad,Yes,0
+1719,56.0,24831.0,705.0,91541.0,Salaried,Graduate,Bangalore,Yes,0
+1720,56.0,72410.0,540.0,137586.0,Salaried,Graduate,Ahmedabad,No,0
+1721,21.0,56358.0,775.0,142162.0,Business,Graduate,Chennai,No,0
+1722,38.0,34445.0,610.0,114594.0,Self-Employed,Graduate,Hyderabad,No,0
+1723,58.0,43109.0,649.0,210707.0,Salaried,High School,Chennai,No,0
+1724,62.0,72220.0,698.0,277625.0,Salaried,High School,Delhi,Yes,0
+1725,25.0,80552.0,684.0,331361.0,Business,High School,Hyderabad,Yes,0
+1726,54.0,49881.0,613.0,244406.0,Salaried,Graduate,Kolkata,No,0
+1727,31.0,36262.0,801.0,80318.0,Business,Postgraduate,Ahmedabad,No,0
+1728,56.0,44490.0,500.0,36079.0,Salaried,Graduate,Delhi,No,1
+1729,40.0,76861.0,601.0,296764.0,Salaried,High School,Ahmedabad,Yes,0
+1730,25.0,76471.0,635.0,79907.0,Salaried,,Bangalore,No,0
+1731,29.0,53885.0,614.0,133294.0,Self-Employed,Graduate,Kolkata,No,0
+1732,62.0,39410.0,765.0,150652.0,Business,Graduate,Ahmedabad,No,0
+1733,54.0,71655.0,564.0,215867.0,Self-Employed,Graduate,Kolkata,No,0
+1734,22.0,82459.0,789.0,177464.0,Salaried,Graduate,Ahmedabad,No,0
+1735,62.0,20930.0,661.0,58909.0,Business,Postgraduate,Hyderabad,No,0
+1736,58.0,45351.0,585.0,72721.0,Business,Graduate,Kolkata,Yes,0
+1737,44.0,73119.0,533.0,60954.0,Salaried,Graduate,Ahmedabad,Yes,0
+1738,22.0,51473.0,665.0,121280.0,Salaried,,Delhi,No,0
+1739,40.0,40228.0,631.0,30670.0,Salaried,Graduate,Chennai,Yes,0
+1740,28.0,53704.0,697.0,263604.0,Self-Employed,Graduate,Chennai,Yes,0
+1741,37.0,57414.0,648.0,144360.0,Salaried,Graduate,Pune,No,0
+1742,34.0,27463.0,747.0,122778.0,Salaried,Graduate,Hyderabad,No,0
+1743,52.0,51816.0,670.0,247838.0,Self-Employed,Postgraduate,Chennai,No,0
+1744,53.0,,650.0,144639.0,Business,Graduate,Pune,Yes,0
+1745,28.0,40183.0,748.0,96102.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1746,60.0,34410.0,696.0,155547.0,Self-Employed,Graduate,Pune,Yes,0
+1747,50.0,39242.0,734.0,25745.0,Business,Graduate,Pune,No,0
+1748,50.0,30582.0,760.0,82339.0,Salaried,High School,Pune,No,0
+1749,55.0,67012.0,659.0,114508.0,Salaried,High School,Pune,No,0
+1750,53.0,30327.0,683.0,117894.0,Salaried,Postgraduate,Bangalore,Yes,0
+1751,55.0,53781.0,739.0,229390.0,Self-Employed,Graduate,Mumbai,Yes,0
+1752,33.0,42516.0,508.0,139878.0,Self-Employed,Postgraduate,Hyderabad,No,1
+1753,51.0,35876.0,673.0,83634.0,Business,Graduate,Pune,No,0
+1754,63.0,77427.0,664.0,232087.0,Salaried,Graduate,Mumbai,Yes,0
+1755,54.0,47384.0,706.0,146115.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1756,38.0,36612.0,624.0,122947.0,Salaried,Graduate,Kolkata,No,0
+1757,48.0,,757.0,161341.0,Salaried,Graduate,Bangalore,Yes,0
+1758,61.0,56781.0,628.0,92045.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+1759,49.0,66532.0,648.0,93615.0,Student,Graduate,Hyderabad,Yes,0
+1760,55.0,75415.0,633.0,102264.0,Salaried,Graduate,Pune,No,0
+1761,60.0,46647.0,766.0,169685.0,Self-Employed,Graduate,Kolkata,No,0
+1762,37.0,45445.0,534.0,207775.0,Salaried,Postgraduate,Ahmedabad,Yes,1
+1763,35.0,52619.0,805.0,103688.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+1764,36.0,53342.0,783.0,127649.0,Self-Employed,Postgraduate,Kolkata,No,0
+1765,37.0,34559.0,640.0,167848.0,Business,Graduate,Chennai,Yes,0
+1766,50.0,79248.0,752.0,91433.0,Student,Graduate,Kolkata,Yes,0
+1767,42.0,50444.0,689.0,224879.0,Student,Graduate,Kolkata,No,0
+1768,62.0,60695.0,796.0,292355.0,Salaried,,Ahmedabad,No,0
+1769,51.0,58489.0,747.0,239675.0,Business,Postgraduate,Kolkata,Yes,0
+1770,50.0,58079.0,834.0,116961.0,Self-Employed,High School,Bangalore,No,0
+1771,62.0,29918.0,571.0,102951.0,Salaried,High School,Ahmedabad,No,1
+1772,58.0,49872.0,693.0,90338.0,Salaried,Graduate,Kolkata,Yes,0
+1773,22.0,95615.0,559.0,99800.0,Student,Postgraduate,Kolkata,Yes,0
+1774,63.0,81743.0,644.0,80368.0,Student,Graduate,Delhi,Yes,0
+1775,59.0,53140.0,837.0,28804.0,Salaried,Graduate,Mumbai,No,0
+1776,35.0,42663.0,713.0,209160.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+1777,31.0,10000.0,749.0,34479.0,Salaried,High School,Hyderabad,Yes,0
+1778,44.0,40053.0,716.0,77926.0,Salaried,Postgraduate,Hyderabad,No,0
+1779,64.0,48432.0,712.0,150423.0,Business,Graduate,Chennai,No,0
+1780,47.0,43654.0,643.0,143440.0,Salaried,,Chennai,Yes,0
+1781,46.0,45046.0,630.0,59604.0,Self-Employed,High School,Mumbai,No,0
+1782,30.0,62449.0,642.0,112402.0,Salaried,Graduate,Bangalore,Yes,1
+1783,60.0,29993.0,489.0,88862.0,Self-Employed,Postgraduate,Hyderabad,No,1
+1784,56.0,55453.0,674.0,237288.0,Business,Graduate,Mumbai,Yes,0
+1785,23.0,47795.0,697.0,51769.0,Business,High School,Ahmedabad,No,0
+1786,32.0,32354.0,637.0,141145.0,Salaried,Graduate,Delhi,No,0
+1787,59.0,83482.0,671.0,270518.0,Salaried,Postgraduate,Pune,Yes,0
+1788,,64956.0,717.0,175606.0,Salaried,Graduate,Delhi,No,0
+1789,38.0,34272.0,742.0,39335.0,Business,High School,Mumbai,No,0
+1790,44.0,60345.0,596.0,179500.0,Business,Postgraduate,Pune,Yes,0
+1791,26.0,22211.0,624.0,46451.0,Salaried,Graduate,Kolkata,No,0
+1792,57.0,,733.0,49598.0,Salaried,Postgraduate,Bangalore,Yes,0
+1793,48.0,76551.0,721.0,341408.0,Self-Employed,High School,Pune,No,0
+1794,43.0,57030.0,774.0,146714.0,Business,Graduate,Ahmedabad,Yes,0
+1795,47.0,,771.0,47604.0,Self-Employed,Graduate,Pune,Yes,0
+1796,46.0,69739.0,849.0,129688.0,Salaried,Postgraduate,Kolkata,No,0
+1797,40.0,62226.0,660.0,81937.0,Student,Graduate,Ahmedabad,Yes,0
+1798,28.0,44679.0,790.0,211180.0,Salaried,Graduate,Hyderabad,No,0
+1799,42.0,68728.0,616.0,109537.0,Self-Employed,,Hyderabad,Yes,0
+1800,56.0,16221.0,848.0,45075.0,Salaried,Postgraduate,Kolkata,No,0
+1801,23.0,36651.0,712.0,141284.0,Salaried,Graduate,Chennai,No,0
+1802,,48061.0,718.0,58312.0,Salaried,Graduate,Hyderabad,No,0
+1803,57.0,60955.0,749.0,150479.0,Salaried,Graduate,Ahmedabad,Yes,0
+1804,46.0,43500.0,585.0,149630.0,Business,High School,Ahmedabad,Yes,0
+1805,22.0,14319.0,605.0,63989.0,Self-Employed,Postgraduate,Bangalore,No,0
+1806,58.0,11510.0,688.0,39634.0,Student,Graduate,Chennai,Yes,0
+1807,23.0,48638.0,704.0,41847.0,Self-Employed,Postgraduate,Bangalore,No,0
+1808,42.0,40444.0,826.0,78746.0,Salaried,Postgraduate,Chennai,No,0
+1809,26.0,31800.0,614.0,66118.0,Self-Employed,Postgraduate,Mumbai,No,0
+1810,33.0,28455.0,788.0,63945.0,Self-Employed,Postgraduate,Bangalore,No,0
+1811,38.0,52676.0,661.0,249541.0,Business,Postgraduate,Kolkata,No,0
+1812,,76045.0,660.0,50240.0,Salaried,Graduate,Kolkata,Yes,0
+1813,59.0,52677.0,669.0,97968.0,Salaried,Postgraduate,Pune,Yes,0
+1814,45.0,,659.0,207267.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+1815,36.0,42520.0,714.0,37791.0,Business,Graduate,Pune,Yes,0
+1816,33.0,58869.0,652.0,157529.0,Salaried,Graduate,Mumbai,Yes,0
+1817,42.0,77041.0,581.0,75660.0,Salaried,Graduate,Kolkata,Yes,1
+1818,35.0,46843.0,661.0,200021.0,Salaried,High School,Mumbai,No,0
+1819,,50519.0,712.0,86659.0,Business,Graduate,Kolkata,No,0
+1820,31.0,42510.0,582.0,121304.0,Salaried,High School,Ahmedabad,No,0
+1821,51.0,61850.0,721.0,203018.0,Self-Employed,Graduate,Mumbai,No,0
+1822,40.0,68045.0,763.0,127636.0,Salaried,Graduate,Ahmedabad,Yes,0
+1823,32.0,57026.0,784.0,118666.0,Salaried,Graduate,Hyderabad,No,0
+1824,41.0,,704.0,127029.0,Salaried,Postgraduate,Hyderabad,No,0
+1825,26.0,20006.0,554.0,82514.0,Salaried,Graduate,Bangalore,No,1
+1826,44.0,49031.0,725.0,124397.0,Salaried,Graduate,Delhi,No,0
+1827,52.0,46161.0,748.0,125052.0,Self-Employed,High School,Mumbai,Yes,0
+1828,,54720.0,631.0,174086.0,Salaried,Graduate,Pune,Yes,0
+1829,21.0,52336.0,675.0,126310.0,Salaried,Graduate,Kolkata,No,0
+1830,46.0,81448.0,714.0,306843.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+1831,22.0,,805.0,18833.0,Salaried,Graduate,Delhi,Yes,0
+1832,37.0,18495.0,662.0,49448.0,Salaried,High School,Kolkata,Yes,0
+1833,48.0,27149.0,742.0,126340.0,Business,Graduate,Pune,Yes,0
+1834,60.0,37328.0,702.0,122121.0,Salaried,Postgraduate,Mumbai,No,0
+1835,63.0,71640.0,694.0,192626.0,Salaried,Postgraduate,Ahmedabad,No,0
+1836,43.0,24055.0,773.0,95597.0,Salaried,Graduate,Bangalore,Yes,0
+1837,30.0,26724.0,622.0,60623.0,Salaried,Graduate,Delhi,No,0
+1838,,58278.0,696.0,151675.0,Salaried,High School,Hyderabad,No,0
+1839,36.0,66986.0,682.0,92321.0,Business,Graduate,Mumbai,Yes,0
+1840,45.0,19015.0,575.0,20135.0,Salaried,Graduate,Chennai,No,1
+1841,29.0,14559.0,766.0,8952.0,Self-Employed,Graduate,Chennai,No,0
+1842,37.0,34269.0,738.0,129941.0,Business,High School,Ahmedabad,No,0
+1843,42.0,63147.0,682.0,164615.0,Salaried,,Bangalore,No,0
+1844,53.0,52865.0,662.0,249898.0,Salaried,,Pune,No,1
+1845,60.0,35001.0,680.0,45350.0,Salaried,Postgraduate,Chennai,Yes,0
+1846,28.0,64789.0,730.0,103528.0,Salaried,Postgraduate,Delhi,Yes,0
+1847,45.0,52486.0,684.0,177102.0,Business,Graduate,Bangalore,No,0
+1848,63.0,47848.0,633.0,35680.0,Salaried,Graduate,Mumbai,No,0
+1849,21.0,17713.0,644.0,48983.0,Salaried,Postgraduate,Chennai,Yes,0
+1850,46.0,34590.0,679.0,36531.0,Salaried,Graduate,Chennai,No,0
+1851,54.0,89139.0,615.0,109310.0,Self-Employed,High School,Mumbai,No,0
+1852,25.0,43274.0,703.0,121360.0,Salaried,Graduate,Delhi,Yes,0
+1853,50.0,30864.0,624.0,94469.0,Salaried,Graduate,Pune,Yes,0
+1854,39.0,42355.0,613.0,61591.0,Salaried,Graduate,Chennai,Yes,0
+1855,47.0,52382.0,850.0,90127.0,Business,Graduate,Kolkata,No,0
+1856,52.0,67667.0,816.0,120345.0,Salaried,Graduate,Pune,Yes,0
+1857,27.0,62422.0,690.0,71045.0,Salaried,Graduate,Kolkata,Yes,0
+1858,23.0,36468.0,740.0,176715.0,Business,Postgraduate,Pune,No,0
+1859,34.0,75432.0,751.0,272679.0,Business,Graduate,Hyderabad,No,0
+1860,32.0,66294.0,675.0,66214.0,Salaried,Postgraduate,Bangalore,Yes,0
+1861,33.0,,700.0,86600.0,Student,,Chennai,Yes,0
+1862,61.0,47436.0,662.0,60562.0,Salaried,Graduate,Ahmedabad,No,0
+1863,51.0,62013.0,768.0,96414.0,Business,Graduate,Bangalore,No,0
+1864,36.0,71494.0,769.0,337999.0,Business,High School,Chennai,No,0
+1865,47.0,19627.0,789.0,21892.0,Salaried,Graduate,Pune,Yes,0
+1866,28.0,51409.0,699.0,229241.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1867,29.0,49378.0,832.0,211746.0,Salaried,High School,Hyderabad,No,0
+1868,25.0,38587.0,675.0,148425.0,Salaried,Postgraduate,Pune,Yes,0
+1869,39.0,38484.0,823.0,105263.0,Salaried,High School,Chennai,Yes,0
+1870,48.0,71088.0,648.0,118195.0,Business,Postgraduate,Bangalore,Yes,0
+1871,43.0,60694.0,589.0,257307.0,Salaried,Graduate,Delhi,Yes,0
+1872,45.0,92133.0,822.0,391873.0,Salaried,Graduate,Pune,Yes,0
+1873,28.0,38604.0,726.0,110559.0,Salaried,Postgraduate,Pune,No,0
+1874,49.0,52743.0,716.0,37672.0,Salaried,Graduate,Kolkata,No,0
+1875,45.0,56194.0,655.0,76892.0,Salaried,High School,Chennai,Yes,0
+1876,63.0,67922.0,621.0,51103.0,Student,Postgraduate,Pune,Yes,0
+1877,31.0,77168.0,627.0,101034.0,Salaried,High School,Kolkata,No,0
+1878,23.0,51872.0,690.0,144614.0,Salaried,Postgraduate,Mumbai,Yes,0
+1879,41.0,28104.0,669.0,122078.0,Salaried,High School,Chennai,No,0
+1880,29.0,35782.0,544.0,123075.0,Salaried,Graduate,Ahmedabad,Yes,1
+1881,28.0,52855.0,799.0,169351.0,Salaried,Graduate,Chennai,No,0
+1882,31.0,72455.0,651.0,280096.0,Salaried,Graduate,Hyderabad,Yes,1
+1883,50.0,21072.0,767.0,71215.0,Salaried,Graduate,Hyderabad,Yes,0
+1884,39.0,26600.0,631.0,66378.0,Salaried,Graduate,Delhi,No,0
+1885,59.0,65143.0,691.0,271590.0,Salaried,Graduate,Delhi,No,0
+1886,26.0,24127.0,748.0,45741.0,Business,High School,Delhi,Yes,0
+1887,62.0,27500.0,738.0,128604.0,Business,Postgraduate,Ahmedabad,Yes,0
+1888,39.0,72731.0,661.0,74393.0,Salaried,High School,Pune,No,0
+1889,44.0,45574.0,716.0,153564.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+1890,56.0,44044.0,727.0,121223.0,Salaried,Graduate,Hyderabad,No,0
+1891,42.0,77366.0,670.0,186911.0,Salaried,Postgraduate,Kolkata,No,0
+1892,28.0,28740.0,602.0,69945.0,Self-Employed,Graduate,Ahmedabad,No,0
+1893,31.0,24720.0,636.0,17055.0,Self-Employed,,Hyderabad,No,0
+1894,61.0,82584.0,653.0,320576.0,Salaried,Graduate,Mumbai,Yes,0
+1895,24.0,54666.0,682.0,114009.0,Salaried,Postgraduate,Kolkata,No,0
+1896,61.0,63594.0,791.0,168197.0,Salaried,High School,Bangalore,Yes,0
+1897,50.0,43778.0,744.0,188866.0,Salaried,Postgraduate,Delhi,Yes,0
+1898,43.0,47868.0,623.0,148247.0,Salaried,Graduate,Bangalore,Yes,0
+1899,34.0,35925.0,809.0,155608.0,Business,Postgraduate,Ahmedabad,No,0
+1900,58.0,56362.0,674.0,62948.0,Salaried,Graduate,Pune,Yes,0
+1901,22.0,66627.0,727.0,117808.0,Self-Employed,Graduate,Hyderabad,Yes,0
+1902,52.0,53920.0,614.0,82266.0,Student,Postgraduate,Kolkata,No,0
+1903,30.0,71218.0,648.0,319662.0,Salaried,Graduate,Hyderabad,Yes,0
+1904,36.0,63248.0,753.0,254068.0,Salaried,Graduate,Delhi,No,0
+1905,23.0,29031.0,618.0,123482.0,Salaried,Graduate,Mumbai,Yes,0
+1906,45.0,47105.0,684.0,144098.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+1907,27.0,41032.0,713.0,61276.0,Business,Graduate,Delhi,No,0
+1908,26.0,65069.0,608.0,142924.0,Business,Graduate,Bangalore,No,0
+1909,35.0,59232.0,556.0,176295.0,Salaried,Postgraduate,Mumbai,No,1
+1910,42.0,52548.0,744.0,30762.0,Business,High School,Kolkata,Yes,0
+1911,62.0,70272.0,850.0,237406.0,Salaried,High School,Hyderabad,Yes,0
+1912,57.0,12686.0,712.0,55145.0,Business,Postgraduate,Chennai,Yes,0
+1913,38.0,37937.0,726.0,74560.0,Business,Graduate,Delhi,Yes,0
+1914,46.0,39634.0,618.0,141060.0,Self-Employed,High School,Hyderabad,No,0
+1915,54.0,55035.0,783.0,147276.0,Salaried,Graduate,Hyderabad,No,0
+1916,37.0,61056.0,654.0,31621.0,Salaried,Graduate,Kolkata,Yes,0
+1917,54.0,49974.0,761.0,88852.0,Business,Postgraduate,Chennai,Yes,0
+1918,50.0,23701.0,723.0,68149.0,Salaried,Postgraduate,Hyderabad,Yes,0
+1919,51.0,58135.0,724.0,218709.0,Salaried,Postgraduate,Chennai,Yes,0
+1920,63.0,52561.0,722.0,121371.0,Self-Employed,Postgraduate,Kolkata,No,0
+1921,37.0,20626.0,719.0,27600.0,Business,Postgraduate,Delhi,Yes,0
+1922,23.0,44092.0,700.0,34159.0,Business,Graduate,Hyderabad,Yes,0
+1923,44.0,,748.0,213602.0,Salaried,Graduate,Ahmedabad,No,0
+1924,35.0,83064.0,629.0,177980.0,Self-Employed,Postgraduate,Chennai,No,0
+1925,23.0,28219.0,663.0,96282.0,Business,Graduate,Kolkata,No,0
+1926,27.0,65802.0,783.0,98564.0,Salaried,Postgraduate,Mumbai,Yes,0
+1927,44.0,28471.0,692.0,110925.0,Salaried,Postgraduate,Kolkata,Yes,0
+1928,63.0,24588.0,657.0,50399.0,Self-Employed,High School,Chennai,No,0
+1929,35.0,25768.0,752.0,18956.0,Salaried,Graduate,Delhi,No,0
+1930,45.0,62100.0,739.0,173635.0,Salaried,Graduate,Ahmedabad,Yes,0
+1931,28.0,52598.0,589.0,199426.0,Salaried,Postgraduate,Ahmedabad,Yes,1
+1932,26.0,43706.0,731.0,205254.0,Business,Postgraduate,Chennai,No,0
+1933,55.0,59157.0,690.0,288027.0,Salaried,Graduate,Ahmedabad,No,0
+1934,47.0,50816.0,730.0,129778.0,Salaried,High School,Kolkata,Yes,0
+1935,29.0,52210.0,681.0,169862.0,Salaried,Graduate,Pune,Yes,0
+1936,43.0,43929.0,713.0,132116.0,Salaried,High School,Ahmedabad,Yes,0
+1937,46.0,29449.0,552.0,85430.0,Salaried,Graduate,Pune,No,1
+1938,23.0,83826.0,617.0,85119.0,Salaried,Postgraduate,Delhi,No,0
+1939,34.0,78009.0,732.0,274505.0,Salaried,Graduate,Mumbai,No,0
+1940,59.0,81803.0,850.0,396231.0,Salaried,Graduate,Chennai,No,0
+1941,36.0,39214.0,706.0,41983.0,Salaried,Postgraduate,Delhi,Yes,0
+1942,52.0,36361.0,632.0,69208.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+1943,47.0,41711.0,689.0,35318.0,Salaried,High School,Ahmedabad,Yes,0
+1944,21.0,71482.0,617.0,165304.0,Salaried,Graduate,Mumbai,Yes,1
+1945,62.0,49996.0,767.0,133366.0,Salaried,Graduate,Delhi,No,0
+1946,63.0,39136.0,683.0,82619.0,Salaried,Graduate,Delhi,No,0
+1947,50.0,57277.0,754.0,151476.0,Salaried,High School,Chennai,No,0
+1948,28.0,35271.0,669.0,145082.0,Salaried,Graduate,Delhi,No,0
+1949,58.0,22892.0,760.0,33483.0,Salaried,Graduate,Chennai,Yes,0
+1950,21.0,52585.0,566.0,205653.0,Business,Graduate,Ahmedabad,No,1
+1951,43.0,39679.0,682.0,161485.0,Salaried,Graduate,Chennai,Yes,0
+1952,39.0,49726.0,718.0,154901.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1953,51.0,10000.0,661.0,19189.0,Salaried,High School,Pune,Yes,0
+1954,27.0,32158.0,705.0,151601.0,Salaried,Graduate,Ahmedabad,Yes,0
+1955,59.0,49099.0,704.0,104952.0,Salaried,Graduate,Kolkata,No,1
+1956,46.0,19672.0,753.0,14255.0,Salaried,Graduate,Pune,No,0
+1957,32.0,20352.0,724.0,22639.0,Self-Employed,Graduate,Bangalore,Yes,0
+1958,34.0,50775.0,708.0,229105.0,Salaried,Graduate,Chennai,No,0
+1959,51.0,64032.0,742.0,75231.0,Business,High School,Kolkata,Yes,0
+1960,29.0,,585.0,80842.0,Self-Employed,Graduate,Mumbai,Yes,0
+1961,34.0,44757.0,627.0,161746.0,Self-Employed,High School,Bangalore,No,0
+1962,64.0,45220.0,583.0,139341.0,Salaried,Graduate,Ahmedabad,Yes,0
+1963,59.0,18754.0,718.0,64517.0,Salaried,Graduate,Delhi,Yes,0
+1964,35.0,73678.0,709.0,152489.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+1965,45.0,46341.0,777.0,161270.0,Salaried,Graduate,Delhi,No,0
+1966,39.0,46555.0,705.0,25181.0,Self-Employed,Graduate,Hyderabad,No,0
+1967,29.0,57460.0,636.0,96799.0,Salaried,High School,Bangalore,No,0
+1968,33.0,18800.0,689.0,19857.0,Self-Employed,Graduate,Delhi,No,0
+1969,25.0,68399.0,549.0,174327.0,Self-Employed,Graduate,Delhi,No,0
+1970,57.0,71012.0,651.0,82104.0,Salaried,Postgraduate,Ahmedabad,No,0
+1971,31.0,52811.0,516.0,156488.0,Business,Graduate,Bangalore,Yes,1
+1972,29.0,59244.0,703.0,77787.0,Self-Employed,Graduate,Ahmedabad,No,0
+1973,,43478.0,660.0,102790.0,Salaried,Postgraduate,Chennai,No,0
+1974,26.0,,671.0,56100.0,Salaried,Postgraduate,Ahmedabad,No,0
+1975,63.0,33541.0,615.0,83179.0,Self-Employed,Postgraduate,Pune,Yes,0
+1976,59.0,49352.0,633.0,204116.0,Self-Employed,High School,Hyderabad,No,0
+1977,39.0,50545.0,728.0,97352.0,Business,High School,Mumbai,No,0
+1978,29.0,49226.0,579.0,181074.0,Self-Employed,Graduate,Bangalore,Yes,1
+1979,27.0,,715.0,172528.0,Salaried,,Hyderabad,Yes,0
+1980,58.0,93764.0,623.0,145705.0,Salaried,Graduate,Pune,Yes,0
+1981,,47803.0,562.0,89184.0,Salaried,Graduate,Delhi,No,1
+1982,46.0,59407.0,766.0,110592.0,Salaried,Graduate,Pune,No,0
+1983,26.0,33951.0,773.0,130396.0,Business,Graduate,Ahmedabad,No,0
+1984,,70638.0,642.0,99191.0,Self-Employed,High School,Ahmedabad,No,0
+1985,43.0,39650.0,642.0,194284.0,Business,Graduate,Bangalore,No,0
+1986,24.0,112903.0,662.0,405737.0,Business,Graduate,Delhi,Yes,0
+1987,24.0,16585.0,623.0,38232.0,Self-Employed,Graduate,Mumbai,Yes,0
+1988,63.0,92949.0,636.0,463910.0,Self-Employed,Graduate,Chennai,Yes,1
+1989,23.0,69824.0,712.0,102835.0,Self-Employed,Graduate,Chennai,Yes,0
+1990,34.0,27555.0,825.0,108377.0,Salaried,Postgraduate,Ahmedabad,No,0
+1991,21.0,96389.0,655.0,165714.0,Business,High School,Hyderabad,No,0
+1992,23.0,31432.0,752.0,92600.0,Salaried,Graduate,Bangalore,Yes,0
+1993,56.0,43713.0,705.0,32562.0,Business,High School,Mumbai,No,0
+1994,54.0,24068.0,563.0,103711.0,Self-Employed,Graduate,Hyderabad,No,1
+1995,35.0,47071.0,678.0,101094.0,Salaried,Graduate,Bangalore,No,0
+1996,28.0,48946.0,669.0,153210.0,Salaried,Graduate,Kolkata,No,0
+1997,31.0,66601.0,783.0,311212.0,Salaried,Graduate,Chennai,Yes,0
+1998,36.0,98766.0,785.0,62826.0,Self-Employed,Postgraduate,Hyderabad,No,0
+1999,55.0,39741.0,706.0,192985.0,Salaried,Graduate,Chennai,No,0
+2000,47.0,10000.0,765.0,28633.0,Salaried,Graduate,Hyderabad,No,0
+2001,40.0,62970.0,670.0,252721.0,Salaried,Postgraduate,Chennai,Yes,0
+2002,24.0,38994.0,758.0,102504.0,Salaried,Graduate,Kolkata,Yes,0
+2003,26.0,86369.0,687.0,360296.0,Business,High School,Mumbai,Yes,0
+2004,29.0,49308.0,757.0,220038.0,Self-Employed,High School,Delhi,Yes,0
+2005,30.0,34818.0,764.0,77210.0,Salaried,Postgraduate,Pune,No,0
+2006,42.0,29741.0,730.0,111584.0,Student,Postgraduate,Chennai,Yes,0
+2007,58.0,62458.0,628.0,311902.0,Salaried,,Pune,No,0
+2008,39.0,44495.0,651.0,173846.0,Student,Graduate,Ahmedabad,Yes,0
+2009,35.0,79354.0,733.0,381372.0,Business,High School,Ahmedabad,Yes,0
+2010,45.0,45788.0,743.0,174671.0,Self-Employed,Graduate,Mumbai,No,0
+2011,24.0,78292.0,691.0,155370.0,Salaried,Postgraduate,Chennai,Yes,0
+2012,53.0,22397.0,658.0,94564.0,Business,Graduate,Mumbai,No,0
+2013,23.0,15228.0,693.0,53276.0,Salaried,Graduate,Kolkata,Yes,0
+2014,36.0,66584.0,661.0,43200.0,Salaried,,Mumbai,No,0
+2015,62.0,40711.0,661.0,51945.0,Salaried,Postgraduate,Mumbai,No,0
+2016,38.0,44729.0,817.0,74954.0,Salaried,Postgraduate,Chennai,No,0
+2017,53.0,29756.0,647.0,114443.0,Salaried,Graduate,Pune,No,0
+2018,32.0,28290.0,716.0,115624.0,Business,Postgraduate,Pune,No,0
+2019,58.0,62713.0,691.0,264711.0,Salaried,Postgraduate,Pune,No,0
+2020,35.0,49623.0,594.0,39821.0,Salaried,Postgraduate,Pune,No,0
+2021,31.0,28796.0,592.0,23748.0,Salaried,Graduate,Chennai,No,0
+2022,23.0,65811.0,674.0,121585.0,Salaried,Graduate,Chennai,Yes,0
+2023,34.0,73498.0,543.0,262064.0,Business,Postgraduate,Ahmedabad,Yes,1
+2024,46.0,47823.0,808.0,205153.0,Business,Graduate,Hyderabad,Yes,0
+2025,23.0,70064.0,655.0,309136.0,Self-Employed,Graduate,Kolkata,No,0
+2026,28.0,29964.0,649.0,42963.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+2027,36.0,61544.0,766.0,243306.0,Business,Postgraduate,Mumbai,Yes,0
+2028,52.0,53235.0,670.0,180120.0,Salaried,Graduate,Kolkata,No,0
+2029,47.0,34169.0,726.0,159579.0,Salaried,Graduate,Pune,Yes,0
+2030,22.0,91061.0,640.0,362229.0,Salaried,Postgraduate,Pune,No,0
+2031,22.0,54655.0,683.0,157341.0,Salaried,Graduate,Kolkata,Yes,0
+2032,23.0,38184.0,748.0,153667.0,Business,Graduate,Kolkata,No,0
+2033,35.0,50392.0,620.0,95102.0,Business,High School,Ahmedabad,No,0
+2034,33.0,32606.0,717.0,131652.0,Salaried,Graduate,Hyderabad,Yes,0
+2035,26.0,26862.0,511.0,107858.0,Salaried,Graduate,Pune,No,1
+2036,40.0,41012.0,769.0,178338.0,Self-Employed,Graduate,Pune,No,0
+2037,47.0,42366.0,641.0,67395.0,Business,Postgraduate,Bangalore,No,0
+2038,51.0,33917.0,674.0,146539.0,Business,High School,Bangalore,No,0
+2039,64.0,75022.0,673.0,94582.0,Self-Employed,High School,Bangalore,Yes,0
+2040,51.0,34684.0,612.0,137819.0,Self-Employed,Graduate,Chennai,Yes,1
+2041,64.0,31355.0,606.0,146887.0,Salaried,High School,Bangalore,Yes,0
+2042,63.0,26286.0,716.0,17377.0,Salaried,Postgraduate,Hyderabad,No,0
+2043,58.0,24360.0,720.0,80804.0,Salaried,Graduate,Delhi,No,0
+2044,36.0,70549.0,618.0,244675.0,Self-Employed,Postgraduate,Kolkata,No,0
+2045,22.0,55163.0,718.0,229927.0,Business,,Pune,Yes,0
+2046,23.0,63807.0,719.0,61427.0,Business,Postgraduate,Hyderabad,Yes,0
+2047,59.0,70368.0,654.0,323161.0,Salaried,Graduate,Ahmedabad,No,1
+2048,58.0,,589.0,215458.0,Salaried,Postgraduate,Kolkata,No,1
+2049,34.0,79445.0,677.0,280002.0,Salaried,Graduate,Bangalore,Yes,0
+2050,53.0,37462.0,706.0,91209.0,Salaried,Graduate,Bangalore,No,0
+2051,40.0,28085.0,676.0,94297.0,Business,High School,Hyderabad,Yes,0
+2052,23.0,57472.0,639.0,42884.0,Business,Graduate,Chennai,Yes,0
+2053,49.0,52891.0,713.0,205675.0,Business,Graduate,Ahmedabad,No,0
+2054,24.0,52859.0,769.0,43072.0,Salaried,Postgraduate,Pune,Yes,0
+2055,,70306.0,626.0,137213.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2056,41.0,52124.0,659.0,58759.0,Student,Graduate,Mumbai,Yes,0
+2057,24.0,56261.0,850.0,211946.0,Self-Employed,Graduate,Chennai,Yes,0
+2058,36.0,77192.0,700.0,245079.0,Salaried,High School,Hyderabad,No,0
+2059,54.0,55334.0,591.0,201771.0,Salaried,Graduate,Chennai,No,1
+2060,47.0,59885.0,647.0,47342.0,Salaried,Graduate,Delhi,Yes,0
+2061,23.0,21646.0,627.0,46903.0,Salaried,Graduate,Pune,No,0
+2062,30.0,124383.0,707.0,289534.0,Salaried,,Mumbai,Yes,0
+2063,64.0,18183.0,702.0,58382.0,Self-Employed,High School,Bangalore,Yes,0
+2064,63.0,39213.0,635.0,37664.0,Salaried,Graduate,Bangalore,No,0
+2065,61.0,38609.0,810.0,131756.0,Salaried,High School,Pune,No,0
+2066,43.0,92160.0,686.0,209769.0,Salaried,Graduate,Ahmedabad,Yes,0
+2067,39.0,37988.0,648.0,173857.0,Business,Graduate,Hyderabad,Yes,0
+2068,54.0,58838.0,595.0,148515.0,Salaried,Graduate,Ahmedabad,Yes,0
+2069,63.0,38745.0,617.0,37169.0,Salaried,Postgraduate,Delhi,Yes,0
+2070,26.0,29198.0,593.0,28185.0,Self-Employed,High School,Ahmedabad,No,0
+2071,60.0,61407.0,667.0,100973.0,Salaried,Graduate,Hyderabad,No,0
+2072,48.0,35621.0,618.0,56251.0,Salaried,Graduate,Mumbai,No,0
+2073,27.0,,735.0,221216.0,Business,Graduate,Kolkata,Yes,0
+2074,59.0,62534.0,639.0,234549.0,Salaried,Graduate,Delhi,No,1
+2075,22.0,88135.0,739.0,74476.0,Salaried,Graduate,Kolkata,No,0
+2076,22.0,24757.0,714.0,107234.0,Self-Employed,Graduate,Delhi,Yes,0
+2077,37.0,46944.0,725.0,43779.0,Salaried,Graduate,Chennai,Yes,0
+2078,44.0,47771.0,743.0,192772.0,Salaried,Graduate,Chennai,Yes,0
+2079,39.0,50019.0,820.0,50133.0,Salaried,Postgraduate,Mumbai,No,0
+2080,31.0,101376.0,621.0,222380.0,Salaried,Postgraduate,Ahmedabad,No,0
+2081,49.0,46533.0,739.0,180510.0,Salaried,Graduate,Ahmedabad,No,0
+2082,42.0,10000.0,708.0,16414.0,Salaried,Postgraduate,Pune,No,0
+2083,26.0,46031.0,754.0,46491.0,Salaried,Postgraduate,Delhi,No,0
+2084,56.0,47632.0,688.0,192547.0,Business,Graduate,Hyderabad,No,0
+2085,34.0,45179.0,762.0,163069.0,Self-Employed,Graduate,Kolkata,No,0
+2086,51.0,35627.0,590.0,160703.0,Business,Graduate,Mumbai,Yes,0
+2087,36.0,23574.0,610.0,79845.0,Salaried,Postgraduate,Delhi,No,0
+2088,54.0,93190.0,640.0,77607.0,Salaried,Postgraduate,Chennai,No,0
+2089,33.0,56366.0,675.0,190171.0,Salaried,Graduate,Bangalore,No,0
+2090,30.0,,683.0,193910.0,Salaried,Graduate,Ahmedabad,No,0
+2091,24.0,92553.0,628.0,81128.0,Salaried,Graduate,Hyderabad,Yes,0
+2092,57.0,32627.0,611.0,36236.0,Salaried,Graduate,Chennai,No,0
+2093,52.0,62048.0,634.0,220212.0,Self-Employed,Graduate,Bangalore,No,0
+2094,48.0,25019.0,560.0,101602.0,Salaried,Graduate,Chennai,Yes,1
+2095,47.0,65015.0,660.0,135828.0,Salaried,Postgraduate,Bangalore,No,0
+2096,24.0,27310.0,676.0,104015.0,Business,Graduate,Pune,Yes,0
+2097,39.0,59409.0,711.0,74449.0,Salaried,High School,Mumbai,Yes,0
+2098,58.0,89065.0,692.0,222486.0,Business,High School,Pune,Yes,0
+2099,33.0,51869.0,806.0,200519.0,Business,Graduate,Kolkata,Yes,0
+2100,23.0,10000.0,737.0,13954.0,Salaried,Graduate,Bangalore,No,0
+2101,57.0,50715.0,732.0,104982.0,Salaried,Graduate,Mumbai,Yes,0
+2102,22.0,59609.0,706.0,198545.0,Student,Graduate,Kolkata,No,0
+2103,51.0,,718.0,139916.0,Business,Postgraduate,Bangalore,Yes,0
+2104,57.0,79472.0,665.0,352356.0,Business,Postgraduate,Chennai,Yes,0
+2105,53.0,80491.0,687.0,386781.0,Salaried,Graduate,Chennai,Yes,0
+2106,21.0,47381.0,815.0,160636.0,Self-Employed,Graduate,Bangalore,No,0
+2107,60.0,36811.0,675.0,148010.0,Salaried,Graduate,Bangalore,No,0
+2108,24.0,27630.0,587.0,126549.0,Salaried,Graduate,Hyderabad,No,1
+2109,58.0,39201.0,729.0,143412.0,Salaried,Graduate,Pune,No,0
+2110,21.0,59531.0,741.0,236928.0,Self-Employed,Graduate,Mumbai,Yes,0
+2111,42.0,23027.0,691.0,19826.0,Salaried,Graduate,Mumbai,Yes,0
+2112,59.0,31463.0,549.0,132363.0,Business,Graduate,Mumbai,No,1
+2113,32.0,61246.0,770.0,106295.0,Salaried,Postgraduate,Bangalore,No,0
+2114,,37070.0,696.0,30346.0,Student,Graduate,Delhi,Yes,0
+2115,24.0,57400.0,658.0,180960.0,Salaried,High School,Kolkata,No,0
+2116,37.0,33714.0,763.0,51264.0,Student,Postgraduate,Kolkata,No,0
+2117,36.0,55756.0,538.0,47912.0,Self-Employed,Graduate,Kolkata,Yes,0
+2118,30.0,34562.0,688.0,112085.0,Salaried,Graduate,Bangalore,No,0
+2119,41.0,11960.0,642.0,11284.0,Business,Graduate,Bangalore,No,0
+2120,36.0,69119.0,784.0,310519.0,Self-Employed,Graduate,Ahmedabad,No,0
+2121,46.0,36082.0,697.0,3261970.0,Salaried,Graduate,Delhi,Yes,0
+2122,33.0,45027.0,619.0,172087.0,Salaried,Graduate,Bangalore,Yes,0
+2123,34.0,36177.0,760.0,64919.0,Student,Postgraduate,Pune,No,0
+2124,60.0,60890.0,508.0,184584.0,Student,Graduate,Pune,Yes,1
+2125,55.0,56663.0,716.0,36334.0,Self-Employed,Graduate,Ahmedabad,No,0
+2126,54.0,60842.0,592.0,200553.0,Salaried,Graduate,Kolkata,Yes,0
+2127,37.0,39009.0,648.0,65819.0,Salaried,High School,Ahmedabad,Yes,0
+2128,59.0,49005.0,663.0,124846.0,Salaried,High School,Delhi,Yes,0
+2129,36.0,58341.0,744.0,76130.0,Self-Employed,Graduate,Mumbai,No,0
+2130,52.0,80904.0,834.0,399624.0,Salaried,High School,Ahmedabad,No,0
+2131,,56131.0,555.0,80459.0,Salaried,Postgraduate,Delhi,No,0
+2132,35.0,29933.0,711.0,71127.0,Business,Postgraduate,Chennai,No,0
+2133,48.0,55358.0,834.0,91103.0,Student,Graduate,Ahmedabad,Yes,0
+2134,29.0,46700.0,640.0,137165.0,Salaried,Graduate,Mumbai,Yes,0
+2135,37.0,10025.0,636.0,45855.0,Salaried,Graduate,Hyderabad,No,1
+2136,44.0,13097.0,697.0,16178.0,Salaried,High School,Ahmedabad,No,0
+2137,50.0,,738.0,55175.0,Salaried,Graduate,Ahmedabad,Yes,0
+2138,36.0,50356.0,726.0,41961.0,Salaried,Postgraduate,Bangalore,Yes,0
+2139,52.0,44105.0,655.0,139023.0,Salaried,Graduate,Bangalore,Yes,0
+2140,49.0,67684.0,624.0,217221.0,Salaried,High School,Delhi,Yes,0
+2141,,31297.0,772.0,131330.0,Business,Graduate,Hyderabad,No,0
+2142,22.0,22276.0,626.0,94936.0,Salaried,Graduate,Ahmedabad,Yes,1
+2143,43.0,33486.0,546.0,32104.0,Self-Employed,Postgraduate,Ahmedabad,No,1
+2144,52.0,37804.0,578.0,173799.0,Salaried,Graduate,Bangalore,No,1
+2145,39.0,48837.0,640.0,206689.0,Self-Employed,Graduate,Hyderabad,No,1
+2146,34.0,34047.0,784.0,116189.0,Self-Employed,Graduate,Chennai,Yes,0
+2147,46.0,10000.0,597.0,20618.0,Business,Postgraduate,Chennai,Yes,1
+2148,41.0,10000.0,787.0,38551.0,Salaried,Graduate,Mumbai,Yes,0
+2149,39.0,52463.0,771.0,172762.0,Self-Employed,Graduate,Ahmedabad,No,0
+2150,64.0,27420.0,696.0,57272.0,Business,High School,Ahmedabad,Yes,0
+2151,39.0,10000.0,502.0,5597.0,Salaried,High School,Chennai,No,1
+2152,30.0,62499.0,597.0,197876.0,Salaried,Postgraduate,Pune,Yes,0
+2153,21.0,80904.0,636.0,250334.0,Salaried,Graduate,Kolkata,No,0
+2154,26.0,48111.0,801.0,57522.0,Student,High School,Delhi,Yes,0
+2155,44.0,55369.0,640.0,253505.0,Salaried,Postgraduate,Delhi,Yes,0
+2156,30.0,55538.0,626.0,67576.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2157,25.0,10000.0,693.0,17919.0,Student,Graduate,Bangalore,No,0
+2158,36.0,67773.0,581.0,147335.0,Salaried,Graduate,Chennai,No,0
+2159,31.0,74798.0,678.0,267279.0,Salaried,Postgraduate,Pune,No,0
+2160,44.0,86736.0,624.0,75233.0,Self-Employed,High School,Kolkata,Yes,0
+2161,23.0,41248.0,850.0,150996.0,Salaried,Graduate,Kolkata,No,0
+2162,64.0,,616.0,64564.0,Salaried,,Hyderabad,Yes,1
+2163,61.0,77171.0,815.0,102117.0,Salaried,Postgraduate,Pune,No,0
+2164,59.0,59978.0,600.0,60240.0,Self-Employed,Graduate,Chennai,No,0
+2165,28.0,67493.0,698.0,158981.0,Self-Employed,Graduate,Delhi,Yes,0
+2166,52.0,37058.0,715.0,92902.0,Salaried,Graduate,Bangalore,Yes,0
+2167,21.0,55431.0,690.0,61964.0,Salaried,Postgraduate,Mumbai,No,0
+2168,52.0,28932.0,686.0,77280.0,Business,High School,Hyderabad,Yes,0
+2169,56.0,49895.0,740.0,137759.0,Salaried,High School,Chennai,No,0
+2170,33.0,43042.0,709.0,211532.0,Student,Graduate,Pune,No,0
+2171,41.0,,668.0,359379.0,Student,Graduate,Chennai,No,0
+2172,61.0,60973.0,633.0,33825.0,Salaried,Graduate,Pune,Yes,0
+2173,29.0,10000.0,668.0,26459.0,Self-Employed,High School,Delhi,No,0
+2174,44.0,49969.0,668.0,29839.0,Business,Postgraduate,Mumbai,No,0
+2175,34.0,57363.0,666.0,160643.0,Self-Employed,Graduate,Kolkata,No,0
+2176,28.0,40521.0,685.0,81881.0,Business,Graduate,Kolkata,No,0
+2177,50.0,27945.0,581.0,127591.0,Salaried,High School,Pune,Yes,1
+2178,62.0,63210.0,608.0,171919.0,Business,Graduate,Delhi,No,1
+2179,45.0,30772.0,738.0,133076.0,Salaried,Graduate,Hyderabad,No,0
+2180,43.0,,522.0,192365.0,Self-Employed,Graduate,Pune,Yes,1
+2181,44.0,29082.0,764.0,66432.0,Business,Postgraduate,Bangalore,Yes,0
+2182,27.0,39322.0,641.0,60307.0,Salaried,Graduate,Chennai,No,0
+2183,29.0,69123.0,797.0,91533.0,Self-Employed,Graduate,Delhi,No,0
+2184,53.0,59783.0,766.0,243643.0,Self-Employed,Postgraduate,Mumbai,No,0
+2185,46.0,,657.0,226481.0,Business,High School,Delhi,No,0
+2186,31.0,49402.0,664.0,96748.0,Salaried,Graduate,Bangalore,No,0
+2187,21.0,51811.0,792.0,141224.0,Self-Employed,Graduate,Kolkata,Yes,0
+2188,29.0,34169.0,769.0,61291.0,Salaried,Graduate,Bangalore,Yes,0
+2189,43.0,19666.0,748.0,50125.0,Salaried,Graduate,Ahmedabad,No,0
+2190,32.0,61383.0,760.0,270865.0,Salaried,Postgraduate,Delhi,No,0
+2191,53.0,80602.0,604.0,90346.0,Salaried,Graduate,Ahmedabad,Yes,0
+2192,46.0,62085.0,694.0,112479.0,Salaried,Graduate,Kolkata,No,0
+2193,27.0,55083.0,626.0,199881.0,Salaried,Graduate,Mumbai,Yes,0
+2194,33.0,25830.0,602.0,49021.0,Salaried,Graduate,Hyderabad,Yes,0
+2195,22.0,67543.0,691.0,58438.0,Salaried,Graduate,Chennai,Yes,0
+2196,22.0,,651.0,130277.0,Business,Graduate,Pune,Yes,0
+2197,54.0,65203.0,668.0,231064.0,Salaried,Graduate,Ahmedabad,No,0
+2198,38.0,70678.0,645.0,348303.0,Salaried,Postgraduate,Delhi,No,0
+2199,59.0,81720.0,592.0,368937.0,Business,Graduate,Hyderabad,Yes,1
+2200,31.0,27706.0,799.0,83906.0,Business,Graduate,Hyderabad,No,0
+2201,35.0,24220.0,691.0,96832.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2202,43.0,52963.0,579.0,162662.0,Salaried,Graduate,Bangalore,No,0
+2203,33.0,31550.0,693.0,85896.0,Salaried,Graduate,Pune,No,0
+2204,,28086.0,786.0,35609.0,Salaried,Graduate,Delhi,No,0
+2205,26.0,74402.0,747.0,135022.0,Business,Graduate,Mumbai,No,0
+2206,,29819.0,644.0,75576.0,Salaried,Graduate,Hyderabad,Yes,0
+2207,58.0,49779.0,645.0,245670.0,Salaried,Graduate,Chennai,No,0
+2208,31.0,17371.0,613.0,56257.0,Salaried,Graduate,Chennai,Yes,0
+2209,25.0,,628.0,243590.0,Salaried,High School,Ahmedabad,No,0
+2210,33.0,73656.0,634.0,122569.0,Salaried,Graduate,Mumbai,No,0
+2211,39.0,74262.0,577.0,60180.0,Salaried,Graduate,Pune,No,1
+2212,42.0,70900.0,649.0,347601.0,Salaried,Graduate,Mumbai,No,0
+2213,54.0,48433.0,704.0,96058.0,Salaried,Graduate,Bangalore,Yes,0
+2214,57.0,72230.0,651.0,210108.0,Salaried,High School,Chennai,No,0
+2215,33.0,58602.0,695.0,48062.0,Salaried,Graduate,Hyderabad,Yes,0
+2216,30.0,41221.0,794.0,180208.0,Self-Employed,Graduate,Delhi,Yes,0
+2217,26.0,57634.0,808.0,28993.0,Salaried,Postgraduate,Mumbai,Yes,0
+2218,27.0,67713.0,675.0,309926.0,Salaried,Postgraduate,Delhi,No,0
+2219,22.0,23446.0,742.0,29171.0,Self-Employed,Postgraduate,Pune,Yes,0
+2220,21.0,28792.0,668.0,38168.0,Salaried,Graduate,Ahmedabad,No,0
+2221,39.0,47128.0,646.0,198696.0,Salaried,Postgraduate,Pune,Yes,1
+2222,47.0,25565.0,602.0,57215.0,Salaried,High School,Delhi,Yes,0
+2223,57.0,25279.0,686.0,41763.0,Student,Graduate,Bangalore,No,0
+2224,35.0,41588.0,756.0,132416.0,Salaried,,Chennai,No,0
+2225,33.0,69840.0,591.0,114876.0,Salaried,Graduate,Bangalore,No,0
+2226,50.0,69463.0,660.0,124301.0,Salaried,Graduate,Kolkata,Yes,0
+2227,49.0,56422.0,657.0,39776.0,Self-Employed,Graduate,Mumbai,No,0
+2228,51.0,53606.0,697.0,156924.0,Salaried,Postgraduate,Bangalore,Yes,0
+2229,28.0,91750.0,698.0,99309.0,Self-Employed,Graduate,Bangalore,Yes,0
+2230,22.0,39213.0,718.0,167324.0,Salaried,Graduate,Pune,No,0
+2231,44.0,54821.0,813.0,212683.0,Salaried,High School,Pune,Yes,0
+2232,39.0,38220.0,619.0,68206.0,Self-Employed,High School,Hyderabad,Yes,0
+2233,32.0,,615.0,70379.0,Salaried,Postgraduate,Bangalore,No,0
+2234,63.0,73698.0,697.0,228331.0,Salaried,Graduate,Delhi,No,0
+2235,28.0,43896.0,782.0,153594.0,Business,Graduate,Chennai,No,0
+2236,33.0,63896.0,578.0,152401.0,Student,Postgraduate,Bangalore,No,0
+2237,53.0,45077.0,703.0,154902.0,Salaried,Graduate,Ahmedabad,Yes,0
+2238,44.0,74933.0,666.0,94584.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+2239,31.0,30055.0,740.0,78732.0,Salaried,Postgraduate,Delhi,Yes,0
+2240,44.0,73278.0,724.0,67638.0,Self-Employed,Graduate,Bangalore,No,0
+2241,39.0,67884.0,683.0,321418.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+2242,32.0,14107.0,714.0,32536.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+2243,50.0,39663.0,634.0,130035.0,Salaried,High School,Pune,No,1
+2244,55.0,70417.0,736.0,190420.0,Salaried,Graduate,Hyderabad,Yes,0
+2245,,82747.0,777.0,51359.0,Salaried,Postgraduate,Delhi,Yes,0
+2246,21.0,64310.0,687.0,50304.0,Self-Employed,Graduate,Chennai,Yes,0
+2247,60.0,42069.0,651.0,71118.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2248,30.0,30633.0,670.0,108355.0,Salaried,Postgraduate,Pune,No,0
+2249,24.0,61333.0,735.0,207702.0,Salaried,Graduate,Pune,Yes,0
+2250,47.0,41480.0,677.0,55822.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2251,35.0,42329.0,596.0,114236.0,Salaried,Graduate,Kolkata,No,1
+2252,61.0,45517.0,747.0,97942.0,Business,Postgraduate,Hyderabad,Yes,0
+2253,,67635.0,611.0,206858.0,Salaried,Postgraduate,Pune,Yes,0
+2254,21.0,86129.0,710.0,172782.0,Business,Postgraduate,Pune,No,0
+2255,29.0,70538.0,549.0,319741.0,Salaried,Postgraduate,Mumbai,No,1
+2256,47.0,50191.0,688.0,131796.0,Salaried,High School,Kolkata,No,0
+2257,35.0,32016.0,675.0,77466.0,Student,Graduate,Bangalore,Yes,0
+2258,21.0,,542.0,232183.0,Self-Employed,,Ahmedabad,No,0
+2259,41.0,83309.0,703.0,334327.0,Salaried,Graduate,Bangalore,No,0
+2260,48.0,70071.0,603.0,173004.0,Student,Postgraduate,Bangalore,Yes,0
+2261,64.0,54155.0,686.0,53631.0,Salaried,High School,Ahmedabad,Yes,0
+2262,39.0,40220.0,651.0,35510.0,Self-Employed,Graduate,Delhi,No,0
+2263,55.0,56903.0,576.0,112152.0,Salaried,Postgraduate,Kolkata,Yes,0
+2264,40.0,73092.0,607.0,277503.0,Business,Postgraduate,Kolkata,No,0
+2265,50.0,54646.0,612.0,188057.0,Student,Graduate,Delhi,Yes,1
+2266,63.0,,749.0,86027.0,Salaried,High School,Delhi,Yes,0
+2267,56.0,36255.0,739.0,18844.0,Salaried,Graduate,Bangalore,Yes,0
+2268,51.0,101789.0,834.0,345271.0,Self-Employed,Graduate,Kolkata,Yes,0
+2269,57.0,32181.0,644.0,97824.0,Salaried,Postgraduate,Bangalore,No,0
+2270,29.0,30333.0,642.0,120610.0,Salaried,Graduate,Mumbai,Yes,0
+2271,56.0,53282.0,689.0,191162.0,Self-Employed,Graduate,Pune,Yes,0
+2272,64.0,45961.0,655.0,74046.0,Salaried,Graduate,Mumbai,No,0
+2273,63.0,70466.0,639.0,267633.0,Business,Graduate,Hyderabad,Yes,0
+2274,32.0,71142.0,684.0,191281.0,Self-Employed,Postgraduate,Delhi,No,0
+2275,39.0,25714.0,729.0,79366.0,Salaried,High School,Bangalore,Yes,0
+2276,51.0,34889.0,532.0,73493.0,Salaried,,Mumbai,Yes,0
+2277,24.0,32492.0,640.0,131841.0,Business,Graduate,Mumbai,Yes,0
+2278,50.0,65691.0,582.0,90811.0,Salaried,Graduate,Chennai,Yes,0
+2279,33.0,58567.0,669.0,83190.0,Student,Graduate,Ahmedabad,No,0
+2280,58.0,42570.0,710.0,66768.0,Salaried,Graduate,Pune,No,0
+2281,48.0,54328.0,758.0,220191.0,Salaried,Graduate,Mumbai,No,0
+2282,38.0,27475.0,650.0,103758.0,Salaried,High School,Ahmedabad,No,0
+2283,23.0,35149.0,687.0,60215.0,Salaried,Graduate,Pune,Yes,0
+2284,51.0,24000.0,562.0,27540.0,Salaried,High School,Bangalore,No,0
+2285,44.0,52910.0,620.0,33167.0,Salaried,Graduate,Kolkata,No,0
+2286,48.0,52834.0,694.0,188998.0,Salaried,Graduate,Chennai,Yes,0
+2287,21.0,30313.0,585.0,88663.0,Salaried,High School,Chennai,Yes,0
+2288,40.0,58424.0,767.0,213856.0,Salaried,High School,Chennai,No,0
+2289,54.0,71142.0,717.0,262311.0,Salaried,Postgraduate,Mumbai,No,0
+2290,61.0,29390.0,617.0,126421.0,Salaried,Graduate,Bangalore,Yes,0
+2291,36.0,43474.0,576.0,103114.0,Salaried,Postgraduate,Chennai,No,1
+2292,32.0,60272.0,630.0,254513.0,Student,Graduate,Ahmedabad,Yes,0
+2293,52.0,49873.0,617.0,122735.0,Salaried,High School,Chennai,No,0
+2294,30.0,22559.0,595.0,83134.0,Salaried,Graduate,Pune,No,1
+2295,60.0,41184.0,582.0,122734.0,Student,Graduate,Ahmedabad,No,1
+2296,48.0,40520.0,664.0,188273.0,Business,High School,Hyderabad,Yes,1
+2297,61.0,46592.0,731.0,100899.0,Salaried,High School,Delhi,Yes,0
+2298,29.0,47443.0,630.0,170995.0,Business,Graduate,Pune,No,0
+2299,24.0,81320.0,711.0,259527.0,Business,Graduate,Kolkata,No,0
+2300,57.0,45830.0,657.0,3261970.0,Self-Employed,,Pune,Yes,1
+2301,33.0,15638.0,723.0,13256.0,Self-Employed,Graduate,Hyderabad,No,0
+2302,35.0,51823.0,625.0,165393.0,Self-Employed,Graduate,Mumbai,No,0
+2303,32.0,84955.0,700.0,131340.0,Student,Graduate,Chennai,Yes,0
+2304,39.0,46658.0,688.0,208974.0,Salaried,Postgraduate,Bangalore,Yes,1
+2305,60.0,41238.0,775.0,168055.0,Business,High School,Mumbai,Yes,0
+2306,51.0,43898.0,719.0,152689.0,Salaried,Graduate,Ahmedabad,Yes,0
+2307,24.0,61683.0,698.0,164174.0,Self-Employed,Postgraduate,Pune,Yes,0
+2308,59.0,43812.0,577.0,156225.0,Student,Graduate,Kolkata,Yes,1
+2309,40.0,19688.0,643.0,58956.0,Salaried,Graduate,Chennai,No,0
+2310,51.0,36564.0,624.0,65554.0,Salaried,Graduate,Ahmedabad,No,0
+2311,37.0,48706.0,622.0,203951.0,Business,,Pune,No,0
+2312,25.0,60712.0,681.0,170394.0,Self-Employed,High School,Chennai,No,0
+2313,39.0,38346.0,697.0,63541.0,Self-Employed,Graduate,Ahmedabad,No,0
+2314,35.0,44076.0,700.0,153807.0,Student,Graduate,Chennai,No,0
+2315,21.0,50899.0,768.0,29719.0,Salaried,Graduate,Chennai,Yes,0
+2316,54.0,34452.0,714.0,128864.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+2317,58.0,48165.0,594.0,126024.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+2318,60.0,59344.0,694.0,199064.0,Salaried,Graduate,Hyderabad,No,0
+2319,31.0,26270.0,721.0,31720.0,Salaried,Graduate,Chennai,No,0
+2320,48.0,56129.0,768.0,209481.0,Self-Employed,High School,Ahmedabad,Yes,0
+2321,44.0,28194.0,669.0,105861.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+2322,47.0,28594.0,670.0,109720.0,Self-Employed,Graduate,Pune,Yes,0
+2323,56.0,36744.0,756.0,95623.0,Salaried,Graduate,Kolkata,Yes,0
+2324,37.0,77308.0,693.0,261477.0,Self-Employed,Graduate,Hyderabad,No,0
+2325,33.0,15696.0,568.0,46643.0,Salaried,Graduate,Pune,Yes,1
+2326,42.0,40721.0,553.0,63071.0,Salaried,Graduate,Pune,No,1
+2327,50.0,49471.0,809.0,29861.0,Self-Employed,Graduate,Kolkata,Yes,0
+2328,40.0,73344.0,560.0,173172.0,Self-Employed,Postgraduate,Mumbai,Yes,1
+2329,34.0,88959.0,668.0,370703.0,Business,Graduate,Ahmedabad,No,0
+2330,23.0,41559.0,742.0,81043.0,Salaried,Graduate,Delhi,Yes,0
+2331,46.0,60787.0,556.0,235277.0,Business,Graduate,Chennai,Yes,1
+2332,21.0,48109.0,604.0,162536.0,Business,Graduate,Ahmedabad,No,0
+2333,41.0,47981.0,593.0,100265.0,Salaried,Graduate,Delhi,No,0
+2334,48.0,55465.0,806.0,27876.0,Salaried,High School,Hyderabad,Yes,0
+2335,41.0,18291.0,821.0,44621.0,Business,Graduate,Hyderabad,Yes,0
+2336,43.0,49042.0,629.0,111219.0,Salaried,High School,Mumbai,Yes,0
+2337,,59015.0,721.0,66353.0,Self-Employed,Graduate,Chennai,No,0
+2338,31.0,32805.0,702.0,137265.0,Self-Employed,Graduate,Ahmedabad,No,1
+2339,58.0,,660.0,283891.0,Salaried,Postgraduate,Ahmedabad,No,0
+2340,60.0,15431.0,566.0,16135.0,Business,Postgraduate,Ahmedabad,No,0
+2341,28.0,,842.0,79842.0,Salaried,Postgraduate,Pune,Yes,0
+2342,30.0,76844.0,553.0,257138.0,Salaried,Postgraduate,Chennai,Yes,1
+2343,36.0,45628.0,695.0,218051.0,Salaried,,Delhi,Yes,0
+2344,51.0,30436.0,635.0,143140.0,Business,Graduate,Bangalore,No,0
+2345,23.0,21497.0,751.0,100843.0,Salaried,Graduate,Ahmedabad,No,0
+2346,55.0,57810.0,739.0,143407.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+2347,21.0,68560.0,611.0,338451.0,Salaried,Postgraduate,Chennai,No,0
+2348,57.0,48878.0,625.0,104647.0,Salaried,High School,Kolkata,Yes,0
+2349,22.0,40726.0,571.0,36252.0,Salaried,Graduate,Chennai,No,1
+2350,57.0,11382.0,694.0,41772.0,Salaried,Postgraduate,Mumbai,No,0
+2351,62.0,52481.0,730.0,157592.0,Salaried,High School,Ahmedabad,Yes,0
+2352,55.0,36215.0,649.0,148391.0,Salaried,High School,Delhi,No,0
+2353,64.0,37365.0,663.0,123117.0,Salaried,Postgraduate,Ahmedabad,No,0
+2354,41.0,82328.0,814.0,345194.0,Salaried,Postgraduate,Delhi,No,0
+2355,49.0,13968.0,746.0,28600.0,Self-Employed,Graduate,Bangalore,No,0
+2356,48.0,16645.0,774.0,29890.0,Salaried,High School,Chennai,Yes,0
+2357,21.0,54627.0,523.0,213461.0,Salaried,Graduate,Mumbai,No,1
+2358,58.0,42294.0,718.0,115874.0,Salaried,High School,Pune,Yes,0
+2359,52.0,39624.0,698.0,51800.0,Business,High School,Ahmedabad,No,0
+2360,39.0,55453.0,592.0,121308.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2361,30.0,55118.0,607.0,226147.0,Business,Postgraduate,Hyderabad,No,0
+2362,50.0,30527.0,665.0,142184.0,Salaried,Graduate,Kolkata,Yes,0
+2363,64.0,38166.0,586.0,149666.0,Business,High School,Kolkata,Yes,1
+2364,28.0,50991.0,624.0,190276.0,Salaried,Graduate,Ahmedabad,Yes,0
+2365,61.0,53342.0,648.0,221498.0,Self-Employed,High School,Pune,No,0
+2366,45.0,59665.0,720.0,83673.0,Salaried,Postgraduate,Bangalore,Yes,0
+2367,55.0,38337.0,631.0,119156.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2368,27.0,56941.0,649.0,180721.0,Business,Graduate,Pune,Yes,1
+2369,25.0,69007.0,752.0,328245.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2370,50.0,50937.0,557.0,28977.0,Salaried,High School,Chennai,No,0
+2371,33.0,47943.0,696.0,233356.0,Self-Employed,High School,Kolkata,Yes,1
+2372,37.0,45289.0,707.0,170619.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+2373,48.0,37652.0,709.0,22628.0,Salaried,Postgraduate,Bangalore,No,0
+2374,31.0,31240.0,645.0,88555.0,Salaried,Postgraduate,Bangalore,Yes,0
+2375,36.0,,605.0,35847.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2376,36.0,59016.0,786.0,189753.0,Salaried,High School,Bangalore,Yes,0
+2377,36.0,32217.0,620.0,81581.0,Salaried,Postgraduate,Chennai,Yes,0
+2378,51.0,48492.0,602.0,192800.0,Business,Graduate,Chennai,No,0
+2379,27.0,46171.0,681.0,143473.0,Student,Graduate,Pune,Yes,0
+2380,60.0,85556.0,628.0,345536.0,Salaried,Graduate,Chennai,Yes,0
+2381,52.0,64456.0,754.0,139195.0,Student,Graduate,Chennai,Yes,0
+2382,21.0,64131.0,661.0,279354.0,Business,Graduate,Delhi,Yes,1
+2383,45.0,68401.0,763.0,300853.0,Self-Employed,Postgraduate,Delhi,No,0
+2384,28.0,39086.0,711.0,134826.0,Self-Employed,Postgraduate,Pune,Yes,0
+2385,27.0,77535.0,653.0,130780.0,Business,Postgraduate,Kolkata,No,0
+2386,52.0,53183.0,758.0,263864.0,Self-Employed,Postgraduate,Pune,Yes,0
+2387,31.0,49107.0,634.0,205258.0,Salaried,Graduate,Pune,Yes,1
+2388,46.0,25705.0,658.0,111365.0,Salaried,Graduate,Pune,No,0
+2389,33.0,41968.0,717.0,23166.0,Salaried,Graduate,Kolkata,Yes,0
+2390,35.0,14681.0,696.0,61919.0,Salaried,Graduate,Delhi,Yes,0
+2391,50.0,45036.0,633.0,66650.0,Salaried,High School,Hyderabad,Yes,0
+2392,49.0,38474.0,572.0,107233.0,Salaried,Graduate,Chennai,No,1
+2393,21.0,42033.0,679.0,154231.0,Salaried,Graduate,Delhi,No,0
+2394,59.0,,629.0,52278.0,Salaried,Graduate,Delhi,No,0
+2395,46.0,64072.0,682.0,102278.0,Business,Graduate,Chennai,No,0
+2396,32.0,61851.0,651.0,170141.0,Salaried,Postgraduate,Mumbai,No,0
+2397,25.0,83796.0,630.0,154934.0,Self-Employed,High School,Delhi,Yes,0
+2398,42.0,83229.0,661.0,272071.0,Self-Employed,Postgraduate,Pune,No,1
+2399,51.0,53124.0,675.0,52788.0,Student,High School,Mumbai,Yes,0
+2400,21.0,70468.0,729.0,164714.0,Salaried,Graduate,Mumbai,Yes,0
+2401,33.0,55226.0,710.0,174636.0,Salaried,Postgraduate,Chennai,Yes,0
+2402,62.0,41453.0,827.0,205497.0,Self-Employed,Postgraduate,Chennai,Yes,0
+2403,25.0,44438.0,690.0,121296.0,Self-Employed,Graduate,Ahmedabad,No,0
+2404,56.0,62778.0,633.0,151702.0,Business,Postgraduate,Hyderabad,Yes,0
+2405,31.0,131758.0,668.0,652394.0,Salaried,Postgraduate,Mumbai,Yes,0
+2406,43.0,73337.0,720.0,342061.0,Salaried,High School,Hyderabad,Yes,0
+2407,54.0,54928.0,750.0,193805.0,Salaried,Graduate,Mumbai,Yes,0
+2408,64.0,59676.0,774.0,176133.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+2409,47.0,59497.0,609.0,102277.0,Salaried,High School,Delhi,No,0
+2410,30.0,,770.0,159394.0,Salaried,Graduate,Mumbai,Yes,0
+2411,24.0,65129.0,677.0,276986.0,Self-Employed,Graduate,Ahmedabad,No,0
+2412,53.0,46891.0,615.0,230570.0,Salaried,Graduate,Chennai,Yes,0
+2413,46.0,,666.0,37789.0,Salaried,Graduate,Hyderabad,No,0
+2414,54.0,59633.0,765.0,103359.0,Salaried,High School,Mumbai,No,0
+2415,64.0,62307.0,712.0,279130.0,Business,Graduate,Delhi,Yes,0
+2416,57.0,47084.0,595.0,205962.0,Self-Employed,Postgraduate,Mumbai,Yes,0
+2417,43.0,56197.0,596.0,209332.0,Salaried,Graduate,Hyderabad,No,1
+2418,51.0,69218.0,594.0,66919.0,Salaried,Graduate,Kolkata,Yes,1
+2419,48.0,48964.0,629.0,180097.0,Student,Graduate,Hyderabad,No,1
+2420,29.0,41060.0,685.0,107198.0,Salaried,High School,Delhi,No,0
+2421,34.0,35814.0,601.0,77739.0,Salaried,High School,Bangalore,Yes,1
+2422,25.0,,650.0,73140.0,Business,Graduate,Pune,No,0
+2423,37.0,80698.0,778.0,155821.0,Salaried,High School,Pune,No,0
+2424,28.0,46033.0,793.0,134005.0,Student,High School,Mumbai,Yes,0
+2425,60.0,57189.0,789.0,70272.0,Self-Employed,Graduate,Pune,No,0
+2426,58.0,43510.0,554.0,121474.0,Self-Employed,Postgraduate,Delhi,No,1
+2427,53.0,41795.0,797.0,29963.0,Self-Employed,Graduate,Delhi,No,0
+2428,38.0,32414.0,686.0,76104.0,Salaried,Graduate,Ahmedabad,Yes,0
+2429,21.0,52005.0,685.0,250670.0,Business,Graduate,Mumbai,No,0
+2430,45.0,39658.0,752.0,151707.0,Salaried,Postgraduate,Kolkata,No,0
+2431,22.0,75473.0,729.0,61036.0,Salaried,Graduate,Mumbai,No,0
+2432,,47850.0,549.0,172033.0,Salaried,Postgraduate,Delhi,No,1
+2433,27.0,49109.0,637.0,67894.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2434,42.0,46396.0,654.0,3261970.0,Salaried,High School,Delhi,Yes,0
+2435,53.0,57421.0,587.0,104722.0,Salaried,Graduate,Mumbai,Yes,0
+2436,39.0,79818.0,750.0,375442.0,Salaried,Graduate,Pune,No,0
+2437,55.0,29204.0,781.0,21756.0,Business,High School,Delhi,No,0
+2438,44.0,55556.0,679.0,248019.0,Self-Employed,Graduate,Chennai,Yes,0
+2439,60.0,18624.0,701.0,68093.0,Salaried,Postgraduate,Hyderabad,Yes,0
+2440,37.0,74464.0,679.0,158798.0,Salaried,Graduate,Hyderabad,Yes,0
+2441,34.0,47837.0,687.0,213276.0,Business,Graduate,Mumbai,Yes,0
+2442,24.0,20102.0,758.0,46805.0,Self-Employed,Graduate,Bangalore,Yes,0
+2443,30.0,24485.0,556.0,89191.0,Salaried,Graduate,Mumbai,No,1
+2444,22.0,66278.0,714.0,268121.0,Student,Postgraduate,Ahmedabad,No,0
+2445,28.0,16707.0,681.0,29885.0,Salaried,Postgraduate,Mumbai,No,0
+2446,62.0,55566.0,630.0,45850.0,Salaried,Postgraduate,Kolkata,No,0
+2447,44.0,41429.0,645.0,182560.0,Salaried,Graduate,Kolkata,Yes,0
+2448,47.0,46105.0,808.0,71038.0,Student,,Chennai,Yes,0
+2449,37.0,36523.0,587.0,171407.0,Business,Postgraduate,Kolkata,Yes,1
+2450,49.0,30943.0,668.0,59339.0,Self-Employed,Graduate,Ahmedabad,No,0
+2451,,40251.0,794.0,95275.0,Salaried,Graduate,Ahmedabad,Yes,0
+2452,61.0,61439.0,591.0,149690.0,Salaried,Graduate,Bangalore,No,1
+2453,56.0,44148.0,648.0,115028.0,Salaried,Graduate,Kolkata,Yes,0
+2454,45.0,58425.0,683.0,282335.0,Salaried,High School,Bangalore,Yes,0
+2455,55.0,45155.0,709.0,72379.0,Business,Graduate,Delhi,Yes,0
+2456,48.0,62225.0,674.0,3261970.0,Self-Employed,High School,Bangalore,No,0
+2457,64.0,58299.0,617.0,106313.0,Salaried,High School,Ahmedabad,Yes,0
+2458,44.0,39186.0,711.0,42681.0,Student,Graduate,Delhi,No,0
+2459,58.0,30926.0,673.0,55651.0,Salaried,Graduate,Hyderabad,No,0
+2460,28.0,69113.0,724.0,206359.0,Salaried,Graduate,Delhi,No,0
+2461,28.0,33732.0,745.0,109003.0,Salaried,Graduate,Pune,No,0
+2462,34.0,60016.0,576.0,101232.0,Student,Graduate,Ahmedabad,Yes,0
+2463,57.0,,752.0,250220.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2464,,40739.0,662.0,86869.0,Salaried,Graduate,Kolkata,No,0
+2465,38.0,58589.0,738.0,248662.0,Salaried,Graduate,Kolkata,Yes,0
+2466,40.0,77358.0,715.0,50875.0,Student,Postgraduate,Hyderabad,No,0
+2467,42.0,,810.0,226816.0,Salaried,Graduate,Mumbai,No,0
+2468,29.0,52586.0,680.0,98103.0,Self-Employed,Graduate,Chennai,Yes,0
+2469,44.0,82430.0,652.0,240366.0,Business,Postgraduate,Pune,Yes,0
+2470,57.0,16515.0,644.0,70432.0,Self-Employed,High School,Delhi,Yes,0
+2471,54.0,27756.0,607.0,104413.0,Salaried,Graduate,Chennai,No,0
+2472,24.0,40711.0,737.0,86240.0,Salaried,Graduate,Mumbai,No,0
+2473,36.0,78386.0,603.0,297566.0,Salaried,Graduate,Delhi,No,0
+2474,49.0,68857.0,736.0,162708.0,Business,Postgraduate,Pune,Yes,0
+2475,47.0,15674.0,664.0,12315.0,Business,,Delhi,Yes,0
+2476,51.0,41272.0,557.0,144251.0,Salaried,High School,Chennai,No,1
+2477,53.0,23523.0,784.0,110927.0,Salaried,Graduate,Kolkata,Yes,0
+2478,34.0,49191.0,444.0,43113.0,Salaried,,Chennai,Yes,1
+2479,41.0,68037.0,674.0,244546.0,Salaried,Graduate,Delhi,Yes,0
+2480,28.0,69513.0,696.0,297432.0,Salaried,Graduate,Hyderabad,Yes,0
+2481,52.0,55360.0,519.0,176313.0,Student,High School,Ahmedabad,No,1
+2482,,41500.0,711.0,111399.0,Salaried,Postgraduate,Ahmedabad,No,0
+2483,36.0,48092.0,633.0,75382.0,Salaried,Graduate,Delhi,Yes,0
+2484,54.0,63666.0,663.0,87371.0,Salaried,High School,Delhi,Yes,0
+2485,62.0,96946.0,774.0,221360.0,Business,High School,Delhi,Yes,0
+2486,60.0,,690.0,89040.0,Salaried,Postgraduate,Bangalore,Yes,0
+2487,26.0,81777.0,655.0,156687.0,Business,Graduate,Ahmedabad,No,0
+2488,56.0,54881.0,668.0,148059.0,Salaried,Graduate,Mumbai,Yes,0
+2489,45.0,66405.0,804.0,212493.0,Self-Employed,Graduate,Hyderabad,No,0
+2490,25.0,53703.0,708.0,77596.0,Salaried,Postgraduate,Ahmedabad,No,0
+2491,38.0,78084.0,618.0,299552.0,Business,Graduate,Kolkata,No,1
+2492,30.0,56594.0,646.0,188397.0,Self-Employed,Graduate,Pune,Yes,0
+2493,32.0,37025.0,597.0,117119.0,Salaried,Graduate,Hyderabad,No,0
+2494,48.0,59002.0,648.0,156444.0,Business,High School,Pune,No,0
+2495,38.0,72536.0,793.0,155345.0,Salaried,,Chennai,No,0
+2496,52.0,50004.0,668.0,148495.0,Salaried,High School,Ahmedabad,No,0
+2497,56.0,10000.0,586.0,39458.0,Salaried,High School,Hyderabad,No,0
+2498,21.0,47701.0,710.0,175399.0,Self-Employed,High School,Pune,No,0
+2499,,51961.0,653.0,198476.0,Business,High School,Ahmedabad,No,0
+2500,27.0,,719.0,70822.0,Self-Employed,Graduate,Bangalore,Yes,0
+2501,21.0,40090.0,663.0,160704.0,Salaried,Postgraduate,Mumbai,No,0
+2502,25.0,76460.0,781.0,153635.0,Salaried,High School,Delhi,Yes,0
+2503,23.0,10000.0,616.0,15489.0,Student,High School,Chennai,No,0
+2504,36.0,51880.0,598.0,54317.0,Salaried,Graduate,Pune,No,0
+2505,57.0,52160.0,746.0,220974.0,Salaried,Postgraduate,Ahmedabad,No,0
+2506,50.0,91897.0,540.0,303663.0,Business,Postgraduate,Chennai,Yes,1
+2507,40.0,49711.0,668.0,213055.0,Business,Postgraduate,Hyderabad,No,0
+2508,62.0,58913.0,736.0,178293.0,Salaried,High School,Ahmedabad,No,0
+2509,42.0,52500.0,526.0,229491.0,Salaried,Graduate,Chennai,No,1
+2510,24.0,51889.0,685.0,155904.0,Business,Graduate,Delhi,No,0
+2511,21.0,85259.0,575.0,290418.0,Salaried,High School,Chennai,No,0
+2512,43.0,27767.0,551.0,20926.0,Student,Graduate,Chennai,No,0
+2513,30.0,36656.0,605.0,128790.0,Salaried,Graduate,Ahmedabad,Yes,1
+2514,37.0,65083.0,667.0,207595.0,Salaried,Graduate,Mumbai,No,0
+2515,34.0,55137.0,631.0,87632.0,Salaried,Graduate,Delhi,Yes,0
+2516,38.0,44335.0,757.0,44659.0,Salaried,Graduate,Kolkata,No,0
+2517,63.0,48589.0,686.0,100207.0,Salaried,Graduate,Ahmedabad,Yes,0
+2518,23.0,68278.0,646.0,52630.0,Salaried,High School,Bangalore,Yes,0
+2519,25.0,59702.0,588.0,191269.0,Business,High School,Ahmedabad,Yes,1
+2520,33.0,35741.0,696.0,105677.0,Salaried,Graduate,Mumbai,Yes,0
+2521,53.0,54756.0,824.0,253530.0,Salaried,High School,Chennai,Yes,0
+2522,32.0,49004.0,631.0,138634.0,Salaried,High School,Pune,No,0
+2523,31.0,59408.0,639.0,224787.0,Salaried,High School,Chennai,No,0
+2524,52.0,43578.0,606.0,151997.0,Self-Employed,High School,Ahmedabad,No,0
+2525,47.0,25834.0,763.0,94255.0,Salaried,Graduate,Hyderabad,Yes,0
+2526,49.0,63447.0,745.0,121275.0,Salaried,Postgraduate,Delhi,Yes,0
+2527,50.0,60972.0,649.0,144447.0,Self-Employed,Postgraduate,Ahmedabad,Yes,1
+2528,48.0,78306.0,638.0,81357.0,Salaried,High School,Bangalore,Yes,0
+2529,45.0,23675.0,614.0,81137.0,Business,Graduate,Hyderabad,Yes,0
+2530,43.0,48592.0,660.0,90428.0,Self-Employed,High School,Delhi,No,0
+2531,54.0,45392.0,751.0,134795.0,Salaried,High School,Ahmedabad,Yes,0
+2532,36.0,42076.0,683.0,195521.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2533,35.0,19180.0,770.0,68532.0,Salaried,Postgraduate,Pune,No,0
+2534,31.0,28674.0,630.0,48875.0,Business,Graduate,Pune,Yes,0
+2535,57.0,55410.0,518.0,156030.0,Business,Postgraduate,Pune,Yes,1
+2536,21.0,40005.0,850.0,128408.0,Student,Graduate,Ahmedabad,Yes,0
+2537,30.0,33472.0,695.0,144790.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+2538,27.0,78608.0,734.0,320086.0,Business,Graduate,Mumbai,Yes,0
+2539,,,625.0,187010.0,Salaried,Graduate,Kolkata,No,0
+2540,30.0,48871.0,585.0,226683.0,Self-Employed,Postgraduate,Pune,Yes,1
+2541,43.0,19956.0,691.0,23214.0,Salaried,Graduate,Mumbai,No,0
+2542,63.0,57928.0,541.0,100934.0,Business,Postgraduate,Pune,Yes,0
+2543,39.0,10000.0,661.0,6524.0,Student,Graduate,Mumbai,Yes,0
+2544,63.0,22997.0,752.0,43710.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+2545,34.0,,711.0,137712.0,Business,Postgraduate,Chennai,No,0
+2546,54.0,22325.0,698.0,35405.0,Business,Graduate,Pune,No,0
+2547,27.0,44079.0,802.0,24541.0,Salaried,Graduate,Pune,No,0
+2548,47.0,20327.0,706.0,11125.0,Salaried,Postgraduate,Bangalore,No,0
+2549,54.0,51125.0,547.0,238132.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2550,50.0,72465.0,670.0,275847.0,Self-Employed,,Delhi,Yes,0
+2551,62.0,37743.0,815.0,137489.0,Salaried,High School,Ahmedabad,Yes,0
+2552,47.0,49612.0,658.0,200224.0,Salaried,Graduate,Bangalore,Yes,0
+2553,46.0,33683.0,810.0,122062.0,Salaried,Graduate,Pune,Yes,0
+2554,49.0,35084.0,752.0,27245.0,Business,High School,Chennai,Yes,0
+2555,36.0,33373.0,651.0,155711.0,Self-Employed,Graduate,Kolkata,No,0
+2556,30.0,65719.0,604.0,159674.0,Self-Employed,Graduate,Pune,No,0
+2557,60.0,21730.0,704.0,55203.0,Salaried,High School,Chennai,Yes,0
+2558,63.0,43363.0,769.0,194681.0,Salaried,Graduate,Pune,Yes,0
+2559,61.0,58196.0,569.0,82654.0,Salaried,High School,Kolkata,No,1
+2560,54.0,,688.0,130097.0,Salaried,Graduate,Kolkata,No,0
+2561,30.0,58812.0,537.0,255688.0,Salaried,Graduate,Kolkata,Yes,1
+2562,31.0,,656.0,137800.0,Salaried,Postgraduate,Chennai,No,0
+2563,34.0,38622.0,564.0,92333.0,Salaried,Graduate,Bangalore,Yes,0
+2564,43.0,68506.0,719.0,328523.0,Salaried,Postgraduate,Chennai,No,0
+2565,31.0,32656.0,632.0,146927.0,Self-Employed,Graduate,Hyderabad,No,1
+2566,55.0,32956.0,761.0,148080.0,Self-Employed,Postgraduate,Delhi,Yes,0
+2567,24.0,77050.0,642.0,112101.0,Salaried,Graduate,Kolkata,Yes,0
+2568,61.0,57205.0,636.0,245841.0,Student,Postgraduate,Kolkata,No,0
+2569,40.0,57912.0,567.0,200093.0,Salaried,Graduate,Pune,Yes,1
+2570,37.0,61971.0,707.0,223831.0,Business,Postgraduate,Mumbai,Yes,0
+2571,40.0,48103.0,714.0,34405.0,Salaried,Postgraduate,Chennai,No,0
+2572,42.0,21246.0,746.0,63755.0,Salaried,Postgraduate,Delhi,No,0
+2573,45.0,55023.0,726.0,81628.0,Salaried,Graduate,Chennai,No,0
+2574,34.0,49635.0,708.0,231896.0,Student,Graduate,Pune,No,0
+2575,34.0,32819.0,722.0,99355.0,Business,Graduate,Chennai,Yes,0
+2576,37.0,28219.0,729.0,92509.0,Salaried,Postgraduate,Ahmedabad,No,0
+2577,27.0,49069.0,744.0,78254.0,Business,Postgraduate,Mumbai,Yes,0
+2578,31.0,22844.0,573.0,54739.0,Salaried,Postgraduate,Mumbai,No,1
+2579,39.0,47132.0,648.0,135849.0,Self-Employed,Graduate,Chennai,No,0
+2580,22.0,44719.0,566.0,185771.0,Salaried,Postgraduate,Pune,No,1
+2581,39.0,47617.0,703.0,154857.0,Self-Employed,Graduate,Chennai,Yes,0
+2582,39.0,58053.0,794.0,58556.0,Salaried,Graduate,Mumbai,Yes,0
+2583,21.0,,743.0,157878.0,Self-Employed,Graduate,Kolkata,No,0
+2584,41.0,35770.0,638.0,65454.0,Salaried,Graduate,Delhi,No,0
+2585,50.0,67396.0,715.0,197141.0,Self-Employed,Graduate,Delhi,No,0
+2586,55.0,45613.0,704.0,119244.0,Salaried,Graduate,Pune,Yes,0
+2587,38.0,85066.0,696.0,51080.0,Salaried,Graduate,Kolkata,No,0
+2588,43.0,38292.0,589.0,54904.0,Salaried,Graduate,Mumbai,Yes,0
+2589,,17773.0,772.0,61679.0,Salaried,Graduate,Hyderabad,Yes,0
+2590,35.0,66673.0,598.0,196651.0,Salaried,Graduate,Kolkata,Yes,0
+2591,,58512.0,654.0,43285.0,Salaried,High School,Hyderabad,No,0
+2592,41.0,74033.0,747.0,236128.0,Salaried,High School,Mumbai,Yes,0
+2593,62.0,56193.0,654.0,155354.0,Salaried,Graduate,Delhi,No,1
+2594,56.0,96800.0,686.0,113828.0,Salaried,Graduate,Hyderabad,Yes,0
+2595,60.0,46222.0,688.0,23519.0,Salaried,Postgraduate,Chennai,Yes,0
+2596,42.0,,685.0,142517.0,Salaried,Postgraduate,Delhi,Yes,0
+2597,24.0,39491.0,688.0,158304.0,Salaried,,Pune,Yes,0
+2598,,59836.0,695.0,65738.0,Self-Employed,Graduate,Mumbai,Yes,0
+2599,62.0,63560.0,685.0,301906.0,Business,Graduate,Hyderabad,Yes,0
+2600,28.0,66651.0,617.0,196023.0,Salaried,Postgraduate,Pune,No,0
+2601,63.0,,571.0,256393.0,Salaried,Graduate,Chennai,Yes,1
+2602,21.0,10000.0,750.0,48958.0,Business,High School,Bangalore,Yes,0
+2603,48.0,48626.0,753.0,81786.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2604,61.0,38498.0,704.0,120224.0,Salaried,Graduate,Mumbai,No,0
+2605,30.0,42442.0,703.0,86283.0,Salaried,Postgraduate,Delhi,Yes,0
+2606,32.0,44332.0,616.0,39032.0,Student,Postgraduate,Mumbai,Yes,0
+2607,56.0,69549.0,509.0,283117.0,Salaried,Graduate,Kolkata,Yes,1
+2608,36.0,,663.0,29966.0,Salaried,Postgraduate,Bangalore,Yes,0
+2609,49.0,39850.0,547.0,175729.0,Salaried,High School,Mumbai,Yes,1
+2610,26.0,20635.0,693.0,84098.0,Salaried,Graduate,Kolkata,No,0
+2611,50.0,80661.0,771.0,272054.0,Salaried,Graduate,Ahmedabad,Yes,0
+2612,43.0,37054.0,637.0,117095.0,Student,Postgraduate,Kolkata,No,0
+2613,43.0,47386.0,641.0,204019.0,Salaried,Graduate,Delhi,Yes,0
+2614,53.0,92777.0,610.0,69645.0,Self-Employed,Graduate,Mumbai,Yes,0
+2615,40.0,37598.0,683.0,143390.0,Business,High School,Bangalore,No,0
+2616,,44486.0,678.0,58361.0,Salaried,Graduate,Delhi,Yes,0
+2617,39.0,54644.0,609.0,32327.0,Salaried,Graduate,Kolkata,Yes,0
+2618,58.0,17881.0,744.0,34069.0,Salaried,Graduate,Bangalore,No,0
+2619,45.0,15564.0,850.0,30696.0,Self-Employed,Graduate,Pune,Yes,0
+2620,33.0,40368.0,763.0,55174.0,Salaried,Graduate,Chennai,No,0
+2621,59.0,41060.0,672.0,151871.0,Salaried,High School,Pune,Yes,0
+2622,34.0,52685.0,671.0,158851.0,Salaried,High School,Bangalore,No,0
+2623,62.0,30440.0,644.0,141250.0,Salaried,Postgraduate,Delhi,No,0
+2624,63.0,58680.0,643.0,230472.0,Salaried,Graduate,Delhi,Yes,1
+2625,45.0,10000.0,747.0,42176.0,Salaried,Graduate,Delhi,No,0
+2626,41.0,48594.0,750.0,221650.0,Business,Graduate,Hyderabad,Yes,0
+2627,32.0,57204.0,598.0,236173.0,Student,High School,Delhi,Yes,1
+2628,57.0,56569.0,706.0,58357.0,Business,Graduate,Chennai,Yes,0
+2629,32.0,46744.0,758.0,62387.0,Salaried,Postgraduate,Bangalore,Yes,0
+2630,47.0,36793.0,655.0,84924.0,Salaried,High School,Pune,No,0
+2631,56.0,46163.0,665.0,92063.0,Salaried,High School,Kolkata,No,0
+2632,28.0,74679.0,729.0,334892.0,Salaried,Graduate,Chennai,Yes,0
+2633,28.0,38011.0,731.0,108670.0,Business,Postgraduate,Bangalore,No,0
+2634,63.0,69562.0,710.0,308974.0,Self-Employed,Graduate,Mumbai,Yes,0
+2635,64.0,72745.0,698.0,163111.0,Salaried,Graduate,Chennai,No,0
+2636,35.0,15282.0,707.0,69981.0,Business,Postgraduate,Bangalore,No,0
+2637,31.0,47437.0,661.0,39030.0,Salaried,Postgraduate,Mumbai,No,0
+2638,49.0,30445.0,602.0,76264.0,Business,Graduate,Hyderabad,Yes,0
+2639,46.0,19963.0,571.0,90933.0,Salaried,Graduate,Kolkata,No,1
+2640,32.0,65841.0,722.0,166138.0,Business,Graduate,Chennai,Yes,0
+2641,30.0,59466.0,688.0,225799.0,Student,Postgraduate,Kolkata,Yes,0
+2642,46.0,55269.0,712.0,117388.0,Salaried,Graduate,Delhi,No,0
+2643,33.0,28290.0,622.0,119708.0,Self-Employed,Postgraduate,Kolkata,No,1
+2644,44.0,54209.0,687.0,181132.0,Salaried,Graduate,Bangalore,No,0
+2645,51.0,23791.0,686.0,98813.0,Business,High School,Hyderabad,Yes,0
+2646,32.0,51545.0,770.0,150212.0,Salaried,Graduate,Delhi,No,0
+2647,46.0,36769.0,740.0,123885.0,Student,Postgraduate,Hyderabad,Yes,0
+2648,64.0,71016.0,628.0,204451.0,Business,High School,Ahmedabad,Yes,0
+2649,44.0,42737.0,715.0,130472.0,Salaried,Graduate,Ahmedabad,No,0
+2650,27.0,54625.0,628.0,196718.0,Salaried,Graduate,Bangalore,No,0
+2651,53.0,54667.0,497.0,57062.0,Self-Employed,Graduate,Pune,No,1
+2652,40.0,48484.0,801.0,191929.0,Salaried,Graduate,Ahmedabad,No,0
+2653,52.0,52107.0,654.0,3261970.0,Salaried,Graduate,Bangalore,No,0
+2654,22.0,56076.0,753.0,31212.0,Salaried,Postgraduate,Ahmedabad,No,0
+2655,52.0,32072.0,634.0,108934.0,Salaried,Graduate,Hyderabad,Yes,0
+2656,51.0,58059.0,623.0,189352.0,Salaried,Postgraduate,Hyderabad,Yes,1
+2657,21.0,67277.0,642.0,253378.0,Salaried,High School,Ahmedabad,No,0
+2658,41.0,57947.0,698.0,289297.0,Salaried,Graduate,Kolkata,No,0
+2659,41.0,,692.0,110577.0,Salaried,High School,Ahmedabad,Yes,0
+2660,45.0,53488.0,715.0,261019.0,Self-Employed,Graduate,Mumbai,No,0
+2661,48.0,42725.0,645.0,132448.0,Salaried,Graduate,Mumbai,No,1
+2662,51.0,,683.0,100510.0,Salaried,Graduate,Delhi,Yes,0
+2663,61.0,26246.0,621.0,93175.0,Student,High School,Hyderabad,Yes,0
+2664,54.0,77601.0,783.0,107403.0,Business,Postgraduate,Pune,Yes,0
+2665,34.0,88710.0,588.0,430094.0,Salaried,Graduate,Delhi,Yes,0
+2666,63.0,,622.0,89255.0,Business,Postgraduate,Chennai,Yes,0
+2667,42.0,65723.0,650.0,36006.0,Salaried,Postgraduate,Delhi,Yes,0
+2668,59.0,79157.0,847.0,273010.0,Self-Employed,Graduate,Ahmedabad,No,0
+2669,42.0,30847.0,734.0,32127.0,Salaried,Graduate,Bangalore,No,0
+2670,35.0,10000.0,620.0,9001.0,Salaried,Postgraduate,Pune,Yes,0
+2671,52.0,80336.0,738.0,48683.0,Business,Graduate,Mumbai,No,0
+2672,52.0,49794.0,716.0,222746.0,Self-Employed,,Mumbai,Yes,0
+2673,26.0,39610.0,699.0,25808.0,Salaried,Graduate,Delhi,Yes,0
+2674,24.0,50947.0,729.0,148633.0,Business,Graduate,Delhi,Yes,0
+2675,54.0,42618.0,684.0,115174.0,Salaried,Postgraduate,Mumbai,Yes,0
+2676,26.0,109189.0,692.0,502233.0,Salaried,Graduate,Pune,No,0
+2677,41.0,39386.0,571.0,181181.0,Salaried,High School,Chennai,No,1
+2678,41.0,56547.0,781.0,262602.0,Self-Employed,Graduate,Chennai,No,0
+2679,40.0,75845.0,649.0,174444.0,Self-Employed,Postgraduate,Kolkata,Yes,0
+2680,41.0,75749.0,593.0,199277.0,Salaried,Postgraduate,Hyderabad,No,0
+2681,62.0,71920.0,645.0,303179.0,Salaried,Graduate,Delhi,Yes,0
+2682,43.0,41486.0,648.0,43175.0,Salaried,Graduate,Ahmedabad,No,0
+2683,59.0,46958.0,624.0,47657.0,Salaried,Graduate,Kolkata,Yes,0
+2684,41.0,10000.0,734.0,46478.0,Salaried,High School,Bangalore,No,0
+2685,41.0,48510.0,748.0,30680.0,Salaried,Graduate,Kolkata,Yes,0
+2686,49.0,50656.0,543.0,112605.0,Self-Employed,Postgraduate,Hyderabad,No,1
+2687,31.0,64834.0,644.0,89293.0,Business,Postgraduate,Pune,No,0
+2688,62.0,85910.0,649.0,75424.0,Salaried,Graduate,Delhi,No,0
+2689,62.0,64226.0,668.0,313577.0,Salaried,Graduate,Ahmedabad,No,0
+2690,28.0,71413.0,799.0,89037.0,Self-Employed,Postgraduate,Chennai,Yes,0
+2691,27.0,49651.0,623.0,121341.0,Salaried,Graduate,Pune,Yes,0
+2692,36.0,75686.0,789.0,125092.0,Self-Employed,Graduate,Kolkata,Yes,0
+2693,29.0,50223.0,670.0,136118.0,Salaried,Graduate,Kolkata,No,0
+2694,24.0,72812.0,790.0,287682.0,Salaried,Graduate,Hyderabad,No,0
+2695,56.0,66090.0,658.0,229248.0,Salaried,Graduate,Delhi,No,0
+2696,29.0,57855.0,650.0,177781.0,Business,Graduate,Pune,No,0
+2697,37.0,19185.0,678.0,53681.0,Salaried,Graduate,Hyderabad,Yes,0
+2698,64.0,71867.0,770.0,78575.0,Salaried,Graduate,Delhi,No,0
+2699,38.0,,691.0,133043.0,Salaried,Graduate,Mumbai,No,0
+2700,22.0,64052.0,695.0,292954.0,Business,Graduate,Ahmedabad,Yes,0
+2701,31.0,56271.0,725.0,235908.0,Business,Graduate,Hyderabad,Yes,0
+2702,30.0,59719.0,618.0,47257.0,Salaried,Graduate,Hyderabad,No,0
+2703,45.0,76013.0,704.0,325487.0,Salaried,Graduate,Pune,No,0
+2704,39.0,,636.0,171253.0,Salaried,High School,Kolkata,No,0
+2705,24.0,59353.0,783.0,243871.0,Salaried,Postgraduate,Bangalore,No,0
+2706,33.0,34451.0,709.0,143545.0,Salaried,Graduate,Mumbai,Yes,0
+2707,41.0,61534.0,728.0,302972.0,Salaried,Postgraduate,Kolkata,No,0
+2708,44.0,55026.0,537.0,41183.0,Self-Employed,Postgraduate,Bangalore,No,1
+2709,39.0,37381.0,729.0,83252.0,Self-Employed,High School,Kolkata,No,0
+2710,64.0,51873.0,668.0,251997.0,Student,High School,Pune,No,0
+2711,42.0,38626.0,579.0,115376.0,Salaried,High School,Bangalore,No,1
+2712,,42440.0,687.0,151525.0,Self-Employed,Postgraduate,Hyderabad,Yes,0
+2713,46.0,57096.0,574.0,121520.0,Student,Graduate,Pune,Yes,0
+2714,38.0,55368.0,723.0,80480.0,Salaried,Graduate,Pune,No,0
+2715,22.0,11590.0,780.0,56825.0,Salaried,High School,Bangalore,No,0
+2716,51.0,57410.0,555.0,122136.0,Self-Employed,High School,Bangalore,Yes,0
+2717,58.0,43933.0,678.0,132849.0,Self-Employed,Graduate,Bangalore,Yes,0
+2718,59.0,41714.0,668.0,66624.0,Business,Graduate,Pune,No,0
+2719,55.0,27457.0,541.0,133202.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2720,31.0,49092.0,744.0,81633.0,Business,Graduate,Bangalore,No,0
+2721,40.0,39540.0,724.0,182388.0,Salaried,Postgraduate,Hyderabad,No,0
+2722,52.0,75470.0,822.0,136838.0,Business,Postgraduate,Mumbai,Yes,0
+2723,53.0,15011.0,715.0,71470.0,Salaried,Graduate,Mumbai,No,0
+2724,48.0,30722.0,618.0,66144.0,Salaried,Graduate,Chennai,Yes,0
+2725,23.0,,716.0,129928.0,Salaried,,Chennai,Yes,0
+2726,53.0,,770.0,176510.0,Self-Employed,Graduate,Kolkata,Yes,0
+2727,45.0,73463.0,647.0,74360.0,Salaried,High School,Hyderabad,No,0
+2728,24.0,60062.0,740.0,109931.0,Salaried,Graduate,Bangalore,Yes,0
+2729,44.0,28107.0,515.0,110292.0,Self-Employed,,Mumbai,No,1
+2730,53.0,41415.0,783.0,145115.0,Salaried,High School,Ahmedabad,No,0
+2731,62.0,33816.0,736.0,71096.0,Salaried,Postgraduate,Delhi,Yes,0
+2732,55.0,60155.0,502.0,82957.0,Salaried,Postgraduate,Ahmedabad,No,1
+2733,32.0,41009.0,707.0,173458.0,Business,Graduate,Bangalore,Yes,0
+2734,51.0,,541.0,71771.0,Self-Employed,Postgraduate,Hyderabad,No,1
+2735,50.0,61694.0,637.0,220176.0,Salaried,Postgraduate,Mumbai,No,0
+2736,29.0,75265.0,728.0,199889.0,Business,Graduate,Kolkata,No,0
+2737,57.0,46427.0,670.0,96407.0,Business,Postgraduate,Pune,Yes,0
+2738,28.0,52408.0,768.0,116352.0,Salaried,Postgraduate,Hyderabad,Yes,0
+2739,54.0,19874.0,684.0,12719.0,Salaried,Graduate,Delhi,No,0
+2740,53.0,10000.0,677.0,47469.0,Salaried,Postgraduate,Bangalore,Yes,0
+2741,63.0,13018.0,757.0,27982.0,Self-Employed,Postgraduate,Pune,Yes,0
+2742,49.0,49106.0,656.0,131278.0,Business,Graduate,Mumbai,No,0
+2743,24.0,43841.0,678.0,92382.0,Salaried,Graduate,Chennai,No,0
+2744,64.0,60925.0,687.0,127841.0,Salaried,Graduate,Bangalore,Yes,0
+2745,37.0,46047.0,675.0,165091.0,Salaried,Graduate,Chennai,Yes,0
+2746,,69755.0,761.0,245301.0,Salaried,Graduate,Delhi,Yes,0
+2747,59.0,67445.0,633.0,279628.0,Business,High School,Mumbai,No,1
+2748,31.0,43551.0,622.0,35845.0,Business,Graduate,Ahmedabad,No,0
+2749,50.0,29931.0,606.0,132692.0,Student,Graduate,Delhi,No,0
+2750,54.0,,530.0,56109.0,Salaried,High School,Ahmedabad,No,1
+2751,44.0,78671.0,784.0,389498.0,Self-Employed,Graduate,Chennai,No,0
+2752,53.0,31149.0,617.0,33627.0,Business,Postgraduate,Hyderabad,Yes,0
+2753,52.0,20071.0,663.0,53994.0,Self-Employed,High School,Chennai,No,1
+2754,43.0,52597.0,789.0,248557.0,Student,Graduate,Hyderabad,Yes,0
+2755,25.0,20249.0,670.0,79279.0,Salaried,High School,Pune,Yes,0
+2756,53.0,52577.0,716.0,40532.0,Salaried,Graduate,Ahmedabad,No,0
+2757,55.0,43274.0,581.0,191114.0,Salaried,Graduate,Mumbai,Yes,1
+2758,34.0,68474.0,778.0,292621.0,Business,Graduate,Chennai,No,0
+2759,57.0,66734.0,671.0,267654.0,Salaried,Graduate,Hyderabad,No,0
+2760,30.0,72066.0,609.0,169591.0,Business,Graduate,Delhi,No,0
+2761,28.0,54125.0,609.0,181066.0,Salaried,Postgraduate,Chennai,No,0
+2762,26.0,32833.0,798.0,122193.0,Self-Employed,High School,Ahmedabad,No,0
+2763,45.0,29262.0,639.0,66861.0,Self-Employed,Postgraduate,Bangalore,No,1
+2764,33.0,39386.0,610.0,158647.0,Salaried,Graduate,Hyderabad,No,1
+2765,51.0,89885.0,650.0,155483.0,Salaried,High School,Pune,No,0
+2766,49.0,45016.0,683.0,59707.0,Self-Employed,High School,Mumbai,No,0
+2767,39.0,53220.0,691.0,232308.0,Student,Graduate,Mumbai,No,0
+2768,32.0,80372.0,711.0,162910.0,Salaried,Postgraduate,Delhi,No,0
+2769,61.0,55092.0,696.0,41621.0,Salaried,Graduate,Chennai,Yes,0
+2770,59.0,35027.0,725.0,148764.0,Business,Graduate,Kolkata,No,0
+2771,36.0,64603.0,661.0,264586.0,Salaried,Postgraduate,Mumbai,No,0
+2772,31.0,41430.0,825.0,170309.0,Salaried,Graduate,Delhi,No,0
+2773,56.0,55783.0,646.0,113461.0,Business,Graduate,Kolkata,Yes,0
+2774,51.0,60243.0,775.0,193658.0,Business,Graduate,Kolkata,Yes,0
+2775,41.0,40114.0,638.0,22569.0,Salaried,Postgraduate,Hyderabad,No,0
+2776,44.0,53727.0,580.0,27416.0,Student,Postgraduate,Kolkata,No,0
+2777,52.0,82001.0,563.0,136671.0,Self-Employed,,Delhi,Yes,0
+2778,30.0,37469.0,701.0,107307.0,Salaried,High School,Mumbai,No,0
+2779,64.0,76338.0,761.0,244390.0,Salaried,Graduate,Ahmedabad,Yes,0
+2780,45.0,38190.0,599.0,42021.0,Business,,Bangalore,Yes,0
+2781,26.0,86041.0,619.0,378966.0,Self-Employed,,Bangalore,No,1
+2782,63.0,32890.0,707.0,158464.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2783,64.0,42123.0,680.0,43659.0,Salaried,High School,Hyderabad,Yes,0
+2784,62.0,80165.0,639.0,337283.0,Salaried,Graduate,Mumbai,Yes,0
+2785,51.0,81045.0,590.0,264537.0,Self-Employed,High School,Hyderabad,No,1
+2786,33.0,66369.0,702.0,183231.0,Salaried,Graduate,Hyderabad,No,0
+2787,44.0,28363.0,726.0,76602.0,Business,Graduate,Chennai,No,0
+2788,44.0,51648.0,714.0,200098.0,Salaried,Graduate,Ahmedabad,No,0
+2789,43.0,50025.0,682.0,72042.0,Salaried,Postgraduate,Chennai,Yes,0
+2790,27.0,32884.0,606.0,106555.0,Salaried,Graduate,Hyderabad,No,0
+2791,34.0,63937.0,702.0,107164.0,Business,Graduate,Ahmedabad,Yes,0
+2792,41.0,34466.0,697.0,30441.0,Salaried,Postgraduate,Pune,Yes,0
+2793,44.0,24188.0,588.0,72273.0,Salaried,Graduate,Mumbai,No,0
+2794,35.0,17583.0,659.0,30045.0,Salaried,Postgraduate,Kolkata,No,0
+2795,53.0,84246.0,706.0,323668.0,Self-Employed,Postgraduate,Ahmedabad,No,0
+2796,61.0,39790.0,675.0,136355.0,Business,Graduate,Ahmedabad,Yes,0
+2797,41.0,40210.0,543.0,60695.0,Salaried,High School,Ahmedabad,Yes,1
+2798,48.0,29387.0,635.0,128628.0,Salaried,High School,Ahmedabad,No,1
+2799,29.0,77358.0,631.0,159473.0,Business,Graduate,Chennai,No,0
+2800,29.0,22395.0,719.0,82654.0,Salaried,High School,Mumbai,Yes,0
+2801,24.0,,850.0,44135.0,Self-Employed,Graduate,Chennai,No,0
+2802,64.0,43563.0,689.0,60322.0,Salaried,Graduate,Mumbai,Yes,0
+2803,34.0,49569.0,596.0,216677.0,Business,High School,Delhi,No,0
+2804,51.0,63173.0,669.0,292743.0,Business,Graduate,Hyderabad,Yes,0
+2805,48.0,36488.0,681.0,76049.0,Salaried,Graduate,Ahmedabad,Yes,0
+2806,26.0,80887.0,733.0,155090.0,Salaried,High School,Delhi,No,0
+2807,28.0,36624.0,767.0,134100.0,Salaried,Graduate,Delhi,Yes,0
+2808,56.0,29828.0,777.0,45432.0,Salaried,Postgraduate,Hyderabad,No,0
+2809,56.0,27924.0,718.0,122556.0,Salaried,Graduate,Bangalore,Yes,0
+2810,45.0,34522.0,680.0,18584.0,Salaried,Postgraduate,Kolkata,No,0
+2811,36.0,26629.0,784.0,30345.0,Self-Employed,High School,Delhi,Yes,0
+2812,38.0,65018.0,656.0,67824.0,Salaried,Postgraduate,Ahmedabad,No,0
+2813,55.0,29983.0,684.0,57873.0,Salaried,Graduate,Bangalore,No,0
+2814,29.0,47343.0,663.0,208197.0,Student,Graduate,Bangalore,Yes,1
+2815,24.0,29409.0,531.0,99404.0,Salaried,Graduate,Chennai,Yes,1
+2816,33.0,26511.0,769.0,26077.0,Business,Postgraduate,Kolkata,Yes,0
+2817,29.0,72131.0,727.0,61681.0,Self-Employed,High School,Pune,Yes,0
+2818,28.0,82056.0,514.0,147532.0,Salaried,Graduate,Hyderabad,Yes,0
+2819,41.0,75380.0,750.0,247943.0,Self-Employed,Postgraduate,Chennai,Yes,0
+2820,56.0,20573.0,659.0,65256.0,Student,Graduate,Chennai,No,0
+2821,51.0,23348.0,749.0,23675.0,Business,Graduate,Kolkata,No,0
+2822,33.0,89568.0,685.0,351429.0,Salaried,High School,Delhi,Yes,0
+2823,39.0,44913.0,585.0,150243.0,Salaried,High School,Ahmedabad,No,1
+2824,41.0,22504.0,682.0,110804.0,Salaried,Graduate,Mumbai,Yes,0
+2825,38.0,71645.0,617.0,213981.0,Salaried,Graduate,Delhi,Yes,0
+2826,63.0,51348.0,594.0,101307.0,Salaried,Graduate,Kolkata,No,0
+2827,62.0,61390.0,741.0,63666.0,Business,Postgraduate,Bangalore,No,0
+2828,64.0,10000.0,707.0,46360.0,Self-Employed,Graduate,Hyderabad,Yes,0
+2829,39.0,43475.0,785.0,29107.0,Business,High School,Delhi,Yes,0
+2830,55.0,68976.0,652.0,142730.0,Salaried,High School,Kolkata,No,0
+2831,53.0,37193.0,613.0,107425.0,Salaried,Postgraduate,Bangalore,Yes,1
+2832,56.0,74700.0,725.0,228885.0,Salaried,Postgraduate,Mumbai,Yes,0
+2833,28.0,23665.0,622.0,73846.0,Business,Postgraduate,Mumbai,Yes,1
+2834,62.0,47748.0,658.0,177959.0,Salaried,Graduate,Delhi,Yes,0
+2835,62.0,82898.0,717.0,89318.0,Salaried,Postgraduate,Chennai,No,0
+2836,56.0,26983.0,671.0,100837.0,Salaried,High School,Mumbai,No,0
+2837,46.0,55430.0,646.0,249592.0,Salaried,High School,Hyderabad,No,0
+2838,40.0,61702.0,582.0,39305.0,Salaried,High School,Chennai,No,1
+2839,31.0,51828.0,746.0,34265.0,Salaried,Graduate,Bangalore,No,0
+2840,23.0,44999.0,654.0,223250.0,Business,Graduate,Hyderabad,Yes,0
+2841,63.0,32474.0,723.0,61822.0,Self-Employed,Graduate,Bangalore,No,0
+2842,30.0,53931.0,714.0,137405.0,Business,High School,Pune,Yes,0
+2843,36.0,47947.0,756.0,90873.0,Business,Graduate,Mumbai,Yes,0
+2844,40.0,21274.0,664.0,63911.0,Self-Employed,Postgraduate,Delhi,Yes,0
+2845,50.0,71997.0,656.0,266509.0,Salaried,Graduate,Mumbai,No,0
+2846,32.0,31799.0,602.0,124645.0,Salaried,Graduate,Mumbai,No,0
+2847,30.0,21794.0,642.0,45751.0,Salaried,High School,Bangalore,No,0
+2848,35.0,38086.0,704.0,63702.0,Business,Graduate,Bangalore,Yes,0
+2849,35.0,32146.0,623.0,95147.0,Business,Graduate,Bangalore,Yes,0
+2850,23.0,44835.0,702.0,99944.0,Salaried,Graduate,Mumbai,No,0
+2851,38.0,25151.0,783.0,82986.0,Salaried,Postgraduate,Kolkata,No,0
+2852,45.0,58959.0,649.0,191734.0,Salaried,Postgraduate,Ahmedabad,No,0
+2853,40.0,77621.0,588.0,351238.0,Salaried,High School,Chennai,Yes,0
+2854,36.0,52117.0,651.0,26963.0,Salaried,High School,Delhi,No,0
+2855,61.0,21114.0,580.0,20234.0,Business,High School,Kolkata,No,0
+2856,32.0,31736.0,773.0,128225.0,Salaried,Postgraduate,Bangalore,Yes,0
+2857,58.0,54426.0,686.0,170137.0,Business,High School,Bangalore,No,0
+2858,47.0,10661.0,629.0,8329.0,Salaried,Graduate,Kolkata,Yes,0
+2859,49.0,25344.0,641.0,120169.0,Salaried,Graduate,Delhi,Yes,0
+2860,33.0,17050.0,597.0,58427.0,Salaried,Graduate,Ahmedabad,No,0
+2861,63.0,52309.0,751.0,140553.0,Salaried,Graduate,Kolkata,Yes,0
+2862,41.0,93244.0,809.0,373735.0,Salaried,Graduate,Hyderabad,Yes,0
+2863,43.0,24780.0,575.0,78852.0,Self-Employed,Postgraduate,Hyderabad,Yes,1
+2864,31.0,66327.0,753.0,144582.0,Salaried,High School,Bangalore,No,0
+2865,42.0,38722.0,663.0,71049.0,Salaried,Graduate,Chennai,No,0
+2866,50.0,23597.0,769.0,59947.0,Salaried,Postgraduate,Pune,No,0
+2867,62.0,81283.0,552.0,214474.0,Salaried,High School,Chennai,Yes,0
+2868,58.0,93197.0,696.0,345215.0,Self-Employed,Graduate,Mumbai,Yes,0
+2869,27.0,58237.0,651.0,153077.0,Self-Employed,Graduate,Bangalore,Yes,0
+2870,24.0,57250.0,726.0,33350.0,Salaried,High School,Mumbai,No,0
+2871,62.0,51245.0,684.0,183505.0,Business,Graduate,Pune,Yes,0
+2872,57.0,47035.0,682.0,38251.0,Salaried,Graduate,Chennai,Yes,0
+2873,27.0,56802.0,673.0,244731.0,Business,Postgraduate,Mumbai,No,0
+2874,58.0,63522.0,789.0,234221.0,Salaried,Graduate,Kolkata,Yes,0
+2875,54.0,83267.0,668.0,265645.0,Self-Employed,Graduate,Kolkata,Yes,0
+2876,63.0,39545.0,740.0,100591.0,Salaried,Graduate,Bangalore,Yes,0
+2877,28.0,52548.0,724.0,66972.0,Self-Employed,Graduate,Delhi,Yes,0
+2878,57.0,48231.0,742.0,166276.0,Self-Employed,Graduate,Chennai,No,0
+2879,37.0,70481.0,609.0,69968.0,Salaried,High School,Kolkata,No,0
+2880,45.0,98002.0,730.0,315611.0,Salaried,Graduate,Chennai,Yes,0
+2881,32.0,71171.0,704.0,94303.0,Self-Employed,Postgraduate,Delhi,No,0
+2882,24.0,65965.0,597.0,210159.0,Salaried,Graduate,Hyderabad,Yes,0
+2883,51.0,68157.0,665.0,80440.0,Self-Employed,Graduate,Bangalore,Yes,0
+2884,24.0,75348.0,841.0,69710.0,Salaried,,Bangalore,No,0
+2885,41.0,98289.0,653.0,257411.0,Salaried,Graduate,Hyderabad,No,0
+2886,29.0,16292.0,654.0,60181.0,Self-Employed,Graduate,Ahmedabad,Yes,0
+2887,61.0,61992.0,712.0,97516.0,Salaried,Graduate,Delhi,No,0
+2888,40.0,10000.0,642.0,27397.0,Salaried,Graduate,Delhi,Yes,0
+2889,29.0,69027.0,690.0,282663.0,Salaried,Graduate,Delhi,No,0
+2890,63.0,,649.0,181383.0,Business,,Delhi,Yes,0
+2891,51.0,39063.0,708.0,124497.0,Salaried,Graduate,Ahmedabad,No,0
+2892,28.0,10000.0,676.0,14907.0,Salaried,Graduate,Mumbai,Yes,0
+2893,36.0,,817.0,52707.0,Self-Employed,High School,Delhi,Yes,0
+2894,44.0,54457.0,683.0,63752.0,Salaried,Postgraduate,Chennai,Yes,0
+2895,55.0,48738.0,664.0,237725.0,Salaried,High School,Bangalore,Yes,0
+2896,64.0,37571.0,752.0,33430.0,Salaried,Graduate,Ahmedabad,Yes,0
+2897,57.0,32064.0,583.0,37893.0,Salaried,Graduate,Hyderabad,No,0
+2898,21.0,48964.0,798.0,69804.0,Business,Graduate,Delhi,No,0
+2899,41.0,33962.0,611.0,137402.0,Self-Employed,High School,Pune,Yes,0
+2900,23.0,66186.0,763.0,151618.0,Business,Graduate,Mumbai,No,0
+2901,34.0,48426.0,782.0,196563.0,Business,Graduate,Pune,Yes,0
+2902,32.0,15507.0,643.0,36987.0,Salaried,Postgraduate,Ahmedabad,No,0
+2903,32.0,53534.0,650.0,218221.0,Self-Employed,Graduate,Pune,No,0
+2904,30.0,58284.0,672.0,264005.0,Salaried,Postgraduate,Chennai,No,0
+2905,38.0,82360.0,724.0,206957.0,Business,,Pune,Yes,0
+2906,42.0,68563.0,610.0,338609.0,Student,Graduate,Ahmedabad,No,0
+2907,63.0,32026.0,672.0,150461.0,Salaried,Postgraduate,Hyderabad,Yes,0
+2908,39.0,,658.0,44685.0,Self-Employed,Postgraduate,Chennai,Yes,0
+2909,22.0,22279.0,599.0,67698.0,Salaried,High School,Kolkata,Yes,0
+2910,46.0,50563.0,607.0,174799.0,Business,Graduate,Kolkata,Yes,1
+2911,34.0,65081.0,689.0,279473.0,Salaried,High School,Ahmedabad,Yes,0
+2912,27.0,79174.0,688.0,279494.0,Salaried,Postgraduate,Pune,Yes,0
+2913,50.0,87778.0,627.0,315749.0,Business,Graduate,Delhi,No,1
+2914,51.0,75494.0,686.0,136146.0,Salaried,Graduate,Delhi,Yes,0
+2915,36.0,47268.0,635.0,198168.0,Salaried,Postgraduate,Delhi,No,1
+2916,30.0,61593.0,771.0,48338.0,Self-Employed,Graduate,Hyderabad,No,0
+2917,42.0,54488.0,673.0,188435.0,Self-Employed,Graduate,Mumbai,No,0
+2918,40.0,35811.0,757.0,50462.0,Salaried,,Bangalore,No,0
+2919,63.0,47687.0,562.0,188130.0,Salaried,,Chennai,No,1
+2920,22.0,85956.0,703.0,348645.0,Salaried,High School,Pune,No,0
+2921,28.0,62923.0,722.0,80952.0,Salaried,Graduate,Bangalore,No,0
+2922,56.0,91187.0,670.0,371221.0,Business,High School,Hyderabad,Yes,0
+2923,62.0,28350.0,642.0,121018.0,Business,Postgraduate,Delhi,No,0
+2924,48.0,42369.0,669.0,31296.0,Self-Employed,Graduate,Mumbai,No,0
+2925,34.0,58305.0,732.0,141974.0,Salaried,Graduate,Chennai,No,0
+2926,30.0,64847.0,595.0,88654.0,Business,High School,Hyderabad,No,0
+2927,58.0,47664.0,729.0,50945.0,Salaried,Graduate,Chennai,Yes,0
+2928,47.0,66010.0,702.0,271697.0,Business,Graduate,Bangalore,Yes,0
+2929,38.0,65859.0,662.0,119818.0,Business,Postgraduate,Delhi,Yes,0
+2930,,,665.0,75578.0,Student,High School,Kolkata,No,0
+2931,27.0,65069.0,684.0,33612.0,Salaried,High School,Chennai,No,0
+2932,57.0,71465.0,796.0,61284.0,Salaried,High School,Mumbai,No,0
+2933,23.0,,704.0,181531.0,Self-Employed,Graduate,Ahmedabad,No,0
+2934,64.0,13201.0,614.0,28596.0,Salaried,High School,Hyderabad,Yes,1
+2935,28.0,44463.0,650.0,198246.0,Salaried,High School,Bangalore,No,0
+2936,26.0,58759.0,600.0,51125.0,Self-Employed,Graduate,Bangalore,Yes,1
+2937,,32686.0,548.0,108090.0,Self-Employed,Postgraduate,Hyderabad,No,1
+2938,42.0,68366.0,599.0,250423.0,Salaried,Graduate,Mumbai,No,0
+2939,23.0,64592.0,688.0,209956.0,Salaried,Graduate,Mumbai,No,0
+2940,32.0,52690.0,769.0,187745.0,Self-Employed,Graduate,Pune,No,0
+2941,56.0,50349.0,750.0,81665.0,Salaried,High School,Ahmedabad,No,0
+2942,53.0,53858.0,599.0,212863.0,Self-Employed,Graduate,Pune,Yes,1
+2943,,49919.0,624.0,149555.0,Business,Graduate,Kolkata,No,0
+2944,22.0,24290.0,614.0,98282.0,Business,Graduate,Kolkata,No,0
+2945,27.0,41398.0,499.0,43383.0,Business,Graduate,Kolkata,Yes,1
+2946,44.0,51450.0,668.0,55135.0,Salaried,Graduate,Delhi,Yes,0
+2947,41.0,78372.0,736.0,178676.0,Business,Graduate,Ahmedabad,Yes,0
+2948,58.0,63841.0,662.0,143922.0,Salaried,Postgraduate,Kolkata,Yes,0
+2949,42.0,79446.0,591.0,85651.0,Business,Graduate,Kolkata,No,0
+2950,38.0,,621.0,18954.0,Salaried,Graduate,Mumbai,Yes,0
+2951,48.0,42876.0,657.0,37023.0,Self-Employed,Postgraduate,Bangalore,Yes,0
+2952,57.0,,734.0,67300.0,Salaried,Graduate,Hyderabad,Yes,0
+2953,56.0,35141.0,667.0,22812.0,Salaried,Graduate,Chennai,Yes,0
+2954,27.0,34741.0,724.0,143651.0,Salaried,Graduate,Chennai,Yes,0
+2955,39.0,44565.0,674.0,209786.0,Salaried,Postgraduate,Ahmedabad,Yes,0
+2956,61.0,90362.0,697.0,218273.0,Salaried,Graduate,Mumbai,No,0
+2957,56.0,36570.0,614.0,49016.0,Business,Graduate,Bangalore,Yes,1
+2958,55.0,61150.0,632.0,120934.0,Self-Employed,Postgraduate,Mumbai,No,0
+2959,26.0,57841.0,592.0,241968.0,Self-Employed,Postgraduate,Hyderabad,Yes,1
+2960,38.0,11430.0,722.0,53511.0,Business,Postgraduate,Bangalore,No,0
+2961,57.0,49686.0,660.0,78210.0,Salaried,High School,Hyderabad,No,0
+2962,26.0,38941.0,428.0,24834.0,Student,Graduate,Pune,Yes,1
+2963,52.0,63559.0,714.0,120049.0,Salaried,Graduate,Bangalore,Yes,0
+2964,43.0,,748.0,189413.0,Salaried,Graduate,Bangalore,No,0
+2965,53.0,43109.0,623.0,22138.0,Salaried,Graduate,Chennai,No,0
+2966,50.0,43108.0,714.0,153741.0,Business,High School,Ahmedabad,No,0
+2967,25.0,100357.0,665.0,106405.0,Salaried,Graduate,Delhi,No,0
+2968,26.0,35769.0,532.0,31058.0,Salaried,Graduate,Delhi,No,0
+2969,35.0,23140.0,817.0,86454.0,Self-Employed,Postgraduate,Ahmedabad,Yes,0
+2970,62.0,77551.0,666.0,307763.0,Business,Graduate,Ahmedabad,Yes,0
+2971,62.0,48987.0,694.0,65061.0,Business,High School,Ahmedabad,Yes,0
+2972,54.0,55666.0,636.0,220337.0,Salaried,Graduate,Ahmedabad,Yes,0
+2973,31.0,94630.0,659.0,173996.0,Salaried,Graduate,Delhi,Yes,0
+2974,62.0,21940.0,691.0,41391.0,Self-Employed,Graduate,Delhi,Yes,0
+2975,52.0,46091.0,607.0,48439.0,Business,Postgraduate,Chennai,No,0
+2976,34.0,25275.0,799.0,38401.0,Salaried,Postgraduate,Kolkata,No,0
+2977,52.0,56704.0,739.0,38245.0,Self-Employed,High School,Kolkata,Yes,0
+2978,40.0,38940.0,716.0,137218.0,Salaried,High School,Ahmedabad,Yes,0
+2979,42.0,26541.0,670.0,114953.0,Salaried,Graduate,Ahmedabad,No,0
+2980,31.0,64646.0,627.0,46387.0,Salaried,Graduate,Delhi,Yes,0
+2981,49.0,,752.0,82808.0,Business,Graduate,Bangalore,Yes,0
+2982,33.0,24967.0,723.0,51380.0,Self-Employed,Graduate,Hyderabad,No,0
+2983,61.0,26193.0,652.0,59365.0,Salaried,Graduate,Bangalore,Yes,0
+2984,27.0,54156.0,604.0,227939.0,Self-Employed,Graduate,Kolkata,No,1
+2985,32.0,,570.0,11493.0,Salaried,Graduate,Kolkata,No,0
+2986,26.0,54550.0,682.0,178024.0,Salaried,Postgraduate,Chennai,Yes,0
+2987,31.0,76791.0,663.0,222326.0,Business,Graduate,Mumbai,Yes,0
+2988,50.0,63341.0,763.0,270665.0,Salaried,Graduate,Kolkata,No,0
+2989,62.0,37533.0,749.0,70426.0,Business,Graduate,Bangalore,Yes,0
+2990,27.0,55487.0,683.0,53167.0,Business,High School,Bangalore,Yes,0
+2991,30.0,24968.0,674.0,27155.0,Self-Employed,Graduate,Hyderabad,No,0
+2992,26.0,52726.0,599.0,175978.0,Self-Employed,Graduate,Mumbai,Yes,1
+2993,56.0,43463.0,754.0,128472.0,Business,Postgraduate,Chennai,No,0
+2994,44.0,29213.0,676.0,92467.0,Salaried,Graduate,Chennai,No,0
+2995,37.0,62474.0,722.0,3261970.0,Self-Employed,Graduate,Pune,No,0
+2996,51.0,10451.0,762.0,7224.0,Salaried,High School,Bangalore,No,0
+2997,24.0,26284.0,640.0,80146.0,Self-Employed,Graduate,Bangalore,No,1
+2998,55.0,28688.0,622.0,24809.0,Self-Employed,Postgraduate,Chennai,Yes,0
+2999,25.0,39904.0,850.0,186886.0,Salaried,Graduate,Ahmedabad,No,0
+3000,46.0,75987.0,722.0,312681.0,Salaried,Graduate,Pune,Yes,0

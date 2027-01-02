@@ -1,0 +1,242 @@
+[
+  {
+    "product_id": 201,
+    "product_name": "Headphones",
+    "category": "Electronics",
+    "price": 2921,
+    "rating": 3.4,
+    "in_stock": false,
+    "tags": [
+      "new",
+      "eco"
+    ]
+  },
+  {
+    "product_id": 202,
+    "product_name": "Smartwatch",
+    "category": "Electronics",
+    "price": 4729,
+    "rating": 4.0,
+    "in_stock": false,
+    "tags": [
+      "eco",
+      "sale"
+    ]
+  },
+  {
+    "product_id": 203,
+    "product_name": "Power Bank",
+    "category": "Electronics",
+    "price": 5683,
+    "rating": 4.4,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "eco"
+    ]
+  },
+  {
+    "product_id": 204,
+    "product_name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1467,
+    "rating": 3.2,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 205,
+    "product_name": "Webcam",
+    "category": "Electronics",
+    "price": 2523,
+    "rating": 4.7,
+    "in_stock": true,
+    "tags": [
+      "sale",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 206,
+    "product_name": "T-Shirt",
+    "category": "Clothing",
+    "price": 4815,
+    "rating": 4.3,
+    "in_stock": true,
+    "tags": [
+      "popular",
+      "eco"
+    ]
+  },
+  {
+    "product_id": 207,
+    "product_name": "Jeans",
+    "category": "Clothing",
+    "price": 2705,
+    "rating": 4.8,
+    "in_stock": false,
+    "tags": [
+      "eco",
+      "new"
+    ]
+  },
+  {
+    "product_id": 208,
+    "product_name": "Jacket",
+    "category": "Clothing",
+    "price": 3968,
+    "rating": 3.6,
+    "in_stock": false,
+    "tags": [
+      "new",
+      "sale"
+    ]
+  },
+  {
+    "product_id": 209,
+    "product_name": "Sneakers",
+    "category": "Clothing",
+    "price": 3609,
+    "rating": 3.9,
+    "in_stock": true,
+    "tags": [
+      "sale",
+      "new"
+    ]
+  },
+  {
+    "product_id": 210,
+    "product_name": "Cap",
+    "category": "Clothing",
+    "price": 5677,
+    "rating": 4.7,
+    "in_stock": true,
+    "tags": [
+      "new",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 211,
+    "product_name": "Mixer Grinder",
+    "category": "Home",
+    "price": 1813,
+    "rating": 4.6,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "eco"
+    ]
+  },
+  {
+    "product_id": 212,
+    "product_name": "Table Lamp",
+    "category": "Home",
+    "price": 1096,
+    "rating": 3.1,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "eco"
+    ]
+  },
+  {
+    "product_id": 213,
+    "product_name": "Bedsheet",
+    "category": "Home",
+    "price": 3673,
+    "rating": 4.3,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 214,
+    "product_name": "Water Bottle",
+    "category": "Home",
+    "price": 2225,
+    "rating": 3.5,
+    "in_stock": false,
+    "tags": [
+      "sale",
+      "new"
+    ]
+  },
+  {
+    "product_id": 215,
+    "product_name": "Wall Clock",
+    "category": "Home",
+    "price": 2933,
+    "rating": 3.2,
+    "in_stock": true,
+    "tags": [
+      "popular",
+      "premium"
+    ]
+  },
+  {
+    "product_id": 216,
+    "product_name": "Python Guide",
+    "category": "Books",
+    "price": 834,
+    "rating": 3.7,
+    "in_stock": true,
+    "tags": [
+      "new",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 217,
+    "product_name": "Data Science Book",
+    "category": "Books",
+    "price": 4606,
+    "rating": 4.4,
+    "in_stock": true,
+    "tags": [
+      "eco",
+      "premium"
+    ]
+  },
+  {
+    "product_id": 218,
+    "product_name": "Novel",
+    "category": "Books",
+    "price": 4197,
+    "rating": 4.9,
+    "in_stock": true,
+    "tags": [
+      "eco",
+      "popular"
+    ]
+  },
+  {
+    "product_id": 219,
+    "product_name": "Notebook",
+    "category": "Books",
+    "price": 3303,
+    "rating": 3.2,
+    "in_stock": true,
+    "tags": [
+      "new",
+      "sale"
+    ]
+  },
+  {
+    "product_id": 220,
+    "product_name": "Comic",
+    "category": "Books",
+    "price": 5039,
+    "rating": 5.0,
+    "in_stock": true,
+    "tags": [
+      "premium",
+      "new"
+    ]
+  }
+]
